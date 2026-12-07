@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
   <string name="language_continueInLanguage">Continua en català</string>
 
   <string name="Page1Title">Telegram X</string>
@@ -98,6 +98,7 @@
   <string name="format_ivAuthorDateSeparator">" • "</string>
   <string name="format_ivRelatedInfo">%1$s • %2$s</string>
   <string name="format_notificationTitleShort">%1$s (%2$s)</string>
+  <string name="format_notificationTitleSecret">&#128274;&#65039; %1$s</string>
   <string name="format_channelAndSignature">%1$s (%2$s)</string>
   <string name="format_minutesAndSeconds">%1$s i %2$s</string>
   <string name="format_chatAndSignature">%1$s (%2$s)</string>
@@ -204,8 +205,8 @@
   <string name="xSlowModeRestrictionMinutes_one">El mode lent està activat. Podeu enviar un altre missatge en %1$s minut</string>
   <string name="xSlowModeRestrictionMinutes_other">El mode lent està activat. Podeu enviar un altre missatge en %1$s minuts</string>
 
-  <string name="inXHours_one">en %1$s hora</string>
-  <string name="inXHours_other">en %1$s hores</string>
+  <string name="inXHours_one">d\'aquí a %1$s hora</string>
+  <string name="inXHours_other">d\'aquí a %1$s hores</string>
   <string name="xChats_one">%1$s xat</string>
   <string name="xChats_other">%1$s xats</string>
   <string name="xMessages_one">%1$s missatge</string>
@@ -337,6 +338,7 @@
   <string name="ChatContentFile">Fitxer</string>
   <string name="ChatContentPhoto">Foto</string>
   <string name="ChatContentAnimation">GIF</string>
+  <string name="ChatContentWidget">Giny</string>
   <string name="ChatContentProximityM_one">%2$s és a menys d\'%1$s metre de: %3$s</string>
   <string name="ChatContentProximityM_other">%2$s és a menys de %1$s metres de: %3$s</string>
   <string name="ChatContentProximityKm_one">%2$s és a menys d\'%1$s quilòmetre de: %3$s</string>
@@ -364,8 +366,8 @@
   <string name="ChatContentCallWithDuration">%1$s (%2$s)</string>
   <string name="ChatContentGroupCreate">Ha creat el grup</string>
   <string name="ChatContentGroupCreate_outgoing">Heu creat el grup</string>
-  <string name="ChatContentGroupReturn">Retornat al grup</string>
-  <string name="ChatContentGroupReturn_outgoing">Heu retornat al grup</string>
+  <string name="ChatContentGroupReturn">Ha tornat al grup</string>
+  <string name="ChatContentGroupReturn_outgoing">Heu tornat al grup</string>
   <string name="ChatContentGroupAddYou">Us ha afegit al grup</string>
   <string name="ChatContentGroupAdd">Ha afegit %1$s al grup</string>
   <string name="ChatContentGroupAdd_outgoing">Heu afegit %1$s al grup</string>
@@ -377,6 +379,8 @@
   <string name="ChatContentGroupLeft_outgoing">Heu abandonat el grup</string>
   <string name="ChatContentGroupJoin">S\'ha unit al grup via l\'enllaç d\'invitació</string>
   <string name="ChatContentGroupJoin_outgoing">Us heu unit al grup via l\'enllaç d\'invitació</string>
+  <string name="ChatContentGroupJoinCommunity">S\'ha unit al grup des de la comunitat</string>
+  <string name="ChatContentGroupJoinCommunity_outgoing">S\'ha unit al grup des de la comunitat</string>
   <string name="ChatContentGroupAccept">S\'ha acceptat al grup</string>
   <string name="ChatContentGroupAccept_outgoing">S\'han acceptat al grup</string>
   <string name="ChatContentGroupJoinPublic">S\'ha unit al grup</string>
@@ -703,6 +707,10 @@
   <string name="group_user_remove_self">Heu abandonat el grup</string>
   <string name="group_user_join_by_link">%1$s s\'ha unit al grup via l\'enllaç d\'invitació</string>
   <string name="group_user_join_by_link_self">Us heu unit al grup via l\'enllaç d\'invitació</string>
+  <string name="group_user_join_from_community">%1$s s\'ha unit al grup des de la comunitat</string>
+  <string name="group_user_join_from_community_self">Us heu unit al grup des de la comunitat</string>
+  <string name="group_user_join_from_community_name">%1$s s\'ha unit al grup des de la comunitat «%2$s»</string>
+  <string name="group_user_join_from_community_name_self">Us heu unit al grup des de la comunitat «%2$s»</string>
   <string name="group_user_join_by_link_with_approval">%1$s s\'ha unit al grup amb l\'enllaç, aprovat per %2$s</string>
   <string name="group_user_join_by_link_self_with_approval">Us heu unit al grup amb l\'enllaç, aprovat per %1$s</string>
   <string name="group_created">%1$s ha creat el grup «%2$s»</string>
@@ -850,7 +858,7 @@
   <string name="PasswordIsInvalid">La contrasenya introduïda no és vàlida</string>
   <string name="InviteLinkInvalid">L\'enllaç d\'invitació no és vàlid o ja no està actiu</string>
   <string name="Language">Llengua</string>
-  <string name="InlineBot">Bot en línia</string>
+  <string name="InlineBot">Bot integrat</string>
   <string name="SelectedSuffix_one">" seleccionat"</string>
   <string name="SelectedSuffix_other">" seleccionats"</string>
 
@@ -1105,6 +1113,7 @@
   <string name="MessagePreview">Vista prèvia del missatge</string>
   <string name="Vibrate">Vibració</string>
   <string name="VibrateDisabled">Desactivada</string>
+  <string name="VibrateEnabled">Activat</string>
   <string name="Sound">So</string>
   <string name="SoundDisabled">Desactivat</string>
   <string name="InChatSound">So als xats</string>
@@ -1167,6 +1176,18 @@
   <string name="AnonymousGiftedPremium_one">Algú us ha regalat a %1$s mes de Telegram Premium per %2$s</string>
   <string name="AnonymousGiftedPremium_other">Algú us ha regalat a %1$s mesos de Telegram Premium per %2$s</string>
 
+  <string name="YouGiftedPremiumDays_one">Heu regalat %1$s dia de Telegram Premium per %2$s</string>
+  <string name="YouGiftedPremiumDays_other">Heu regalat %1$s dies de Telegram Premium per %2$s</string>
+
+  <string name="YouGiftedPremiumDaysTo_one">Heu regalat a %3$s %1$s dia de Telegram Premium per %2$s</string>
+  <string name="YouGiftedPremiumDaysTo_other">Heu regalat a %3$s %1$s dies de Telegram Premium per %2$s</string>
+
+  <string name="GiftedPremiumDays_one">%2$s us ha regalat %1$s dia de Telegram Premium per %3$s</string>
+  <string name="GiftedPremiumDays_other">%2$s us ha regalat %1$s dies de Telegram Premium per %3$s</string>
+
+  <string name="AnonymousGiftedPremiumDays_one">Algú us ha regalat %1$s dia de Telegram Premium per %2$s</string>
+  <string name="AnonymousGiftedPremiumDays_other">Algú us ha regalat %1$s dies de Telegram Premium per %2$s</string>
+
   <string name="YouGiftedPremiumCode_one">Heu enviat un codi regal per a %1$s mes de Telegram Premium</string>
   <string name="YouGiftedPremiumCode_other">Heu enviat un codi regal per a %1$s mesos de Telegram Premium</string>
 
@@ -1175,6 +1196,15 @@
 
   <string name="AnonymousGiftedPremiumCode_one">Algú us ha enviat un codi de regal per %1$s mes de Telegram Premium</string>
   <string name="AnonymousGiftedPremiumCode_other">Algú us ha enviat un codi de regal per %1$s mesos de Telegram Premium</string>
+
+  <string name="YouGiftedPremiumCodeDays_one">Heu enviat un codi regal per %1$s dia de Telegram Premium</string>
+  <string name="YouGiftedPremiumCodeDays_other">Heu enviat un codi regal per %1$s dies de Telegram Premium</string>
+
+  <string name="GiftedPremiumCodeDays_one">%2$s us ha enviat un codi regal per %1$s dia de Telegram Premium</string>
+  <string name="GiftedPremiumCodeDays_other">%2$s us ha enviat un codi regal per %1$s dies de Telegram Premium</string>
+
+  <string name="AnonymousGiftedPremiumCodeDays_one">Algú us ha enviat un codi regal per %1$s dia de Telegram Premium</string>
+  <string name="AnonymousGiftedPremiumCodeDays_other">Algú us ha enviat un codi regal per %1$s dies de Telegram Premium</string>
 
   <string name="BotDataSent">S\'han enviat les dades del botó «%1$s» al bot</string>
 
@@ -1353,6 +1383,119 @@
   <string name="ActionPinnedXPaidVideos_other">%2$s ha fixat **%1$s vídeos de pagament**</string>
   <string name="ActionPinnedXPaidMedia_one">%2$s ha fixat **%1$s fitxer de pagament**</string>
   <string name="ActionPinnedXPaidMedia_other">%2$s ha fixat **%1$s fitxers de pagament**</string>
+
+  <string name="ActionAddedPollOption">%1$s ha afegit «%2$s» a l\'enquesta</string>
+  <string name="ActionAddedPollOptionMsg">%1$s ha afegit «%2$s» a l\'enquesta «%3$s»</string>
+  <string name="ActionAddedPollOutOption">Heu afegit «%1$s» a l\'enquesta</string>
+  <string name="ActionAddedPollOutOptionMsg">Heu afegit «%1$s» a l\'enquesta «%2$s»</string>
+
+  <string name="ActionDeletedPollOption">%1$s ha eliminat «%2$s» de l\'enquesta</string>
+  <string name="ActionDeletedPollOptionMsg">%1$s ha eliminat «%2$s» de l\'enquesta «%3$s»</string>
+  <string name="ActionDeletedPollOutOption">Heu eliminat «%1$s» de l\'enquesta</string>
+  <string name="ActionDeletedPollOutOptionMsg">Heu eliminat «%1$s» de l\'enquesta «%2$s»</string>
+
+  <string name="ActionChecklistMarkDoneTasksOut_one">Heu marcat %1$s tasca com a feta</string>
+  <string name="ActionChecklistMarkDoneTasksOut_other">Heu marcat %1$s tasques com a fetes</string>
+  <string name="ActionChecklistMarkNotDoneTasksOut_one">Heu marcat %1$s tasca com a no feta</string>
+  <string name="ActionChecklistMarkNotDoneTasksOut_other">Heu marcat %1$s tasques com a no fetes</string>
+  <string name="format_ActionChecklistMarkTasksOut">Heu marcat %1$s i %2$s</string>
+  <string name="format_ActionChecklistMarkTasksOutDone_one">%1$s com a feta</string>
+  <string name="format_ActionChecklistMarkTasksOutDone_other">%1$s com a fetes</string>
+  <string name="format_ActionChecklistMarkTasksOutNotDone_one">%1$s com a no feta</string>
+  <string name="format_ActionChecklistMarkTasksOutNotDone_other">%1$s com a no fetes</string>
+
+  <string name="ActionChecklistMarkDoneTasks_one">%2$s ha marcat %1$s tasca com a feta</string>
+  <string name="ActionChecklistMarkDoneTasks_other">%2$s ha marcat %1$s tasques com a fetes</string>
+  <string name="ActionChecklistMarkNotDoneTasks_one">%2$s ha marcat %1$s tasca com a no feta</string>
+  <string name="ActionChecklistMarkNotDoneTasks_other">%2$s ha marcat %1$s tasques com a no fetes</string>
+  <string name="format_ActionChecklistMarkTasks">%1$s ha marcat %2$s i %3$s</string>
+  <string name="format_ActionChecklistMarkTasksDone_one">%1$s com a feta</string>
+  <string name="format_ActionChecklistMarkTasksDone_other">%1$s com a fetes</string>
+  <string name="format_ActionChecklistMarkTasksNotDone_one">%1$s com a no feta</string>
+  <string name="format_ActionChecklistMarkTasksNotDone_other">%1$s com a no fetes</string>
+
+  <string name="ActionChecklistMarkDone">%1$s ha marcat %2$s com a feta</string>
+  <string name="ActionChecklistMarkDoneOut">Heu marcat %1$s com a feta</string>
+  <string name="ActionChecklistMarkNotDone">%1$s ha marcat %2$s com a no feta</string>
+  <string name="ActionChecklistMarkNotDoneOut">Heu marcat %1$s com a no feta</string>
+  <string name="ActionChecklistMark">%1$s ha marcat %2$s com a feta, i %3$s com a no feta</string>
+  <string name="ActionChecklistMarkOut">Heu marcat %1$s com a feta, i %2$s com a no feta</string>
+
+  <string name="ActionChecklistAdd">%1$s ha afegit %2$s a la llista</string>
+  <string name="ActionChecklistAddOut">Heu afegit %1$s a la llista</string>
+
+  <string name="ActionChecklistAddMsg">%1$s ha afegit %2$s a la llista «%3$s»</string>
+  <string name="ActionChecklistAddOutMsg">Heu afegit %1$s a la llista «%2$s»</string>
+
+  <string name="format_ActionChecklistItem">«%1$s»</string>
+  <string name="format_ActionChecklistItemSeparator">", "</string>
+  <string name="format_ActionChecklistItemSeparatorLast">" i "</string>
+
+  <string name="ActionChatAddedToCommunity">El xat s\'ha afegit a la comunitat «%1$s»</string>
+  <string name="ActionChatAddedToCommunityUnknown">S\'ha afegit el xat a la comunitat</string>
+  <string name="ActionChatRemovedFromCommunity">El xat s\'ha eliminat de la comunitat</string>
+
+  <string name="ActionSharingRequestExpired">La sol·licitud per a compartir ha caducat</string>
+  <string name="ActionSharingRequestOut">Heu demanat activar poder compartir</string>
+  <string name="ActionSharingRequest">%1$s vol activar poder compartir</string>
+  <string name="ActionSharingEnabled">%1$s ha activat poder compartir</string>
+  <string name="ActionSharingEnabledOut">Heu activat poder compartir</string>
+  <string name="ActionSharingDisabled">%1$s ha desactivat poder compartir</string>
+  <string name="ActionSharingDisabledOut">Heu desactivat poder compartir</string>
+  <string name="ActionSharingStillEnabled">Encara està activat poder compartir</string>
+  <string name="ActionSharingStillDisabled">Encara està desactivat poder compartir</string>
+
+  <string name="ActionCreatedManagedBot">Heu creat el bot %1$s, que el %2$s gestionarà</string>
+
+  <string name="ActionChatOwnerChanged">%1$s és el nou propietari del xat</string>
+  <string name="ActionChatOwnerLeft">El propietari ha marxat</string>
+  <string name="ActionChatOwnerLeftTo">El propietari del xat ha marxat. Fins que no torni, %1$s esdevindrà el propietari nou</string>
+
+  <string name="format_refundedStars_one">%1$s estrella</string>
+  <string name="format_refundedStars_other">%1$s estrelles</string>
+  <string name="ActionPaidMessagesRefunded_one">%2$s ha reemborsat %3$s per %1$s missatge</string>
+  <string name="ActionPaidMessagesRefunded_other">%2$s ha reemborsat %3$s per %1$s missatges</string>
+  <string name="ActionPaidMessagesRefundedOut_one">Heu reemborsat %2$s per %1$s missatge</string>
+  <string name="ActionPaidMessagesRefundedOut_other">Heu reemborsat %2$s per %1$s missatges</string>
+
+  <string name="ActionPriceChanged_one">%2$s ha canviat el preu a %1$s estrella per missatge</string>
+  <string name="ActionPriceChanged_other">%2$s ha canviat el preu a %1$s estrelles per missatge</string>
+  <string name="ActionPriceChangedOut_one">Heu canviat el preu a %1$s estrella per missatge</string>
+  <string name="ActionPriceChangedOut_other">Heu canviat el preu a %1$s estrelles per missatge</string>
+
+  <string name="ActionTopicCreatedIcon">S\'ha creat el tema %1$s %2$s</string>
+  <string name="ActionTopicCreated">S\'ha creat el tema %1$s</string>
+  <string name="ActionTopicCreateIcon">%3$s ha creat el tema %1$s %2$s</string>
+  <string name="ActionTopicCreate">%2$s ha creat el tema %1$s</string>
+  <string name="ActionTopicCreateIconOut">Heu creat el tema %1$s %2$s</string>
+  <string name="ActionTopicCreateOut">Heu creat el tema %1$s</string>
+
+  <string name="ActionTopicHidden">%1$s ha amagat el tema general</string>
+  <string name="ActionTopicUnhidden">%1$s ha fet visible el tema general</string>
+  <string name="ActionTopicHiddenOut">Heu amagat el tema general</string>
+  <string name="ActionTopicUnhiddenOut">Heu mostrat el tema general</string>
+
+  <string name="ActionTopicRenamed">%2$s ha canviat el nom del tema a %1$s</string>
+  <string name="ActionTopicRenamedOut">Heu canviat el nom del tema a %1$s</string>
+  <string name="ActionTopicChangedIcon">%2$s ha canviat la icona del tema a %1$s</string>
+  <string name="ActionTopicChangedIconOut">Heu canviat la icona del tema a %1$s</string>
+  <string name="ActionTopicChangedIconName">%3$s ha canviat el nom i la icona del tema a %1$s %2$s</string>
+  <string name="ActionTopicChangedIconNameOut">Heu canviat el nom i la icona del tema a %1$s %2$s</string>
+
+  <string name="ActionUnknownTopicClosedOut">Heu tancat el tema</string>
+  <string name="ActionUnknownTopicClosed">%1$s ha tancat el tema</string>
+  <string name="ActionUnknownTopicReopenedOut">Heu reobert el tema</string>
+  <string name="ActionUnknownTopicReopened">%1$s ha reobert el tema</string>
+
+  <string name="ActionTopicClosedOut">Heu tancat %1$s %2$s</string>
+  <string name="ActionTopicClosed">%3$s ha tancat %1$s %2$s</string>
+  <string name="ActionTopicReopenedOut">Heu reobert %1$s %2$s</string>
+  <string name="ActionTopicReopened">%3$s ha reobert %1$s %2$s</string>
+
+  <string name="ActionGeneralTopicClosedOut">Heu tencat el tema general</string>
+  <string name="ActionGeneralTopicClosed">%1$s ha tancat el tema general</string>
+  <string name="ActionGeneralTopicReopenedOut">Heu reobert el tema general</string>
+  <string name="ActionGeneralTopicReopened">%1$s ha reobert el tema general</string>
 
   <string name="ActionPinnedVideo">%1$s ha fixat un **vídeo**</string>
   <string name="ActionPinnedRound">%1$s ha fixat un **missatge de vídeo**</string>
@@ -1546,14 +1689,16 @@
   <string name="EnableNotifications2_one">Deixa de silenciar %1$s xat</string>
   <string name="EnableNotifications2_other">Deixa de silenciar %1$s xats</string>
   <string name="CustomNotificationsHint">Aquests paràmetres substituiran els globals de Configuració &gt; Notificacions.</string>
+  <string name="CallRingtoneUserHint">Podeu definir un to personalitzat per a usuaris específics en el seu perfil.</string>
   <string name="CustomNotifications">Notificacions personalitzades</string>
   <string name="Send">Envia</string>
   <string name="ClearRecentStickers">Esborra els adhesius recents</string>
   <string name="ClearRecentEmojiStatuses">Esborra els estats recents</string>
-  <string name="CropSquare">Quadrat</string>
+  <string name="CropSquare">1:1</string>
   <string name="Wallpaper">Fons de pantalla</string>
   <string name="ChatPreview">Vista prèvia del xat</string>
-  <string name="AndroidVersionWarning">Aquesta funció de moment només està disponible a Android %1$s (%2$s) o superior</string>
+  <string name="AndroidVersionWarning">Aquesta funció només està disponible en Android %1$s (%2$s) o superior</string>
+  <string name="AndroidVersionWarningTitle">Versió d\'Android no compatible</string>
   <string name="RemoveStickerSet">Voleu eliminar el paquet d\'adhesius %1$s?</string>
   <string name="RemoveEmojiSet">Voleu eliminar el paquet d\'emojis %1$s?</string>
   <string name="RemoveStickerSetAction">Elimina</string>
@@ -1638,7 +1783,9 @@
   <string name="VoiceCalls">Trucades</string>
   <string name="VoiceCallPrivacyDesc">Trieu exactament qui pot o no pot trucar-vos.</string>
   <string name="Ringtone">To de trucada</string>
-  <string name="RingtoneDisabled">Desactivat</string>
+  <string name="RingtoneSilent">Silenciós</string>
+  <string name="RingtoneTelegramCall">Trucada de Telegram</string>
+  <string name="RingtoneSystemDefault">Predefinit del sistema</string>
   <string name="Calls">Trucades</string>
   <string name="Allow">Permet</string>
   <string name="ContactAdded">S\'ha afegit el contacte</string>
@@ -1647,12 +1794,17 @@
   <string name="SuggestInvitingUserCommon_other">%2$s encara no és al Telegram. Voleu convidar-lo amb un SMS? Pot tenir fins a %1$s contactes al Telegram.</string>
   <string name="OutgoingCall">Trucada feta</string>
   <string name="IncomingCall">Trucada rebuda</string>
+  <string name="CallOngoingIncoming">Trucada en curs</string>
+  <string name="CallOngoingOutgoing">Trucada sortint</string>
   <string name="MissedCall">Trucada perduda</string>
   <string name="CallMessageOutgoingMissed">Trucada cancel·lada</string>
   <string name="CallMessageIncomingDeclined">Trucada rebutjada</string>
   <string name="Declined">Rebutjada</string>
   <string name="DeclineCall">Rebutja-la</string>
   <string name="AnswerCall">Respon</string>
+  <string name="CallUnlock">Desbloca</string>
+  <string name="CallUnlockToAnswer">Desbloqueu l\'aplicació per a agafar la trucada</string>
+  <string name="CallTapToSeeCaller">Toqueu per a veure qui truca</string>
   <string name="OutgoingCallBusy">Trucada feta (ocupat)</string>
   <string name="Missed">Perduda</string>
   <string name="Cancelled">Cancel·lada</string>
@@ -1701,6 +1853,7 @@
   <string name="VoipUseLessData">Menys dades en les trucades</string>
   <string name="UseLessDataForCallsDesc">Usar menys dades pot millorar l\'experiència en xarxes dolentes, però pot reduir una mica la qualitat de l\'àudio.</string>
   <string name="VoipEndCall">Penja</string>
+  <string name="VoipMicrophoneOff">El micròfon està desactivat. Obriu la trucada per a activar-lo</string>
   <string name="HangUp">Finalitza-la</string>
   <string name="ChatQuickActions">Accions en lliscar</string>
   <string name="LoopAnimatedStickers">Repeteix els adhesius animats</string>
@@ -2004,6 +2157,7 @@
   <string name="RightVoiceChats">Gestionar xats de vídeo</string>
   <string name="RightLiveStreams">Gestionar els directes</string>
   <string name="RightDirectMessages">Gestionar els missatges directes</string>
+  <string name="RightWelcomeMessages">Gestionar els missatges de benvinguda</string>
   <string name="RightTags">Editar les etiquetes dels membres</string>
   <string name="RightTagsOwn">Editar les etiquetes pròpies</string>
   <string name="RightTopics">Gestionar els temes</string>
@@ -2057,6 +2211,8 @@
   <string name="DescriptionEmptyHint">Introduïu la descripció aquí</string>
   <string name="ScreenCapture">Permet capturar la pantalla</string>
   <string name="ScreenCaptureInfo">Si aquesta opció està activada, podreu fer captures de pantalla de l\'aplicació, però el sistema mostrarà els vostres xats al commutador de tasques, fins i tot si teniu activat el codi d\'accés.\n\nPotser heu de reiniciar l\'aplicació perquè sigui efectiu.</string>
+  <string name="PasscodeRequireForCalls">Demana\'l per a les trucades entrants</string>
+  <string name="PasscodeRequireForCallsInfo">Si s\'activa, no podreu respondre les trucades sense desblocar l\'aplicació amb un codi d\'accés.</string>
   <string name="Remove">Elimina</string>
   <string name="RemoveMember">Expulsa</string>
   <string name="RemoveCall">Elimina</string>
@@ -2174,7 +2330,9 @@
   <string name="EventLogRestrictedSendPolls">Enviar enquestes</string>
   <string name="EventLogPermissionSendPolls">Enviar enquestes</string>
   <string name="EventLogRestrictedChangeInfo">Canviar la informació</string>
+  <string name="EventLogRestrictedEditTag">Editar la pròpia etiqueta</string>
   <string name="EventLogPermissionChangeInfo">Canviar la informació</string>
+  <string name="EventLogPermissionEditTag">Editar la pròpia etiqueta</string>
   <string name="EventLogPermissionTopicsCreate">Crear temes</string>
   <string name="EventLogRestrictedTopics">Crear temes</string>
   <string name="EventLogRestrictedPinMessages">Fixar missatges</string>
@@ -2212,12 +2370,14 @@
   <string name="EventLogPromotedRemainAnonymous">Enviar anònimament</string>
   <string name="EventLogPromotedManageVoiceChats">Gestionar xats de vídeo</string>
   <string name="EventLogPromotedManageLiveStreams">Gestionar directes</string>
+  <string name="EventLogPromotedManageWelcomeMessages">Gestionar els missatges de benvinguda</string>
   <string name="EventLogPromotedManageDirectMessages">Gestionar els missatges directes</string>
   <string name="EventLogPromotedTitle">Títol: %1$s</string>
   <string name="EventLogPromotedTitleChange">Títol: %1$s → %2$s</string>
   <string name="EventLogPromotedBanUsers">Bandejar usuaris</string>
   <string name="EventLogPromotedAddUsers">Afegir usuaris</string>
   <string name="EventLogPromotedPinMessages">Fixar missatges</string>
+  <string name="EventLogPromotedManageTags">Editar etiquetes de membres</string>
   <string name="EventLogFilterAll">Totes les accions</string>
   <string name="EventLogFilterNewRestrictions">Restriccions noves</string>
   <string name="EventLogFilterNewAdmins">Drets d\'administració</string>
@@ -2266,6 +2426,18 @@
   <string name="EventLogUsernamesActivatedYou_other">Heu activat %1$s noms d\'usuari: %2$s</string>
   <string name="EventLogUsernamesDeactivatedYou_one">Heu desactivat %1$s nom d\'usuari: %2$s</string>
   <string name="EventLogUsernamesDeactivatedYou_other">Heu desactivat %1$s noms d\'usuari: %2$s</string>
+
+  <string name="EventLogTagYouRemoved">Heu eliminat l\'etiqueta per a %2$s «%1$s»</string>
+  <string name="EventLogTagYouSet">Heu definit una etiqueta per a %2$s «%1$s»</string>
+  <string name="EventLogTagRemovedYour">%2$s ha eliminat la vostra etiqueta «%1$s»</string>
+  <string name="EventLogTagRemoved">%2$s ha eliminat l\'etiqueta per a %3$s «%1$s»</string>
+  <string name="EventLogTagSetYour">%2$s ha definit la vostra etiqueta «%1$s»</string>
+  <string name="EventLogTagSet">%2$s ha definit una etiqueta per a %3$s «%1$s»</string>
+
+  <string name="EventLogTranslationOn">%1$s ha activat la traducció automàtica</string>
+  <string name="EventLogTranslationOff">%1$s ha desactivat la traducció automàtica</string>
+  <string name="EventLogTranslationOnYou">Heu activat la traducció automàtica</string>
+  <string name="EventLogTranslationOffYou">Heu desactivat la traducció automàtica</string>
 
   <string name="EventLogForumEnabled">%1$s ha activat els temes</string>
   <string name="EventLogForumDisabled">%1$s ha desactivat els temes</string>
@@ -2450,10 +2622,14 @@
   <string name="EditMarkdownHint2">Editeu el text dels missatges usant les dreceres: `**`**negreta**`**`, `__`__cursiva__`__`, `~~`~~ratllat~~`~~`, ````amplada fixa````, `||`||espòiler||`||`, `[`text`](`url`)`</string>
   <string name="MessageNotFound">No s\'ha trobat el missatge</string>
   <string name="MessageReplyPrivate">Aquest missatge és d\'un xat privat</string>
-  <string name="SyncHintTitle">Trobeu contactes</string>
-  <string name="SyncHint">Per a ajudar-vos a connectar amb amics i familiars, permeteu al %1$s accedir als contactes.</string>
-  <string name="SyncHintRetry">Per facilitar-vos d\'enviar missatges a amics i família al Telegram, permeteu l\'accés als contactes.\n\nToqueu Configuració &gt; Permisos, i activeu Contactes.</string>
-  <string name="SyncHintUnavailable">Aneu a Configuració &gt; Permisos, i activeu Contactes perquè el Telegram tingui accés als vostres contactes.</string>
+
+  <string name="SyncHintTitle2">Voleu sincronitzar els contactes amb Telegram?</string>
+  <string name="SyncBtn">Sincronitza</string>
+  <string name="SyncLearnMore">Política de privadesa</string>
+  <string name="SyncHint3">Els contactes al vostre dispositiu (números de telèfon, noms i cognoms) es pujaran de manera contínua als servidors de **Telegram** perquè els pugueu trobar a la secció **Contactes**, o per a rebre una notificació quan s\'hi uneixin.\n\nLes dades només es comparteixen amb **Telegram**, mai amb tercers. En eliminar un contacte del dispositiu mentre la sincronització es troba activa, també s\'eliminarà dels servidors de **Telegram**.\n\nSempre podeu desactivar la sincronització o esborrar les dades dels servidors de **Telegram** via **Configuració &gt; Privadesa i seguretat &gt; Elimina els contactes sincronitzats**.\n\nPer a activar la sincronització, cal que permeteu **%1$s** accedir als contactes del dispositiu.</string>
+  <string name="SyncHintRetry2">Per a activar la sincronització dels contactes i pujar-los a Telegram, doneu accés als contactes.\n\nToqueu en **Configuració** &gt;&#160;**Permisos** i activeu **Contactes**.</string>
+  <string name="SyncHintUnavailable2">Toqueu en Configuració &gt;&#160;Permisos, i activeu Contactes per a permetre a **%1$s** accedir als contactes i trobar-los al Telegram.</string>
+
   <string name="Continue">Continua</string>
   <string name="NoChatsText">**No hi ha cap xat**\n\nConvideu als amics i la família a unir-se a Telegram</string>
   <string name="ShowContacts">Inicia un xat</string>
@@ -2472,7 +2648,7 @@
   <string name="CustomTitleTooBig">L\'etiqueta de membre és massa llarga</string>
   <string name="CustomTitleEmoji">L\'etiqueta de membre no pot incloure emojis</string>
   <string name="SecretLinkPreviewAlert">Voleu activar la vista prèvia ampliada d\'enllaços als xats secrets? Tingueu present que es genera als servidors de Telegram.</string>
-  <string name="SecretChatContextBotAlert">Tingueu present que els bots en línia són propietat de tercers. Perquè el bot funcioni, tot allò que escriviu després del seu nom d\'usuari s\'enviarà al seu desenvolupador.</string>
+  <string name="SecretChatContextBotAlert">Tingueu present que els bots integrats són propietat de tercers. Perquè el bot funcioni, tot allò que escriviu després del seu nom d\'usuari s\'enviarà al seu desenvolupador.</string>
   <string name="ClearRecentEmojiAction">Esborra els emojis recents</string>
   <string name="ClearRecentReactionsAction">Esborra les reaccions recents</string>
   <string name="PaintModeDoodle">Gargot</string>
@@ -2529,16 +2705,20 @@
   <string name="NotificationChannelCommonPrivate">Paràmetres de notificació predeterminats per a tots els xats privats i mencions.</string>
   <string name="NotificationChannelCommonGroups">Configuració de notificacions predefinida per a tots els xats grupals.</string>
   <string name="NotificationChannelCommonChannels">Configuració de notificacions predefinida per a tots els canals.</string>
+  <string name="NotificationChannelCommonCalls">Configuració del to predefinit per a totes les trucades entrants.</string>
   <string name="NotificationChannelSecretChat">Paràmetres de notificació personalitzats per als xats secrets amb %1$s.</string>
   <string name="NotificationChannelUser">Configuració de les notificacions per a missatges i mencions de %1$s.</string>
+  <string name="NotificationChannelUserCalls">Configuració del to personalitzat per a les trucades de %1$s.</string>
   <string name="NotificationChannelGroupChat">Paràmetres de notificació personalitzats per al grup «%1$s».</string>
   <string name="NotificationChannelGroupChatPublic">Paràmetres de notificació personalitzats per al grup «%1$s» (%2$s).</string>
   <string name="NotificationChannelChannelChat">Paràmetres de notificació personalitzats per al canal «%1$s».</string>
   <string name="NotificationChannelChannelChatPublic">Paràmetres de notificació personalitzats per al canal «%1$s» (%2$s).</string>
   <string name="NotificationChannelCustom">Personalitzat: %1$s</string>
+  <string name="NotificationChannelCustomCalls">Trucades: %1$s</string>
   <string name="NotificationChannelPlayback">Reproductor de música</string>
-  <string name="NotificationChannelCall">Trucada entrant</string>
-  <string name="NotificationChannelOutgoingCall">Trucada feta</string>
+  <string name="NotificationChannelIncomingCalls">Trucades entrants</string>
+  <string name="NotificationChannelOngoingCalls">Trucades sortints</string>
+  <string name="NotificationChannelIncomingCallScreen">Pantalla de trucades entrants</string>
   <string name="NotificationChannelMore">Més paràmetres</string>
   <string name="RingtoneCustom">Personalitzat</string>
   <string name="IncognitoKeyboard">Teclat d\'incògnit</string>
@@ -2767,6 +2947,7 @@
   <string name="ProxyRemoveInfo">Voleu eliminar aquesta configuració de servidor?</string>
   <string name="ErrorUsersTooFew">No podeu afegir els usuaris seleccionats als grups per la seva configuració de privadesa.</string>
   <string name="SyncContacts">Sincronitza els contactes</string>
+  <string name="SyncContactsProgress">S\'estan pujant els contactes…</string>
   <string name="SyncContactsInfoOff">Activeu-ho per a sincronitzar els contactes d\'aquest dispositiu amb el vostre compte.</string>
   <string name="SyncContactsInfoOn">Els contactes d\'aquest dispositiu s\'afegiran al vostre compte.</string>
   <string name="SyncContactsDelete">Elimina els contactes sincronitzats</string>
@@ -2786,7 +2967,7 @@
   <string name="PrivacyClearPayment">Informació de pagament</string>
   <string name="PrivacyPaymentsClearAlert">Voleu eliminar la informació d\'enviament i demanar als proveïdors de pagaments que eliminin les dades de les vostres targetes? Tingueu present que Telegram mai desa les dades de les targetes.</string>
   <string name="SuggestContacts">Suggereix contactes freqüents</string>
-  <string name="SuggestContactsAlert">Això eliminarà totes les dades sobre les persones amb qui us comuniqueu sovint, així com els bots en línia que feu servir.</string>
+  <string name="SuggestContactsAlert">Això eliminarà totes les dades sobre les persones amb qui us comuniqueu sovint, així com els bots integrats que feu servir.</string>
   <string name="SuggestContactsDone">Elimina i desactiva</string>
   <string name="MarkAsRead">Marca\'l com a llegit</string>
   <string name="MarkAsUnread">Marca-ho per llegir</string>
@@ -2919,8 +3100,8 @@
   <string name="DragChatsHint">Arrossegueu els xats per a reordenar-los</string>
   <string name="OpenMap">Obre-ho a Maps</string>
   <string name="MapPreviewProvider">Proveïdor de mapes</string>
-  <string name="MapPreviewProviderInfo">Quan rebeu un mapa o una ubicació en directe, per tal de mostrar la vista prèvia del mapa, el proveïdor seleccionat l\'ha de generar.\n\nPer a fer-ho serà necessari enviar-li una petició anònima amb les coordenades d\'ubicació rebudes.</string>
-  <string name="MapPreviewProviderHint">Trieu un proveïdor per a mostrar la vista prèvia dels mapes als xats secrets.\n\nCal enviar una petició anònima amb les coordenades rebudes al proveïdor seleccionat.</string>
+  <string name="MapPreviewProviderInfo">Quan rebeu un mapa o una ubicació en directe, per tal de mostrar la vista prèvia del mapa, el proveïdor seleccionat l\'ha de generar.\n\n\nCal enviar una sol·licitud anònima amb les coordenades rebudes al proveïdor seleccionat.</string>
+  <string name="MapPreviewProviderHint">Trieu un proveïdor per a mostrar la vista prèvia dels mapes als xats secrets.\n\nCal enviar una sol·licitud anònima amb les coordenades rebudes al proveïdor seleccionat.</string>
   <string name="MapPreviewProviderNone">Sense vista prèvia</string>
   <string name="MapPreviewProviderUnset">No especificat</string>
   <string name="MapPreviewProviderGoogle">Google Maps</string>
@@ -2960,6 +3141,7 @@
   <string name="LocalizationFileNamePlaceholder">NOM_DEL_FITXER</string>
   <string name="url_faq">https://telegram.org/faq#general-questions</string>
   <string name="url_privacyPolicy">https://telegram.org/privacy</string>
+  <string name="url_contactsPrivacy">https://telegram.org/privacy#3-4-phone-number-and-contacts</string>
   <string name="url_translationsPrefix">https://translations.telegram.org/ca/android_x/unsorted/</string>
   <string name="url_faqPhoneNumber">https://telegram.org/faq#q-i-have-a-new-phone-number-what-do-i-do</string>
   <string name="url_promote">https://ads.telegram.org</string>
@@ -3007,6 +3189,12 @@
   <string name="ApplicationFolderExternal">Elements multimèdia de l\'aplicació</string>
   <string name="ApplicationFolderWarning">**Compte!**\n\nLa carpeta a la qual esteu a punt d\'accedir conté les vostres dades privades del Telegram.\n\nNo envieu fitxers d\'aquesta carpeta a ningú, a no ser que sapigueu el que esteu fent.</string>
   <string name="ApplicationFolderWarningConfirm">Continua</string>
+
+  <string name="SessionSnapshot">Captura de la sessió</string>
+  <string name="SessionSnapshots">Instantània de sessió</string>
+  <string name="SessionSnapshotDesc">Envia les dades privades d\'autorització</string>
+  <string name="SessionSnapshotWarning">**Atenció!**\n\nLa captura que esteu a punt d\'enviar conté l\'accés al vostre compte de Telegram.\n\nNo l\'envieu o reenvieu a ningú, llevat que sapigueu el que feu.</string>
+  <string name="SessionSnapshotInfo">Les instantànies de sessió són arxius que inclouen totes les vostres dades d\'autorització que mai no heu de compartir amb ningú.\nLes voleu eliminar?</string>
 
   <string name="SaveOutgoingPhotos">Desa les fotos editades a la galeria</string>
   <string name="RememberAlbumSetting">Recorda l\'agrupament de fitxers</string>
@@ -3381,6 +3569,15 @@
   <string name="OpenCloudChat">Obre el xat al núvol</string>
 
   <string name="SystemNotificationSettings">Notificacions del sistema</string>
+  <string name="FullScreenAlerts">Alertes a pantalla completa</string>
+  <string name="FullScreenNotifications">Notificacions a pantalla completa</string>
+  <string name="RequirePasscodeToAnswerDisabled">Activeu el codi d\'accés per a activar-ho</string>
+  <string name="CallSettingsReset">Restableix als predefinits</string>
+  <string name="CallSettingsResetConfirm">Voleu restablir la configuració de les trucades als valors predefinits?</string>
+  <string name="CallSettingsResetConfirmCustom_one">Voleu restablir la configuració de les trucades als valors predefinits, incloent-hi %1$s personalitzada?</string>
+  <string name="CallSettingsResetConfirmCustom_other">Voleu restablir la configuració de les trucades als valors predefinits, incloent-hi %1$s personalitzades?</string>
+  <string name="CallSettingsResetOthers_one">Restableix per a %1$s compte més</string>
+  <string name="CallSettingsResetOthers_other">Restableix per a %1$s comptes més</string>
   <string name="BadgeCounter">Indicador a la icona</string>
   <string name="BadgeCounterMuted">Inclou els xats silenciats</string>
   <string name="BadgeCounterMessages">Compta els missatges per llegir</string>
@@ -3441,6 +3638,7 @@
   <string name="format_pinned">Fixat: %1$s</string>
   <string name="format_notificationTitlePinned">%1$s (missatge fixat)</string>
 
+  <string name="error_PremiumActive">Ja teniu activa una subscripció al&#160;Telegram Premium fins al %1$s.</string>
   <string name="error_USER_NOT_MUTUAL_CONTACT">Si una persona abandona un grup, heu de ser als seus contactes del Telegram per a tornar a afegir-la-hi.\n\nEncara s\'hi podria unir amb l\'enllaç d\'invitació del grup, sempre que no sigui als usuaris expulsats.</string>
   <string name="error_CHAT_SEND_POLL_FORBIDDEN">L\'administració del grup us ha restringit la publicació d\'enquestes.</string>
   <string name="error_LANG_CODE_NOT_SUPPORTED">Aquest paquet de llengua no existeix</string>
@@ -3500,10 +3698,10 @@
 
   <string name="ResetNotificationsConfirm">Voleu restablir els paràmetres de notificació, inclosos els personalitzats dels vostres contactes, grups i canals?</string>
 
-  <string name="NotificationsGuideBlockedApp">Les notificacions del Telegram estan blocades a la configuració del sistema. Toqueu la configuració de notificació del sistema per desblocar-les.</string>
-  <string name="NotificationsGuideBlockedCategory">Les notificacions d\'aquest compte del Telegram s\'han blocat a la configuració del sistema.\n\nPer a activar-les:\n• Toqueu «Notificacions del sistema».\n• Trobeu la categoria «%1$s».\n• Activeu-la per a desblocar-les.</string>
-  <string name="NotificationsGuideBlockedAll">Les notificacions del Telegram s\'han blocat a la configuració del dispositiu.\n\nPer a activar-les:\n• Toqueu «Notificacions del sistema».\n• Activeu «Mostra les notificacions».</string>
-  <string name="NotificationsGuidePermission">Les notificacions del Telegram estan blocades a la configuració del sistema.\n\nPer a activar les notificacions:\n• Aneu a la configuració del sistema – Aplicacions - Telegram X.\n• Toqueu Notificacions – Permet les notificacions.</string>
+  <string name="NotificationsGuideBlockedApp2">Les notificacions de Telegram s\'han blocat en la configuració del sistema. Les trucades rebudes tampoc es mostren:&#160;només poden sonar, i les podeu agafar en l\'aplicació. Toqueu en la configuració de notificacions del sistema per a desblocar-les.</string>
+  <string name="NotificationsGuideBlockedCategory2">Les notificacions del compte actual s\'han desactivat en la configuració del sistema. Les trucades rebudes sí que sonen i es mostren: el&#160;Telegram X les fa sonar.\n\nPer a activar-les:\n• Toqueu en la configuració de les notificacions del sistema\n• Trobeu la categoria de notificacions «%1$s»\n• Activeu el commutador per a desblocar les notificacions.</string>
+  <string name="NotificationsGuideBlockedAll2">Les notificacions de Telegram s\'han blocat en la configuració del sistema. Les trucades rebudes tampoc es mostren: només poden sonar, i les podeu agafar en l\'aplicació.\n\nPer a activar-les:\n• Toqueu en la configuració de les notificacions del sistema.\n• Activeu «Mostra notificacions».</string>
+  <string name="NotificationsGuidePermission2">Les notificacions de Telegram s\'han blocat en la configuració del sistema. Les trucades rebudes tampoc es mostren: només poden sonar, i les podeu agafar en l\'aplicació.\n\nPer a activar-les:\n• Aneu a la configuració del sistema – Aplicacions – Telegram X.\n• Toqueu en Notificacions – Permet les notificacions.</string>
   <string name="NotificationsGuideSyncGlobalOff">Heu desactivat la sincronització de dades en la configuració del sistema. Les notificacions podrien no arribar si l\'aplicació es tanca.\n\nEl mode d\'optimització de bateria del vostre aparell podria desactivar la sincronització.</string>
   <string name="NotificationsGuideSyncAppOff">Heu desactivat la sincronització de dades del Telegram X. Les notificacions podrien no arribar si tanqueu l\'aplicació.\n\nEl mode d\'optimització de bateria del dispositiu podria desactivar la sincronització.</string>
   <string name="NotificationsGuideFirebaseUnavailable">Els serveis de Google Play no estan disponibles. Comproveu que els teniu instal·lats i actualitzats.\n\nLes notificacions poden arribar amb grans retards o no arribar-hi.</string>
@@ -3992,8 +4190,8 @@
   <string name="ArchiveXInFolder_chat">Voleu arxivar %1$s? Romandrà en aquesta llista perquè la carpeta no exclou els xats arxivats.</string>
   <string name="UnarchiveX_user">Voleu restaurar el xat amb %1$s?</string>
   <string name="UnarchiveX_chat">Voleu restaurar el %1$s?</string>
-  <string name="UnarchiveXInFolder_user">Voleu deixar d\'arxivar el xat amb %1$s? Romandrà en la carpeta actual.</string>
-  <string name="UnarchiveXInFolder_chat">Voleu deixar d\'arxivar %1$s? Romandrà en la carpeta actual.</string>
+  <string name="UnarchiveXInFolder_user">Voleu restaurar el xat amb %1$s? Romandrà en la carpeta actual.</string>
+  <string name="UnarchiveXInFolder_chat">Voleu restaurar %1$s? Romandrà en la carpeta actual.</string>
 
   <string name="SharePhoneNumber">Comparteix el meu número</string>
   <string name="SharePhoneNumberAction">Comparteix el meu número</string>
@@ -4193,8 +4391,8 @@
   <string name="UnarchiveXChats_other">Restaura %1$s xats</string>
   <string name="ArchiveXChatsInFolder_one">Voleu arxivar %1$s xat? Romandrà en aquesta llista perquè la carpeta no exclou els xats arxivats.</string>
   <string name="ArchiveXChatsInFolder_other">Voleu arxivar %1$s xats? Romandran en aquesta llista perquè la carpeta no exclou els xats arxivats.</string>
-  <string name="UnarchiveXChatsInFolder_one">Voleu deixar d\'arxivar %1$s xat? Romandrà en la carpeta actual.</string>
-  <string name="UnarchiveXChatsInFolder_other">Voleu deixar d\'arxivar %1$s xats? Romandran en la carpeta actual.</string>
+  <string name="UnarchiveXChatsInFolder_one">Voleu restaurar %1$s xat? Romandrà en la carpeta actual.</string>
+  <string name="UnarchiveXChatsInFolder_other">Voleu restaurar %1$s xats? Romandran en la carpeta actual.</string>
   <string name="ArchivedXChats_one">S\'ha arxivat %1$s xat</string>
   <string name="ArchivedXChats_other">S\'han arxivat %1$s xats</string>
   <string name="UnarchivedXChats_one">S\'ha restaurat %1$s xat</string>
@@ -4311,16 +4509,16 @@
 
   <string name="SendInXMinutes_one">Envia-ho en %1$s minut</string>
   <string name="SendInXMinutes_other">Envia-ho en %1$s minuts</string>
-  <string name="SendInXHours_one">Envia-ho en %1$s hora</string>
-  <string name="SendInXHours_other">Envia-ho en %1$s hores</string>
+  <string name="SendInXHours_one">Envia-ho d\'aquí a %1$s hora</string>
+  <string name="SendInXHours_other">Envia-ho d\'aquí a %1$s hores</string>
   <string name="SendInXYears_one">Envia en %1$s any</string>
   <string name="SendInXYears_other">Envia en %1$s anys</string>
   <string name="SendAtCustomTime">Envia-ho en una data concreta…</string>
 
   <string name="RemindInXMinutes_one">Recorda-m\'ho en %1$s minut</string>
   <string name="RemindInXMinutes_other">Recorda-m\'ho en %1$s minuts</string>
-  <string name="RemindInXHours_one">Recorda-m\'ho en %1$s hora</string>
-  <string name="RemindInXHours_other">Recorda-m\'ho en %1$s hores</string>
+  <string name="RemindInXHours_one">Recorda-m\'ho d\'aquí a %1$s hora</string>
+  <string name="RemindInXHours_other">Recorda-m\'ho d\'aquí a %1$s hores</string>
   <string name="RemindInXYears_one">Recorda-m\'ho en %1$s any</string>
   <string name="RemindInXYears_other">Recorda-m\'ho en %1$s anys</string>
   <string name="RemindAtCustomTime">Recorda-m\'ho en una data específica…</string>
@@ -4734,8 +4932,8 @@
   <string name="InviteLinkExpires_seconds_other">caduca en %1$s segons</string>
   <string name="InviteLinkExpires_minutes_one">caduca en %1$s minut</string>
   <string name="InviteLinkExpires_minutes_other">caduca en %1$s minuts</string>
-  <string name="InviteLinkExpires_hours_one">caduca en %1$s hora</string>
-  <string name="InviteLinkExpires_hours_other">caduca en %1$s hores</string>
+  <string name="InviteLinkExpires_hours_one">caduca d\'aquí a %1$s hora</string>
+  <string name="InviteLinkExpires_hours_other">caduca d\'aquí a %1$s hores</string>
   <string name="InviteLinkExpires_today">caduca a les %1$s</string>
   <string name="InviteLinkExpires_tomorrow">caduca demà a les %1$s</string>
   <string name="InviteLinkExpires_weekday">caduca el %1$s a les %2$s</string>
@@ -4762,8 +4960,8 @@
   <string name="InviteLinkExpireToday">Caduca avui a les %1$s</string>
   <string name="InviteLinkExpireTomorrow">Caduca demà a les %1$s</string>
   <string name="InviteLinkExpireFuture">Caduca el %1$s a les %2$s</string>
-  <string name="InviteLinkExpireInHours_one">Caduca en %1$s hora</string>
-  <string name="InviteLinkExpireInHours_other">Caduca en %1$s hores</string>
+  <string name="InviteLinkExpireInHours_one">Caduca d\'aquí a %1$s hora</string>
+  <string name="InviteLinkExpireInHours_other">Caduca d\'aquí a %1$s hores</string>
   <string name="InviteLinkExpireInDays_one">Caduca en %1$s dia</string>
   <string name="InviteLinkExpireInDays_other">Caduca en %1$s dies</string>
   <string name="InviteLinkExpireInWeeks_one">Caduca en %1$s setmana</string>
@@ -4940,6 +5138,22 @@
   <string name="NotificationsErrorUnselected">Les notificacions d\'aquest compte estan desactivades</string>
   <string name="NotificationsErrorError">No s\'han pogut mostrar algunes notificacions</string>
   <string name="NotificationsErrorErrorChat">No s\'ha pogut mostrar la notificació de: %1$s</string>
+  <string name="CallProblemFullScreen">Les trucades no es mostren en la pantalla de blocatge</string>
+  <string name="CallProblemBackground">La trucada podria no entrar si l\'aplicació es troba tancada</string>
+  <string name="CallProblemFullScreenAction">Permet trucades en la pantalla de blocatge</string>
+  <string name="CallProblemBackgroundAction">Obre la configuració de bateria</string>
+  <string name="CallProblemFullScreenGuide">Mentre el telèfon estigui blocat, les trucades entrants només es mostren com a una notificació: el **Telegram X** no té permís per a activar la pantalla i mostrar-les.</string>
+  <string name="CallProblemFullScreenSteps">Obriu **Notificacions a pantalla completa** i activeu **Permet notificacions a pantalla completa d\'aquesta aplicació** perquè no us perdeu trucades si l\'aplicació es troba tancada.</string>
+  <string name="CallProblemFullScreenStepsSamsung">Obriu **Alertes a pantalla completa** i activeu **Permet** perquè no us perdeu trucades si l\'aplicació es troba tancada.</string>
+  <string name="CallProblemBackgroundGuide">L\'activitat al rerefons del **TelegramX** està restringida a la configuració de bateria del telèfon, i per tant podríeu no rebre trucades si l\'aplicació es troba tancada.\n\nToqueu **Obre la configuració de bateria**, després **Bateria**, i traieu la restricció del rerefons del Telegram X.</string>
+  <string name="CallProblemChannel">Les trucades entrants estan silenciades</string>
+  <string name="CallProblemChannelAction">Obre la configuració de les trucades entrants</string>
+  <string name="CallProblemAppChannel">Les trucades entrants no hi apareixen</string>
+  <string name="CallProblemOngoingChannel">Les trucades en curs no tenen cap notificació</string>
+  <string name="CallProblemOngoingChannelAction">Obre la configuració de les trucades sortints</string>
+  <string name="CallProblemOngoingChannelGuide">Les notificacions de les **trucades sortints** estan desactivades en la configuració del sistema, i per tant una trucada en curs no té cap notificació per a tornar-hi o penjar.\n\nToqueu **Obre la configuració de les trucades sortints** i activeu-les.</string>
+  <string name="CallProblemAppChannelGuide">Les notificacions de les **trucades entrants** estan desactivades, fora de la pantalla o amagades de la pantalla de blocatge en la configuració del sistema, i per tant les trucades entrants no es mostraran sobre altres aplicacions ni sobre la pantalla de blocatge.\n\nToqueu **Obre la configuració de les trucades entrants**, permeteu que es mostren en la pantalla i en la pantalla de blocatge.</string>
+  <string name="CallProblemChannelGuide">Les notificacions per a les **trucades entrants** d\'aquest compte s\'han silenciat o desactivat en la configuració del sistema, i per tant les trucades no sonaran i no es mostraran en la pantalla de blocatge.\n\nToqueu **Obre la configuració de les trucades entrants** i permeteu que sonin i apareguin a la pantalla.</string>
 
   <string name="TooManySelectedAccounts">S\'ha de seleccionar almenys un compte.</string>
 
@@ -5024,8 +5238,8 @@
   <string name="session_TerminatesIn_seconds_other">es tancarà en %1$s segons</string>
   <string name="session_TerminatesIn_minutes_one">es tancarà en %1$s minut</string>
   <string name="session_TerminatesIn_minutes_other">es tancarà en %1$s minuts</string>
-  <string name="session_TerminatesIn_hours_one">es tancarà en %1$s hora</string>
-  <string name="session_TerminatesIn_hours_other">es tancarà en %1$s hores</string>
+  <string name="session_TerminatesIn_hours_one">es tancarà d\'aquí a %1$s hora</string>
+  <string name="session_TerminatesIn_hours_other">es tancarà d\'aquí a %1$s hores</string>
 
   <string name="SessionTerminateTtl">Tanca les sessions si són inactives durant</string>
   <string name="SessionTerminatesInWeeks_one">Tanca en %1$s setmana</string>
@@ -5051,7 +5265,7 @@
   <string name="FakeMark">FALS</string>
 
   <string name="LongStreamingPreloadAlert">El vídeo no està optimitzat per a la reproducció en continu. Baixeu-lo sencer per a reproduir-lo.</string>
-  <string name="LongStreamingPreloadAlertClose">D\'acord</string>
+  <string name="LongStreamingPreloadAlertClose">Entesos</string>
 
   <string name="format_percentage">%1$d%%</string>
   <string name="IllegalDrugs">Drogues il·legals</string>
@@ -5135,7 +5349,7 @@
 
   <string name="SentFragmentCode">Rebeu el codi a la secció «Numbers» de Fragment.</string>
   <string name="OpenFragment">Obre el Fragment</string>
-  <string name="AnonymousNumbers">&#127988;&#8205;&#9760;&#65039; Números anònims</string>
+  <string name="AnonymousNumbers">&#128142; Números col·leccionables</string>
 
   <string name="login_DeadEnd">No hem pogut enviar un SMS amb un codi de confirmació al vostre número. __Aviseu-nos__ si us cal ajuda.</string>
 
@@ -5219,7 +5433,7 @@
   <string name="TranslationFailed">La traducció ha fallat</string>
   <string name="TranslateSettingsDesc">Mostra el botó «Tradueix» per als missatges al menú contextual.</string>
   <string name="ChatTranslateStyle1">Missatge emergent</string>
-  <string name="ChatTranslateStyle2">En línia</string>
+  <string name="ChatTranslateStyle2">Integrada</string>
   <string name="ChatTranslateStyle3">Cap traducció</string>
   <string name="ChatTranslateStyleDisabled">Desactivada</string>
   <string name="ChatTranslateOriginal">Original</string>
@@ -5459,7 +5673,7 @@
   <string name="ConvertToBroadcastGroupConfirm">Sí, n\'estic segur, converteix-lo.</string>
   <string name="ConvertToBroadcastGroupAlertTitle">Èxit</string>
   <string name="ConvertToBroadcastGroupAlertText">El grup «%1$s» s\'ha convertit en un grup de difusió.\n\nAra ja no hi ha cap límit en el nombre de membres, però només l\'administració hi pot enviar missatges.</string>
-  <string name="ConvertToBroadcastGroupAlertClose">Comprés</string>
+  <string name="ConvertToBroadcastGroupAlertClose">Entesos</string>
 
   <string name="GiveawayCongratulations">Felicitats</string>
   <string name="GiveawayUnclaimedPrize">Premi no reclamat</string>
@@ -5492,6 +5706,8 @@
   <string name="xGiveawayPrizeStar_other">%1$s **estrelles de Telegram**.</string>
   <string name="xGiveawayPrizeReceivedInfo_one">El premi és una subscripció al **Telegram Premium** per **%1$s** mes.</string>
   <string name="xGiveawayPrizeReceivedInfo_other">El premi és una subscripció al **Telegram Premium** per **%1$s** mesos.</string>
+  <string name="xGiveawayPrizeReceivedInfoDays_one">El premi és una subscripció al **Telegram Premium** per **%1$s** dia.</string>
+  <string name="xGiveawayPrizeReceivedInfoDays_other">El premi és una subscripció al **Telegram Premium** per **%1$s** dies.</string>
 
   <string name="xGiveawayWinnersCountMore_one">i %1$s més.</string>
   <string name="xGiveawayWinnersCountMore_other">i %1$s més.</string>
@@ -5499,8 +5715,14 @@
   <string name="xGiveawayUnclaimedPrizeReceivedInfo_one">El premi és una subscripció al **Telegram Premium** per **%1$s** mes.</string>
   <string name="xGiveawayUnclaimedPrizeReceivedInfo_other">El premi és una subscripció al **Telegram Premium** per **%1$s** mesos.</string>
 
+  <string name="xGiveawayUnclaimedPrizeReceivedInfoDays_one">Aquest premi és una subscripció al **Telegram Premium** per **%1$s** dia.</string>
+  <string name="xGiveawayUnclaimedPrizeReceivedInfoDays_other">Aquest premi és una subscripció al **Telegram Premium** per **%1$s** dies.</string>
+
   <string name="xTelegramPremiumForMonth_one">Telegram Premium per %1$s mes</string>
   <string name="xTelegramPremiumForMonth_other">Telegram Premium per %1$s mesos</string>
+
+  <string name="xTelegramPremiumForDays_one">Telegram Premium per %1$s dia</string>
+  <string name="xTelegramPremiumForDays_other">Telegram Premium per %1$s dies</string>
 
   <string name="format_GiveawayDateTime">%1$s a les %2$s</string>
 
@@ -5571,7 +5793,7 @@
   <string name="EmulatorWarningStrict">Esteu executant el **Telegram X** en un **dispositiu emulat**.\n\n**Nota**: si no teniu un compte de Telegram **existent**, podríeu necessitar un **dispositiu real** per a crear-lo.\n\nSi teniu el telèfon connectat al PC, desconnecteu-lo i reinicieu el Telegram X.</string>
   <string name="EmulatorWarningTitle">Emulador detectat</string>
   <string name="EmulatorWarningBtnReport">Notifica un error</string>
-  <string name="EmulatorWarningBtnOk">Comprés</string>
+  <string name="EmulatorWarningBtnOk">Entesos</string>
   <string name="EmulatorWarningReport">**Nota**: necessitareu un **compte de GitHub** per a notificar l\'error.\n\nTambé podeu copiar l\'enllaç i enviar-lo a tgx-android@pm.me</string>
   <string name="EmulatorWarningReportBtn">Notifica al GitHub</string>
 
@@ -5584,8 +5806,8 @@
   <string name="DeleteFolderAndLeaveXChats_one">Elimina la carpeta i abandona %1$s xat</string>
   <string name="DeleteFolderAndLeaveXChats_other">Elimina la carpeta i abandona %1$s xats</string>
 
-  <string name="ChatFolderInviteLinkJoinChatsHint">Podeu desseleccionar els xats on no us voleu unir.</string>
-  <string name="ChatFolderInviteLinkLeaveChatsHint">Podeu desseleccionar els xats que no voleu abandonar.</string>
+  <string name="ChatFolderInviteLinkJoinChatsHint">Podeu desmarcar els xats on no us voleu unir.</string>
+  <string name="ChatFolderInviteLinkLeaveChatsHint">Podeu desmarcar els xats que no voleu abandonar.</string>
   <string name="ChatFolderInviteLinkInfoNoCounter">Amb aquest enllaç, qualsevol pot afegir la carpeta %1$s i els xats seleccionats a sota.</string>
   <string name="ChatFolderInviteLinkInfo_one">Amb aquest enllaç, qualsevol pot afegir la carpeta %2$s i el xat de sota.</string>
   <string name="ChatFolderInviteLinkInfo_other">Amb aquest enllaç, qualsevol pot afegir la carpeta %2$s i els %1$s xats de sota.</string>
@@ -5612,7 +5834,8 @@
   <string name="xNewChatsToJoin_other">%1$s xats nous a unir</string>
   <string name="xNewChatsAvailableToJoin_one">**%1$s xat nou** disponibles</string>
   <string name="xNewChatsAvailableToJoin_other">**%1$s xats nous** disponibles</string>
-  <string name="xOfYChatsSelected">%1$d/%2$d xats seleccionats</string>
+  <string name="xOfYChatsSelected3_one">%1$s/%2$s xats seleccionat</string>
+  <string name="xOfYChatsSelected3_other">%1$s/%2$s xats seleccionats</string>
   <string name="ThisChatCantBeShared">Aquest xat no es pot compartir</string>
   <string name="ArchiveAsFolder">Arxiu com a carpeta</string>
   <string name="HoldAndDragToReorder">Manteniu premut per a ordenar-ho</string>
@@ -5722,14 +5945,21 @@
   <string name="xBotUsers_one">%1$s usuari mensual</string>
   <string name="xBotUsers_other">%1$s usuaris mensuals</string>
 
+  <string name="DeleteCallHistoryConfirm">**Atenció!**\n\nVoleu eliminar l\'historial de trucades **complet**? Això eliminarà tots els missatges associats a les trucades dels xats corresponents.\n\nAquesta acció no es pot desfer.</string>
+  <string name="DeleteCallHistory">Elimina l\'historial de trucades</string>
+  <string name="DeleteCallHistoryForEveryone">Elimina per a tothom</string>
   <string name="RestrictedContent">Contingut restringit</string>
   <string name="SensitiveContent">Contingut delicat</string>
 
 
   <!-- new from translations.telegram.org -->
 
-  <string name="EditAdminTitle">Edita el títol personalitzat</string>
   <string name="MediaOnceWaitFilDownload">Espereu fins que el fitxer es baixi completament.</string>
-  <string name="PollSettingAnonymous">Votació anònima</string>
-  <string name="PollSettingQuizInfo">En el mode concurs, només hi ha una resposta correcta. El vot no es pot retirar.</string>
+  <string name="NotificationChannelCall">Trucada entrant</string>
+  <string name="NotificationChannelOutgoingCall">Trucada feta</string>
+  <string name="NotificationsGuideBlockedAll">Les notificacions del Telegram s\'han blocat a la configuració del dispositiu.\n\nPer a activar-les:\n• Toqueu «Notificacions del sistema».\n• Activeu «Mostra les notificacions».</string>
+  <string name="NotificationsGuideBlockedApp">Les notificacions del Telegram estan blocades a la configuració del sistema. Toqueu la configuració de notificació del sistema per desblocar-les.</string>
+  <string name="NotificationsGuideBlockedCategory">Les notificacions d\'aquest compte del Telegram s\'han blocat a la configuració del sistema.\n\nPer a activar-les:\n• Toqueu «Notificacions del sistema».\n• Trobeu la categoria «%1$s».\n• Activeu-la per a desblocar-les.</string>
+  <string name="NotificationsGuidePermission">Les notificacions del Telegram estan blocades a la configuració del sistema.\n\nPer a activar les notificacions:\n• Aneu a la configuració del sistema – Aplicacions - Telegram X.\n• Toqueu Notificacions – Permet les notificacions.</string>
+  <string name="RingtoneDisabled">Desactivat</string>
 </resources>

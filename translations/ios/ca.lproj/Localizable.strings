@@ -14,6 +14,7 @@
 "PUSH_MESSAGE_GIF" = "%1$@|📹 GIF";
 "PUSH_ENCRYPTED_MESSAGE" = "Teniu un missatge nou%1$@";
 "PUSH_LOCKED_MESSAGE" = "Teniu un missatge nou%1$@";
+"PUSH_LOCKED_STORY" = "Teniu una història nova%1$@";
 "PUSH_MESSAGE_SCREENSHOT" = "%1$@|ha fet una captura de pantalla";
 "PUSH_ENCRYPTION_REQUEST" = "Sol·licitud de xat secret nova%1$@";
 "PUSH_ENCRYPTION_ACCEPT" = "S'ha acceptat el vostre xat secret%1$@";
@@ -256,7 +257,7 @@
 "PUSH_CHAT_REACT_GAME" = "%2$@|%1$@: %3$@ al vostre joc";
 "PUSH_CHAT_REACT_INVOICE" = "%2$@|%1$@: %3$@ a la vostra factura";
 "PUSH_CHAT_REACT_GIF" = "%2$@|%1$@: %3$@ al vostre GIF";
-"PUSH_CHAT_REACT_PAID_MEDIA" = "%2$@|%1$@ %3$@ per la vostra publicació";
+"PUSH_CHAT_REACT_PAID_MEDIA" = "%2$@|%1$@ %3$@ a la publicació de pagament";
 
 "PUSH_MESSAGE_SUGGEST_USERPIC" = "%1$@|us ha suggerit una foto de perfil";
 
@@ -837,6 +838,7 @@
 
 "Settings.LogoutConfirmationTitle" = "Voleu tancar la sessió?";
 "Settings.LogoutConfirmationText" = "Això cancel·larà tots els xats secrets.\n\nPodeu usar el Telegram en tots els vostres dispositius alhora, i usar diversos comptes en la mateixa aplicació.";
+"Settings.LogoutConfirmationTextWithWallets" = "Això cancel·larà tots els xats secrets i **eliminarà les còpies de seguretat de les carteres que contenen %@**. Perdreu l'accés a aquests fons si no heu desat les frases secretes respectives.\n\nPodeu usar Telegram en tots els vostres dispositius alhora i fer servir diferents comptes en la mateixa aplicació.";
 
 "Login.PadPhoneHelp" = "Podeu usar el vostre número de mòbil principal per a iniciar sessió al Telegram en tots els dispositius.\nNo useu el número de la SIM de l'iPad perquè cal que us enviem un SMS.\n\nÉs correcte el número?\n{number}";
 "Login.PadPhoneHelpTitle" = "El vostre número";
@@ -1187,10 +1189,10 @@
 
 
 
-"MuteExpires.Hours_1" = "en 1 hora";
+"MuteExpires.Hours_1" = "d'aquí a 1 hora";
 
 
-"MuteExpires.Hours_any" = "en %@ hores";
+"MuteExpires.Hours_any" = "d'aquí a %@ hores";
 
 
 
@@ -1510,7 +1512,7 @@
 
 "StickerPacksSettings.Title" = "Adhesius i emojis";
 "StickerPacksSettings.ShowStickersButton" = "Mostra la pestanya d'adhesius";
-"StickerPacksSettings.ShowStickersButtonHelp" = "Apareixerà una icona al camp d'entrada.";
+"StickerPacksSettings.ShowStickersButtonHelp" = "Apareixerà una icona al camp de text.";
 
 "StickerPacksSettings.StickerPacksSection" = "PAQUETS D'ADHESIUS";
 "StickerPacksSettings.ManagingHelp" = "Animem els artistes a afegir els seus propis paquets usant el bot @stickers.\n\nToqueu un adhesiu per a veure tot el paquet.";
@@ -1652,6 +1654,9 @@
 "Channel.Setup.PublicNoLink" = "Trieu un enllaç per al vostre canal públic, perquè la gent el pugui trobar i compartir.\n\nSi no us interessa, us suggerim que creeu un canal privat.";
 
 "Channel.Edit.PrivatePublicLinkAlert" = "Tingueu present que si trieu un enllaç públic per al vostre canal, tothom podrà trobar-lo i unir-s'hi.\n\nSi voleu que el vostre canal romangui privat, no creeu l'enllaç.";
+"Channel.Edit.PrivateConfirmation.Title" = "Voleu fer el canal públic?";
+"Channel.Edit.PrivateConfirmation.Text" = "S'eliminarà l'enllaç públic del canal t.me/%@, i el nom d'usuari esdevindrà disponible per a tothom. Voleu continuar?";
+"Channel.Edit.PrivateConfirmation.Continue" = "Continua";
 
 "Channel.Info.Description" = "descripció";
 
@@ -1960,8 +1965,8 @@
 
 "KeyCommand.FocusOnInputField" = "Escriviu un missatge";
 "KeyCommand.Find" = "Cerca";
-"KeyCommand.ScrollUp" = "Desplaceu amunt";
-"KeyCommand.ScrollDown" = "Desplaceu avall";
+"KeyCommand.ScrollUp" = "Desplaça amunt";
+"KeyCommand.ScrollDown" = "Desplaça avall";
 "KeyCommand.NewMessage" = "Missatge nou";
 "KeyCommand.JumpToPreviousChat" = "Vés al xat anterior";
 "KeyCommand.JumpToNextChat" = "Vés al xat següent";
@@ -1971,7 +1976,7 @@
 "KeyCommand.ChatInfo" = "Informació";
 
 "Conversation.SecretLinkPreviewAlert" = "Voleu activar la vista prèvia ampliada d'enllaços als xats secrets? Tingueu present que es genera als servidors de Telegram.";
-"Conversation.SecretChatContextBotAlert" = "Tingueu present que els bots en línia són propietat de tercers. Perquè el bot funcioni, tot allò que escriviu després del seu nom d'usuari s'enviarà al seu desenvolupador.";
+"Conversation.SecretChatContextBotAlert" = "Tingueu present que els bots integrats són propietat de tercers. Perquè el bot funcioni, tot allò que escriviu després del seu nom d'usuari s'enviarà al seu desenvolupador.";
 
 "Map.OpenInWaze" = "Obre al Waze";
 
@@ -2530,6 +2535,8 @@ Unused sets are archived when you add more.";
 "Call.StatusIncoming" = "Àudio de Telegram…";
 "Call.IncomingVoiceCall" = "Trucada entrant";
 "Call.IncomingVideoCall" = "Videotrucada entrant";
+"Call.UnlockToSeeVideoNotification" = "Desbloqueu el telèfon per a veure i compartir el vídeo";
+"Call.UnlockToSeeVideoNotificationPad" = "Desbloqueu l'iPad per a veure i compartir el vídeo";
 "Call.StatusRequesting" = "S'està contactant...";
 "Call.StatusWaiting" = "S'està esperant...";
 "Call.StatusRinging" = "S'està trucant…";
@@ -2576,6 +2583,7 @@ Unused sets are archived when you add more.";
 "Call.CallInProgressVoiceChatMessage" = "Voleu penjar a %1$@ i iniciar un xat de vídeo en %2$@?";
 "Call.CallInProgressLiveStreamMessage" = "Voleu penjar a %1$@ i iniciar un directe en %2$@?";
 "Call.ExternalCallInProgressMessage" = "Primer finalitzeu la trucada actual.";
+"Call.SystemStartErrorMessage" = "S'ha produït un error";
 
 "Call.VoiceChatInProgressTitle" = "Xat de vídeo en curs";
 "Call.LiveStreamInProgressTitle" = "Directe en curs";
@@ -2592,6 +2600,7 @@ Unused sets are archived when you add more.";
 "NetworkUsageSettings.CallDataSection" = "TRUCADES";
 
 "Call.PrivacyErrorMessage" = "No podeu trucar a %@ per la seva configuració de privadesa. Demaneu-li que modifiqui la seva configuració, o que us truqui.";
+"Call.PrivacyErrorMessageMultiple" = "%@ no accepta trucades.";
 
 "Notification.CallBack" = "Torna la trucada";
 
@@ -2601,6 +2610,7 @@ Unused sets are archived when you add more.";
 
 "Call.PhoneCallInProgressMessage" = "Si esteu en una trucada, no en podeu fer una altra amb el Telegram.";
 "Call.RecordingDisabledMessage" = "Finalitzeu la trucada abans d'enregistrar un missatge de veu.";
+"Call.VideoMessageRecordingDisabledMessage" = "Finalitzeu la trucada abans d'enregistrar un missatge de vídeo.";
 
 "Call.EmojiDescription" = "Si %@ veu els mateixos emojis a la seva pantalla, la trucada és 100 %% segura.";
 
@@ -3258,6 +3268,7 @@ Unused sets are archived when you add more.";
 "AuthSessions.LoggedIn" = "Llocs web";
 "AuthSessions.LogOutApplications" = "Desconnecta tots els llocs web";
 "AuthSessions.LogOutApplicationsHelp" = "Podeu iniciar sessió als llocs web que siguin compatibles amb el Telegram.";
+"AuthSessions.LogOutApplicationsText" = "Segur que voleu desconnectar tots els llocs web on heu iniciat la sessió amb Telegram?";
 "AuthSessions.LoggedInWithTelegram" = "SESSIONS INICIADES AMB EL TELEGRAM";
 "AuthSessions.LogOut" = "Tanca-la";
 "AuthSessions.Message" = "Vau permetre que aquest bot us enviés missatges quan vau iniciar sessió a %@.";
@@ -3291,10 +3302,12 @@ Unused sets are archived when you add more.";
 "SocksProxySetup.ProxyStatusUnavailable" = "no disponible";
 "SocksProxySetup.ProxyStatusConnecting" = "s'està connectant";
 "SocksProxySetup.ProxyStatusConnected" = "connectat";
+"SocksProxySetup.ProxyStatusNotTested" = "no s'ha provat";
 
 "SocksProxySetup.ProxyType" = "TIPUS";
 "SocksProxySetup.ProxySocks5" = "SOCKS5";
 "SocksProxySetup.ProxyTelegram" = "MTProto";
+"SocksProxySetup.ProxyWeb" = "WEB";
 "SocksProxySetup.HostnamePlaceholder" = "Servidor";
 "SocksProxySetup.PortPlaceholder" = "Port";
 "SocksProxySetup.UsernamePlaceholder" = "Nom d'usuari";
@@ -3383,7 +3396,7 @@ Unused sets are archived when you add more.";
 "Passport.PasswordPlaceholder" = "Introduïu la vostra contrasenya";
 "Passport.InvalidPasswordError" = "La contrasenya no és vàlida, torneu a provar-ho.";
 "Passport.FloodError" = "S'ha excedit el límit. Torneu a provar-ho més tard.";
-"Passport.UpdateRequiredError" = "La vostra aplicació està desactualitzada i no pot gestionar aquesta petició. Actualitzeu el Telegram.";
+"Passport.UpdateRequiredError" = "La vostra aplicació està desactualitzada i no pot gestionar aquesta sol·licitud. Actualitzeu el Telegram.";
 
 "Passport.ForgottenPassword" = "Contrasenya oblidada";
 "Passport.PasswordReset" = "Tots els documents pujats al Telegram Passports es perdran. Però podreu pujar-ne de nous.";
@@ -3579,7 +3592,7 @@ Unused sets are archived when you add more.";
 
 "Privacy.TopPeers" = "Suggereix contactes freqüents";
 "Privacy.TopPeersHelp" = "Mostra les persones amb qui us comuniqueu sovint a dalt de la secció de cerca per a un accés més ràpid.";
-"Privacy.TopPeersWarning" = "Això eliminarà totes les dades sobre les persones amb qui us comuniqueu sovint, així com els bots en línia que feu servir.";
+"Privacy.TopPeersWarning" = "Això eliminarà totes les dades sobre les persones amb qui us comuniqueu sovint, així com els bots integrats que feu servir.";
 "Privacy.TopPeersDelete" = "Elimina";
 
 "Conversation.EditingCaptionPanelTitle" = "Edita la llegenda";
@@ -3623,10 +3636,10 @@ Unused sets are archived when you add more.";
 
 
 
-"Notifications.ExceptionMuteExpires.Hours_1" = "En 1 hora";
+"Notifications.ExceptionMuteExpires.Hours_1" = "D'aquí a 1 hora";
 
 
-"Notifications.ExceptionMuteExpires.Hours_any" = "En %@ hores";
+"Notifications.ExceptionMuteExpires.Hours_any" = "D'aquí a %@ hores";
 
 
 
@@ -3997,6 +4010,9 @@ Unused sets are archived when you add more.";
 
 "Conversation.UnsupportedMediaPlaceholder" = "Aquest missatge no és compatible amb la vostra versió del Telegram. Actualitzeu-lo a l'última versió.";
 "Conversation.UpdateTelegram" = "ACTUALITZA EL TELEGRAM";
+"Conversation.UnsupportedMedia.Title" = "Missatge no compatible";
+"Conversation.UnsupportedMedia.Text" = "Actualitzeu el Telegram per a veure el missatge";
+"Conversation.UnsupportedMedia.Action" = "Actualitza";
 
 "Cache.LowDiskSpaceText" = "El telèfon s'ha quedat sense emmagatzematge disponible. Allibereu espai per a baixar o pujar fitxers.";
 
@@ -4481,7 +4497,7 @@ Sorry for the inconvenience.";
 "Conversation.PrivateChannelTooltip" = "Aquest canal és privat";
 
 "PasscodeSettings.PasscodeOptions" = "Opcions del codi";
-"PasscodeSettings.AlphanumericCode" = "Codi alfanumèric personalitzat";
+"PasscodeSettings.AlphanumericCode" = "Codi alfanumèric";
 "PasscodeSettings.4DigitCode" = "Codi numèric de 4 dígits";
 "PasscodeSettings.6DigitCode" = "Codi numèric de 6 dígits";
 
@@ -4594,6 +4610,7 @@ Sorry for the inconvenience.";
 "Conversation.BlockUser" = "Bloca l'usuari";
 "Conversation.ShareMyPhoneNumber" = "Comparteix el meu número";
 "Conversation.ShareMyPhoneNumberConfirmation" = "Voleu compartir el número de telèfon %1$@ amb %2$@?";
+"Conversation.ShareMyPhoneNumberConfirmation.Action" = "Comparteix";
 "Conversation.AddToContacts" = "Afegeix als contactes";
 "Conversation.AddNameToContacts" = "Afegeix %@ als contactes";
 
@@ -4696,7 +4713,7 @@ Sorry for the inconvenience.";
 
 
 
-"Contacts.DeselectAll" = "Cap";
+"Contacts.DeselectAll" = "Desmarca-ho tot";
 
 "Channel.TooMuchBots" = "Hi ha massa bots en aquest grup. Traieu-ne algun dels que no feu servir.";
 "Channel.BotDoesntSupportGroups" = "Aquest bot ens diu que no vol ser afegit a grups. No podeu afegir-lo si no és que el seu autor canvia d'idea.";
@@ -4732,6 +4749,8 @@ Sorry for the inconvenience.";
 "Conversation.SendMessage.ScheduleMessage" = "Programa el missatge";
 
 "Appearance.ThemeCarouselTintedNight" = "Fosc";
+"Appearance.ThemeCarouselNeutral" = "Neutral";
+"Appearance.ThemeCarouselNeutralNight" = "Nit neutral";
 "Appearance.ThemeCarouselNewNight" = "Nit";
 
 "Channel.AdminLog.MessageRankName" = "ha canviat el títol personalitzat de %1$@:\n%2$@";
@@ -4740,6 +4759,7 @@ Sorry for the inconvenience.";
 
 "VoiceOver.Editing.ClearText" = "Esborra el text";
 "VoiceOver.Recording.StopAndPreview" = "Atura i mostra una vista prèvia";
+"VoiceOver.Recording.RecordMore" = "Mode d'enregistrament";
 "VoiceOver.Media.PlaybackRate" = "Velocitat de la reproducció";
 "VoiceOver.Media.PlaybackRateNormal" = "Normal";
 "VoiceOver.Media.PlaybackRateFast" = "Ràpida";
@@ -4747,6 +4767,24 @@ Sorry for the inconvenience.";
 "VoiceOver.Media.PlaybackStop" = "Atura la reproducció";
 "VoiceOver.Media.PlaybackPlay" = "Reprodueix";
 "VoiceOver.Media.PlaybackPause" = "Pausa";
+"VoiceOver.Media.PreviousTrack" = "Tema anterior";
+"VoiceOver.Media.NextTrack" = "Tema següent";
+"VoiceOver.Media.PlaybackOrder" = "Ordre";
+"VoiceOver.Media.PlaybackOrderRegular" = "En ordre";
+"VoiceOver.Media.PlaybackOrderReversed" = "Invertida";
+"VoiceOver.Media.PlaybackOrderShuffle" = "Aleatori";
+"VoiceOver.Media.Repeat" = "Repeteix";
+"VoiceOver.Media.RepeatAll" = "Totes";
+"VoiceOver.Media.RepeatOne" = "Una";
+"VoiceOver.Map.MapType" = "Tipus de mapa";
+"VoiceOver.Map.ShowMyLocation" = "Mostra la meva ubicació";
+"VoiceOver.DatePicker.Date" = "Data";
+"VoiceOver.DatePicker.PreviousMonth" = "Mes anterior";
+"VoiceOver.DatePicker.NextMonth" = "Mes següent";
+"VoiceOver.Call.Rating_1" = "%@ estrella";
+"VoiceOver.Call.Rating_any" = "%@ estrelles";
+"VoiceOver.Wallpaper.PatternNumber" = "Patró %@";
+"VoiceOver.Wallpaper.WallpaperNumber" = "Fons %@";
 "VoiceOver.Navigation.Compose" = "Crea";
 "VoiceOver.Navigation.Search" = "Cerca";
 "VoiceOver.Navigation.ProxySettings" = "Configuració del servidor intermediari";
@@ -5116,6 +5154,8 @@ Sorry for the inconvenience.";
 "Appearance.TextSize.Title" = "Mida del text";
 "Appearance.TextSize.UseSystem" = "Usa la mida del sistema";
 "Appearance.TextSize.Apply" = "Estableix";
+"Appearance.TextSize.FontDefault" = "Predefinida";
+"Appearance.TextSize.FontSerif" = "New York";
 
 "Shortcut.SwitchAccount" = "Canvia de compte";
 
@@ -5963,6 +6003,18 @@ Sorry for the inconvenience.";
 "VoiceOver.Common.SwitchHint" = "Canvieu fent-hi doble toc";
 "VoiceOver.Common.On" = "Activat";
 "VoiceOver.Common.Off" = "Desactivat";
+"VoiceOver.Common.SectionIndex" = "Índex de la secció";
+"VoiceOver.QrCodeScan.Flashlight" = "Flaix";
+"VoiceOver.Common.ColorNumber" = "Color %@";
+"VoiceOver.Common.NoColor" = "Sense color";
+"VoiceOver.Common.Page" = "Pàgina";
+"VoiceOver.Common.Expand" = "Amplia";
+"VoiceOver.Common.Collapse" = "Replega";
+"VoiceOver.Common.Add" = "Afegeix";
+"VoiceOver.Common.MoveUp" = "Mou amunt";
+"VoiceOver.Common.MoveDown" = "Mou avall";
+
+"VoiceOver.TabBar.AttentionRequired" = "Atenció requerida";
 
 
 "VoiceOver.Chat.MessagesSelected_1" = "%@ missatge seleccionat";
@@ -5984,6 +6036,8 @@ Sorry for the inconvenience.";
 
 "Conversation.VoiceChatMediaRecordingRestricted" = "No podeu fer missatges de veu ni de vídeo durant un xat de vídeo.";
 "Conversation.LiveStreamMediaRecordingRestricted" = "No podeu enregistrar missatges de veu o vídeo durant un directe.";
+"Conversation.VoiceChatVideoMessageRecordingRestricted" = "No podeu fer missatges de vídeo durant una trucada de vídeo.";
+"Conversation.LiveStreamVideoMessageRecordingRestricted" = "No podeu fer missatges de vídeo durant un directe.";
 
 "CallList.ActiveVoiceChatsHeader" = "XATS DE VÍDEO ACTIUS";
 "CallList.RecentCallsHeader" = "TRUCADES RECENTS";
@@ -6217,6 +6271,17 @@ Sorry for the inconvenience.";
 "VoiceOver.ChatList.MessageFrom" = "De: %@";
 "VoiceOver.ChatList.MessageRead" = "Llegit";
 "VoiceOver.ChatList.MessageEmpty" = "Buit";
+"VoiceOver.ChatList.Pinned" = "Fixat";
+"VoiceOver.ChatList.Muted" = "Silenciat";
+"VoiceOver.ChatList.UnreadMentions" = "Mencions per llegir";
+"VoiceOver.ChatList.UnreadReactions" = "Reaccions per llegir";
+"VoiceOver.Chat.GoToBottom" = "Vés a sota";
+"VoiceOver.Chat.NextResult" = "Resultat següent";
+"VoiceOver.Chat.PreviousResult" = "Resultat anterior";
+"VoiceOver.Chat.NextMention" = "Menció següent";
+"VoiceOver.Chat.NextReaction" = "Reacció següent";
+"VoiceOver.Chat.NextPollVote" = "Vot d'enquesta següent";
+"VoiceOver.ChatList.ShowStoriesHint" = "Doble toc per a mostrar les històries";
 
 "VoiceOver.Chat.Profile" = "Perfil";
 "VoiceOver.Chat.GroupInfo" = "Informació del grup";
@@ -6317,7 +6382,7 @@ Sorry for the inconvenience.";
 "Conversation.AutoremoveTimerRemovedUser" = "%1$@ ha desactivat l'autodestrucció";
 "Conversation.AutoremoveTimerSetGroup" = "Un administrador ha definit l'autodestrucció de missatges en %1$@";
 "Conversation.AutoremoveTimerRemovedGroup" = "Un administrador ha desactivat l'autodestrucció";
-"Conversation.AutoremoveTimerSetChannel" = "Els missatges del canal s'eliminaran automàticament en %1$@";
+"Conversation.AutoremoveTimerSetChannel" = "Els missatges del canal s'eliminaran automàticament d'aquí a %1$@";
 "Conversation.AutoremoveTimerRemovedChannel" = "Els missatges del canal ja no s'eliminaran automàticament";
 
 "AutoremoveSetup.Title" = "Autodestrucció";
@@ -7110,6 +7175,7 @@ Sorry for the inconvenience.";
 "Channel.AdminLog.JoinedViaRequest" = "%1$@ s'hi ha unit via l'enllaç %2$@, aprovat per %3$@";
 
 "Appearance.NightTheme" = "Mode nocturn";
+"Appearance.BubbleMode" = "Mode bafarades";
 
 
 "Map.ETADays_1" = "%@ dia";
@@ -7213,6 +7279,9 @@ Sorry for the inconvenience.";
 "VoiceChat.DiscussionGroup" = "grup de debat";
 
 "Group.Edit.PrivatePublicLinkAlert" = "Tingueu present que si trieu un enllaç públic per al grup, tothom podrà trobar-lo i unir-s'hi.\n\nSi voleu que el grup romangui privat, no creeu l'enllaç.";
+"Group.Edit.PrivateConfirmation.Title" = "Voleu fer el grup privat?";
+"Group.Edit.PrivateConfirmation.Text" = "S'eliminarà l'enllaç públic del grup t.me/%@, i el nom d'usuari esdevindrà disponible per a tothom. Voleu continuar?";
+"Group.Edit.PrivateConfirmation.Continue" = "Continua";
 
 "Conversation.CopyProtectionInfoGroup" = "No es permet copiar ni reenviar des d'aquest grup.";
 "Conversation.CopyProtectionInfoChannel" = "No es permet copiar ni reenviar, al canal.";
@@ -7246,7 +7315,7 @@ Sorry for the inconvenience.";
 "Conversation.SendMesageAs" = "Escriviu com a...";
 "Conversation.InviteRequestAdminGroup" = "%1$@ és administrador en %2$@, un grup al qual heu demanat entrar.";
 "Conversation.InviteRequestAdminChannel" = "%1$@ és administrador en %2$@, un canal al qual heu demanat entrar.";
-"Conversation.InviteRequestInfo" = "Heu rebut aquest missatge perquè vau demanar entrar a %1$@, %2$@.";
+"Conversation.InviteRequestInfo" = "Heu rebut aquest missatge perquè vau demanar entrar a %1$@ el dia %2$@.";
 "Conversation.InviteRequestInfoConfirm" = "Ho entenc";
 
 "AuthSessions.HeaderInfo" = "Inicieu la sessió al [Telegram Desktop](desktop) o el [Telegram Web](web) escanejant un codi QR.";
@@ -7443,14 +7512,14 @@ Sorry for the inconvenience.";
 "Attachment.OpenSettings" = "Vés a la configuració";
 "Attachment.OpenCamera" = "Obre la càmera";
 
-"Attachment.DeselectedPhotos_1" = "S'ha desseleccionat %@ foto.";
-"Attachment.DeselectedPhotos_any" = "S'han desseleccionat %@ fotos.";
+"Attachment.DeselectedPhotos_1" = "S'ha desmarcat %@ foto.";
+"Attachment.DeselectedPhotos_any" = "S'han desmarcat %@ fotos.";
 
-"Attachment.DeselectedVideos_1" = "S'ha desseleccionat %@ vídeo.";
-"Attachment.DeselectedVideos_any" = "S'han desseleccionat %@ vídeos.";
+"Attachment.DeselectedVideos_1" = "S'ha desmarcat %@ vídeo.";
+"Attachment.DeselectedVideos_any" = "S'han desmarcat %@ vídeos.";
 
-"Attachment.DeselectedItems_1" = "S'ha desseleccionat %@ ítem.";
-"Attachment.DeselectedItems_any" = "S'han desseleccionat %@ ítems.";
+"Attachment.DeselectedItems_1" = "S'ha desmarcat %@ ítem.";
+"Attachment.DeselectedItems_any" = "S'han desmarcat %@ ítems.";
 
 "PrivacyPhoneNumberSettings.CustomPublicLink" = "Els usuaris que tinguin el vostre número als contactes també el veuran al Telegram.\n\nAquest enllaç públic obre el vostre xat:\n[https://t.me/%@]()";
 
@@ -7655,6 +7724,7 @@ Sorry for the inconvenience.";
 
 "Share.UploadProgress" = "S'està pujant • %d%";
 "Share.UploadDone" = "Fet";
+"Share.Sending" = "S'està enviant";
 
 "StickerPack.Share" = "Comparteix";
 "StickerPack.CopyLink" = "Copia l'enllaç";
@@ -7837,6 +7907,9 @@ Sorry for the inconvenience.";
 "Chat.AudioTranscriptionFeedbackTip" = "Gràcies pels comentaris.";
 "Message.AudioTranscription.ErrorEmpty" = "No s'ha reconegut cap paraula.";
 "Message.AudioTranscription.ErrorTooLong" = "El missatge de veu és massa llarg per a transcriure'l";
+"Message.AudioTranscription.ErrorLanguage" = "L'idioma %@ encara no es pot transcriure en aquest dispositiu.";
+"Message.AudioTranscription.ErrorLanguageUnknown" = "Aquesta llengua encara no es pot transcriure en aquest dispositiu.";
+"Message.AudioTranscription.ErrorOnDevice" = "Això no s'ha pogut transcriure al dispositiu.";
 
 "WebApp.SelectChat" = "Selecciona el xat";
 
@@ -7845,6 +7918,8 @@ Sorry for the inconvenience.";
 "Premium.Purchase.ErrorNotAllowed" = "No es permet fer el pagament en aquest dispositiu.";
 "Premium.Purchase.ErrorCantMakePayments" = "No es permeten les compres integrades en aquest dispositiu.";
 "Premium.Purchase.ErrorTryLater" = "S'ha produït un error. Torneu a provar.";
+"Premium.Purchase.Pending" = "Compra pendent";
+"Premium.Purchase.PendingInfo" = "La compra es troba en espera de confirmació. Podeu tancar aquesta finestra. El Premium s'activarà quan es confirmi la compra.";
 
 "Premium.Restore.Success" = "Fet";
 "Premium.Restore.ErrorUnknown" = "S'ha produït un error. Torneu a provar-ho.";
@@ -8155,8 +8230,8 @@ Sorry for the inconvenience.";
 
 "PeerStatusExpiration.Minutes_1" = "L'estat caduca en 1 minut";
 "PeerStatusExpiration.Minutes_any" = "L'estat caduca en %@ minuts";
-"PeerStatusExpiration.Hours_1" = "L'estat caduca en 1 hora";
-"PeerStatusExpiration.Hours_any" = "L'estat caduca en %@ hores";
+"PeerStatusExpiration.Hours_1" = "L'estat caduca d'aquí a 1 hora";
+"PeerStatusExpiration.Hours_any" = "L'estat caduca d'aquí a %@ hores";
 "PeerStatusExpiration.TomorrowAt" = "L'estat caduca demà a les %@";
 "PeerStatusExpiration.AtDate" = "L'estat caduca el %@";
 
@@ -8353,8 +8428,8 @@ Sorry for the inconvenience.";
 
 "Undo.DeletedTopic" = "S'ha eliminat el tema";
 
-"ChatList.MaxThreadPinsFinalText_1" = "No podeu fixar més d'**%@** tema a la part superior. Deixeu de fixar-ne algun.";
-"ChatList.MaxThreadPinsFinalText_any" = "No podeu fixar més de **%@** temes a la part superior. Deixeu de fixar-ne algun.";
+"ChatList.MaxThreadPinsFinalText_1" = "Només podeu fixar com a màxim **%@** tema a la part superior.";
+"ChatList.MaxThreadPinsFinalText_any" = "Només podeu fixar com a màxim **%@** temes a la part superior.";
 
 "EmojiSearch.SearchTopicIconsPlaceholder" = "Cerqueu icones";
 "EmojiSearch.SearchTopicIconsEmptyResult" = "No s'ha trobat cap emoji";
@@ -8415,11 +8490,11 @@ Sorry for the inconvenience.";
 
 "Login.OpenFragment" = "Obre el Fragment";
 
-"Login.AnonymousNumbers" = "Números anònims";
+"Login.AnonymousNumbers" = "Números col·leccionables";
 
 "Conversation.CantPhoneCallAnonymousNumberError" = "No podeu trucar a aquest telèfon.";
 
-"UserInfo.AnonymousNumberLabel" = "número anònim";
+"UserInfo.AnonymousNumberLabel" = "número col·leccionable";
 "UserInfo.AnonymousNumberInfo" = "Aquest número no és d'una targeta SIM, es va adquirir al [Fragment]().";
 
 "Login.NewNumber" = "Número nou";
@@ -8638,7 +8713,7 @@ Sorry for the inconvenience.";
 
 "Paint.Rectangle" = "Rectangle";
 "Paint.Ellipse" = "El·lipse";
-"Paint.Bubble" = "Globus";
+"Paint.Bubble" = "Bafarada";
 "Paint.Star" = "Estrella";
 "Paint.Arrow" = "Fletxa";
 
@@ -8676,6 +8751,7 @@ Sorry for the inconvenience.";
 
 "StorageManagement.AutoremoveSpaceDescription" = "Si la memòria cau supera aquest límit, els fitxers més antics sense usar s'eliminaran.";
 
+"StorageManagement.ClearConfirmationTitle" = "Esborreu la memòria cau";
 "StorageManagement.ClearConfirmationText" = "Els fitxers i documents romandran al núvol, i es poden tornar a baixar si els necessiteu.";
 
 "StorageManagement.TabChats" = "Xats";
@@ -8697,7 +8773,7 @@ Sorry for the inconvenience.";
 "StorageManagement.PeerShowDetails" = "Mostra els detalls";
 "StorageManagement.PeerOpenProfile" = "Obre el perfil";
 "StorageManagement.ContextSelect" = "Selecciona";
-"StorageManagement.ContextDeselect" = "No seleccionis";
+"StorageManagement.ContextDeselect" = "Desmarca";
 "StorageManagement.OpenPhoto" = "Obre la foto";
 "StorageManagement.OpenVideo" = "Obre el vídeo";
 "StorageManagement.OpenFile" = "Obre el fitxer";
@@ -8820,7 +8896,7 @@ Sorry for the inconvenience.";
 "Premium.Emoji.Description" = "Subscriviu-vos al Telegram Premium per a desblocar aquest emoji i molts més.";
 "Premium.Emoji.Proceed" = "Desbloca emojis prèmium";
 
-"Localization.TranslateEntireChat" = "Tradueix els xats sencers";
+"Localization.TranslateEntireChat" = "Tradueix tot el xat";
 
 "Premium.Translation" = "Traducció en temps real";
 "Premium.TranslationInfo" = "Traducció en temps real de xats i canals a altres llengües.";
@@ -8987,6 +9063,15 @@ Sorry for the inconvenience.";
 "Gallery.VoiceOver.Edit" = "Edita";
 "Gallery.VoiceOver.Stickers" = "Adhesius";
 "Gallery.VoiceOver.PictureInPicture" = "Imatge sobre imatge";
+"VoiceOver.Gallery.VideoSettings" = "Paràmetres de vídeo";
+"VoiceOver.Gallery.TextRecognition" = "Reconeix el text";
+"VoiceOver.Gallery.SeekBackward" = "Retrocedeix 15 segons";
+"VoiceOver.Gallery.SeekForward" = "Avança 15 segons";
+"VoiceOver.Gallery.PlaybackPosition" = "Posició de la reproducció";
+"VoiceOver.Browser.Forward" = "Reenvia";
+"VoiceOver.Browser.PreviousResult" = "Resultat anterior";
+"VoiceOver.Browser.NextResult" = "Resultat següent";
+"VoiceOver.EmojiPicker.None" = "Cap";
 
 "Appearance.VoiceOver.Theme" = "Tema %@";
 
@@ -9323,8 +9408,8 @@ Sorry for the inconvenience.";
 "FolderLinkScreen.SaveAlertTitle" = "Canvis per desar";
 "FolderLinkScreen.SaveAlertText" = "Heu canviat la configuració de la carpeta. Voleu aplicar els canvis?";
 "FolderLinkScreen.SaveAlertActionDiscard" = "Descarta";
-"FolderLinkScreen.SaveAlertActionApply" = "Aplica";
-"FolderLinkScreen.SaveAlertActionContinue" = "Cancel·la";
+"FolderLinkScreen.SaveAlertActionApply" = "Cancel·la";
+"FolderLinkScreen.SaveAlertActionContinue" = "Aplica";
 
 "FolderLinkScreen.LinkActionCopy" = "Copia";
 "FolderLinkScreen.LinkActionShare" = "Comparteix";
@@ -9435,7 +9520,7 @@ Sorry for the inconvenience.";
 
 "Conversation.OpenLink" = "OBRE L'ENLLAÇ";
 
-"Paint.Flip" = "Inverteix";
+"Paint.Flip" = "Capgira";
 
 "Message.ForwardedStoryShort" = "Història reenviada\nde: %@";
 "Message.ForwardedExpiredStoryShort" = "Història caducada\nde: %@";
@@ -9484,7 +9569,7 @@ Sorry for the inconvenience.";
 "StoryFeed.TooltipPostingDuringGroupCall" = "No podeu publicar històries durant un xat de vídeo.";
 
 "StoryFeed.MyStory" = "Història";
-"StoryFeed.MyUploading" = "Pujant…";
+"StoryFeed.MyUploading" = "Es puja...";
 
 "MediaPicker.AddImage" = "Afegeix una imatge";
 
@@ -9586,7 +9671,7 @@ Sorry for the inconvenience.";
 "ArchiveInfo.HideText" = "Amagueu l'Arxiu de la pantalla principal lliscant-hi.";
 "ArchiveInfo.StoriesTitle" = "Històries";
 "ArchiveInfo.StoriesText" = "Arxiveu les històries dels contactes per separat dels seus xats.";
-"ArchiveInfo.CloseAction" = "D'acord";
+"ArchiveInfo.CloseAction" = "Entesos";
 
 "Story.HeaderYourStory" = "Història";
 "Story.HeaderEdited" = "editada";
@@ -9674,6 +9759,18 @@ Sorry for the inconvenience.";
 
 "Story.Editor.Next" = "Següent";
 "Story.Editor.Done" = "Fet";
+
+"Story.Editor.MediaUnavailable" = "Aquest fitxer no es troba emmagatzemat al vostre dispositiu i no s'ha pogut baixar de l'iCloud. Comproveu la connexió i torneu a provar-ho.";
+"Story.Editor.MediaUnavailableSomeSkipped" = "Algun dels fitxers no es troba emmagatzemat al vostre dispositiu i no s'ha pogut baixar de l'iCloud. Només es publicaran els elements disponibles.";
+"Story.Editor.DownloadingMedia" = "S'està baixant de l'iCloud...";
+
+"Story.Editor.Captions.Title" = "Subtítols";
+"Story.Editor.Captions.Transcribing" = "S'està transcrivint l'àudio…";
+"Story.Editor.Captions.Downloading" = "S'està baixant…";
+"Story.Editor.Captions.NoSpeech" = "No s'ha reconegut cap parla";
+"Story.Editor.Captions.UnsupportedLanguage" = "Els subtítols no es troben disponibles per a aquesta llengua";
+"Story.Editor.Captions.EditHint" = "Toqueu una paraula per a editar-la";
+"Story.Editor.Captions.Clear" = "Esborra";
 
 "Story.Editor.DraftDiscardMedia" = "Voleu descartar els canvis?";
 "Story.Editor.DraftDiscardDraft" = "Voleu descartar l'esborrany?";
@@ -9773,7 +9870,7 @@ Sorry for the inconvenience.";
 "Story.Privacy.SaveSettings" = "Desa la configuració";
 "Story.Privacy.PostStory" = "Publica la història";
 
-"Story.Views.ViewsExpired" = "Les visualitzacions desapareixen **24 hores** després que la història caduqui.";
+"Story.Views.ViewsExpired" = "La llista d'espectadors desapareix **24 hores** després que la història caduqui.";
 "Story.Views.ViewsNotRecorded" = "No es va registrar informació sobre els espectadors.";
 "Story.Views.NoViews" = "Ningú ha vist la història encara.";
 "Story.Views.NoReactions" = "Ningú ha reaccionat a la història encara.";
@@ -9806,7 +9903,7 @@ Sorry for the inconvenience.";
 "Story.PrivacyTooltipSelectedContactsFull" = "%@ pot veure la història.";
 
 "Story.Privacy.GrayListSelect" = "[Seleccioneu persones]() que no veuran mai les vostres històries.";
-"Story.Privacy.GrayListSelected" = "[%@]() mai veurà cap història vostra.";
+"Story.Privacy.GrayListSelected" = "[%@]() mai no veurà les vostres històries.";
 "Story.Privacy.GrayListPeople_1" = "1 persona";
 "Story.Privacy.GrayListPeople_any" = "%@ persones";
 
@@ -9882,16 +9979,16 @@ Sorry for the inconvenience.";
 "Story.ToastStealthModeActivatedTitle" = "Mode d'incògnit activat";
 "Story.ToastStealthModeActivatedText" = "Els creadors de les històries que hàgiu vist en els últims **%1$@** o que veureu en els pròxims **%2$@** no us veuran a la llista d'espectadors.";
 
-"Story.ViewList.PremiumUpgradeText" = "La llista d'espectadors desapareix 24 després que la història caduqui.\n\nPer a desblocar-la a les històries caducades i publicades, subscriviu-vos al [Telegram Premium]().";
+"Story.ViewList.PremiumUpgradeText" = "La llista d'espectadors desapareix 24 després que la història caduqui.\n\nPer a desblocar la llista d'espectadors futurs d'històries caducades i publicades, subscriviu-vos al [Telegram Premium]().";
 "Story.ViewList.PremiumUpgradeAction" = "Més informació";
-"Story.ViewList.PremiumUpgradeInlineText" = "Per a desblocar qui ha vist les històries caducades i publicades, subscriviu-vos al [Telegram Premium]().";
+"Story.ViewList.PremiumUpgradeInlineText" = "Per a desblocar la llista d'espectadors futurs d'històries caducades i publicades, subscriviu-vos al [Telegram Premium]().";
 "Story.ViewList.NotFullyRecorded" = "No es va registrar informació sobre altres espectadors.";
 "Story.ViewList.EmptyTextSearch" = "No s'ha trobat cap vista";
 "Story.ViewList.EmptyTextContacts" = "Cap contacte ha vist aquesta història.";
 "Story.ViewList.ContextSortReactions" = "Les reaccions primer";
 "Story.ViewList.ContextSortRecent" = "Les noves primer";
 "Story.ViewList.ContextSortInfo" = "Trieu l'ordre de la llista d'espectadors.";
-"Story.ViewList.TabTitleAll" = "Totes les vistes";
+"Story.ViewList.TabTitleAll" = "Tots els espectadors";
 "Story.ViewList.TabTitleContacts" = "Contactes";
 "Story.ViewList.TitleViewers" = "Espectadors";
 "Story.ViewList.TitleEmpty" = "Cap vista";
@@ -10023,7 +10120,7 @@ Sorry for the inconvenience.";
 "SessionReview.NoticeText" = "No envieu mai el codi d'accés a ningú o podríeu perdre el compte de Telegram";
 "SessionReview.Title" = "S'ha aturat l'accés";
 "SessionReview.Text" = "Hem aturat l'intent d'inici de sessió des d'un **%1$@**, **%2$@**";
-"SessionReview.OkAction" = "D'acord";
+"SessionReview.OkAction" = "Entesos";
 
 "WebApp.RemoveAllConfirmationText" = "Això eliminarà la drecera **%@** a tots els menús.";
 
@@ -10264,7 +10361,7 @@ Sorry for the inconvenience.";
 "ReassignBoost.Description" = "Per a impulsar **%1$@**, reassigneu un impuls anterior o regaleu el **Telegram Premium** a una amistat per a aconseguir-ne **%2$@** més.";
 "ReassignBoost.ReassignBoosts" = "Reassigna impulsos";
 "ReassignBoost.AvailableIn" = "Disponible d'aquí a %@";
-"ReassignBoost.ExpiresOn" = "L'impuls caduca en %@";
+"ReassignBoost.ExpiresOn" = "Caducitat de l'impuls: %@";
 "ReassignBoost.WaitForCooldown" = "Espereu fins que l'impuls estigui disponible, o aconseguiu-ne **%1$@** més regalant una subscripció al **Telegram Premium**.";
 
 "ReassignBoost.Success" = "%1$@ %2$@.";
@@ -10867,7 +10964,7 @@ Sorry for the inconvenience.";
 "Channel.Appearance.ExampleText" = "El color que seleccioneu s'usarà al nom del canal";
 "Channel.Appearance.ExampleLinkWebsite" = "Telegram";
 "Channel.Appearance.ExampleLinkTitle" = "Vista prèvia de l'enllaç";
-"Channel.Appearance.ExampleLinkText" = "També s'usarà en la vista prèvia.";
+"Channel.Appearance.ExampleLinkText" = "Aquesta part també es tenyirà.";
 
 "Channel.Appearance.NameIcon" = "Icona de les respostes";
 "Channel.Appearance.NameColorFooter" = "Trieu un color per al nom del canal, els enllaços que publiqui i les respostes als seus missatges.";
@@ -10945,7 +11042,7 @@ Sorry for the inconvenience.";
 "Call.WaitingStatusRinging" = "Està sonant";
 "Call.WaitingStatusConnecting" = "S'està connectant";
 "Call.WaitingStatusReconnecting" = "S'està reconnectant";
-"Call.StatusWeakSignal" = "La cobertura de la xarxa és dèbil";
+"Call.StatusWeakSignal" = "Poca cobertura mòbil";
 
 "Conversation.ContactAddContact" = "AFEGEIX";
 "Conversation.ContactAddContactLong" = "AFEGEIX EL CONTACTE";
@@ -11169,7 +11266,7 @@ Sorry for the inconvenience.";
 "Chat.BottomSearchPanel.DisplayModeChat" = "Xat";
 "Chat.BottomSearchPanel.DisplayModeList" = "Llista";
 
-"Conversation.SendMessageErrorNonPremiumForbidden" = "Només els usuaris prèmium poden escriure a %@";
+"Conversation.SendMessageErrorNonPremiumForbidden" = "Només els usuaris Premium poden escriure a %@";
 
 "Notification.GiveawayStartedGroup" = "%1$@ ha iniciat un sorteig de subscripcions al Telegram Premium per als membres.";
 
@@ -11308,8 +11405,8 @@ Sorry for the inconvenience.";
 "GroupBoost.Error.BoostTooOftenText" = "Només podeu canviar quin grup impulseu una vegada al dia. Podreu canviar el vostre impuls en **%@**.";
 "GroupBoost.Error.PremiumNeededText" = "Només els subscriptors del **Telegram Premium** poden impulsar grups. Voleu subscriure-us al **Telegram Premium**?";
 
-"Notification.GroupChangedWallpaper" = "El grup ha establert un fons nou";
-"Notification.YouChangedGroupWallpaper" = "Heu definit un fons nou per al grup";
+"Notification.GroupChangedWallpaper" = "El grup ha canviat el fons";
+"Notification.YouChangedGroupWallpaper" = "Heu establert un fons nou per al grup";
 
 "WallpaperPreview.GroupHeader" = "Tots els membres veuran aquest fons";
 
@@ -11716,7 +11813,7 @@ Sorry for the inconvenience.";
 "Chat.BirthdayTooltip" = "🎂 Podeu fer un regal a %1$@ pel seu aniversari.";
 
 "ChatList.AddBirthdayTitle" = "Afegiu el vostre aniversari 🎂";
-"ChatList.AddBirthdayText" = "Feu saber als vostres contactes quan ho celebreu.";
+"ChatList.AddBirthdayText" = "Feu saber als vostres contactes quan celebrar-ho.";
 
 "ChatList.BirthdaySingleTitle" = "%@ **fa anys** avui 🎂";
 "ChatList.BirthdaySingleText" = "Envieu-li un regal.";
@@ -11785,7 +11882,7 @@ Sorry for the inconvenience.";
 "Monetization.TransactionInfo.Pending" = "Pendent";
 "Monetization.TransactionInfo.Failed" = "No completada";
 "Monetization.TransactionInfo.Refund" = "Devolució";
-"Monetization.TransactionInfo.ViewInExplorer" = "Mostra a l'explorador de cadena de blocs";
+"Monetization.TransactionInfo.ViewInExplorer" = "Mostra a l'explorador";
 
 "Monetization.Intro.Title" = "Obteniu beneficis pel canal";
 "Monetization.Intro.Bot.Title" = "Guanyeu amb el bot";
@@ -11815,8 +11912,8 @@ Sorry for the inconvenience.";
 "AdsInfo.Title" = "Quant als anuncis";
 "AdsInfo.Info" = "Els anuncis del Telegram són molt diferents dels d'altres plataformes. Anuncis així:";
 "AdsInfo.Respect.Title" = "Respecten la vostra privacitat";
-"AdsInfo.Respect.Text" = "Els anuncis a Telegram no utilitzen la vostra informació personal, es basen en el canal on els veieu.";
-"AdsInfo.Bot.Respect.Text" = "Els anuncis al Telegram no usen la vostra informació personal, i es basen en el bot en què els veieu.";
+"AdsInfo.Respect.Text" = "No utilitzem el contingut dels vostres xats privats o llista de contactes per a mostrar-vos publicitat ni per a altres fins comercials.";
+"AdsInfo.Bot.Respect.Text" = "No utilitzem el contingut dels vostres xats privats o llista de contactes per a mostrar-vos publicitat ni per a altres fins comercials.";
 "AdsInfo.Split.Title" = "Donen suport al creador del canal";
 "AdsInfo.Split.Text" = "El 50 % dels ingressos pels anuncis del Telegram es destina al propietari del canal on es mostren.";
 "AdsInfo.Bot.Split.Title" = "Ajuden al creador del bot";
@@ -11826,11 +11923,20 @@ Sorry for the inconvenience.";
 "AdsInfo.Bot.Ads.Text" = "Podeu desactivar els anuncis si us subscriviu al [Telegram Premium]().";
 
 "AdsInfo.Launch.Title" = "Puc llançar un anunci?";
-"AdsInfo.Launch.Text" = "Tothom pot crear un anunci i mostrar-lo en aquest canal, amb poc pressupost. Consulteu la plataforma d'anuncis del Telegram per a més informació. [Més informació >]()";
+"AdsInfo.Launch.Text" = "Tothom pot publicar anuncis en Telegram, amb poc pressupost. Consulteu la plataforma d'anuncis del Telegram per a més detalls. [Més informació >]()";
 "AdsInfo.Bot.Launch.Text" = "Qualsevol pot crear anuncis per a mostrar-los en aquest bot, amb un pressupost reduït. Comproveu la plataforma Telegram Ads per a més detalls. [Més informació >]()";
 "AdsInfo.Launch.Text_URL" = "https://ads.telegram.org";
 
 "AdsInfo.Understood" = "Entesos";
+
+"AdsInfo.Feed.Title" = "Anuncis de Telegram";
+"AdsInfo.Feed.Private.Title" = "Privat";
+"AdsInfo.Feed.Private.Text" = "Els vostres missatges i llistes de contactes mai no s'utilitzen per als anuncis. Més informació en la [Política de privadesa]().";
+"AdsInfo.Feed.Powerful.Title" = "Potent";
+"AdsInfo.Feed.Powerful.Text" = "Arribeu al públic rellevant segons els temes dels canals i els termes de cerca públics.";
+"AdsInfo.Feed.Launch.Title" = "Fàcil de llançar";
+"AdsInfo.Feed.Launch.Text" = "Tothom pot llançar anuncis, inclús amb pressupostos mínims.";
+"AdsInfo.Feed.LaunchButton" = "Llanceu el vostre anunci";
 
 "Chat.ContextMenu.AboutAd" = "Quant a l'anunci";
 "Chat.ContextMenu.ReportAd" = "Denuncia l'anunci";
@@ -11920,7 +12026,7 @@ Sorry for the inconvenience.";
 "Business.Intro.IntroStickerValueRandom" = "A l'atzar";
 "Business.Intro.CustomizeSectionHeader" = "PERSONALITZEU LA PÀGINA INICIAL";
 "Business.Intro.CustomizeSectionFooter" = "Podeu personalitzar el missatge que la gent veu abans d'iniciar la conversa.";
-"Business.Intro.ResetToDefault" = "Restableix per defecte";
+"Business.Intro.ResetToDefault" = "Restableix al predefinit";
 
 "ChatbotSetup.Recipients.AddUsers" = "Afegeix usuaris";
 "ChatbotSetup.Recipients.RemoveAll" = "Elimina les excepcions";
@@ -12321,7 +12427,7 @@ Sorry for the inconvenience.";
 "Stars.Intro.Transaction.AppleTopUp.Title" = "Recàrrega d'estrelles";
 "Stars.Intro.Transaction.AppleTopUp.Subtitle" = "via l'App Store";
 "Stars.Intro.Transaction.GoogleTopUp.Title" = "Recàrrega d'estrelles";
-"Stars.Intro.Transaction.GoogleTopUp.Subtitle" = "via la Play Store";
+"Stars.Intro.Transaction.GoogleTopUp.Subtitle" = "via Google Play";
 "Stars.Intro.Transaction.PremiumBotTopUp.Title" = "Recàrrega d'estrelles";
 "Stars.Intro.Transaction.PremiumBotTopUp.Subtitle" = "via el Premium Bot";
 "Stars.Intro.Transaction.FragmentTopUp.Title" = "Recàrrega d'estrelles";
@@ -12766,14 +12872,14 @@ Sorry for the inconvenience.";
 
 "Stars.Transaction.SubscriptionFee" = "Tarifa de subscripció mensual";
 "Stars.Transaction.Subscription.Title" = "Subscripció";
-"Stars.Transaction.Subscription.Active" = "Si ho cancel·leu, encara podreu accedir a la subscripció fins al %@";
+"Stars.Transaction.Subscription.Active" = "Si ho cancel·leu, encara podreu accedir a la subscripció fins al dia %@";
 "Stars.Transaction.Subscription.Cancelled" = "Heu cancel·lat la subscripció.";
 "Stars.Transaction.Subscription.Renew" = "Renova la subscripció";
 "Stars.Transaction.Subscription.Cancel" = "Cancel·la la subscripció";
 "Stars.Transaction.Subscription.JoinChannel" = "Afegeix-me al canal";
 "Stars.Transaction.Subscription.JoinAgainChannel" = "Afegeix-me al canal";
 "Stars.Transaction.Subscription.LeftChannel" = "Heu abandonat el canal, però encara podeu tornar-hi fins al dia %@";
-"Stars.Transaction.Subscription.Expired" = "La subscripció va caducar el %@.";
+"Stars.Transaction.Subscription.Expired" = "La subscripció va caducar el dia %@.";
 "Stars.Transaction.Subscription.PerMonth" = "%@ / mes";
 "Stars.Transaction.Subscription.PerMonthUsd" = "aprox. %@ al mes";
 "Stars.Transaction.Subscription.Subscription" = "Subscripció";
@@ -13017,7 +13123,7 @@ Sorry for the inconvenience.";
 "Stars.Info.Media.Text" = "Obteniu accés a contingut i serveis de pagament als canals de Telegram.";
 "Stars.Info.Reaction.Title" = "Enviar reaccions d'estrelles";
 "Stars.Info.Reaction.Text" = "Doneu suport als vostres canals favorits enviant reaccions d'estrelles a les seves publicacions.";
-"Stars.Info.Done" = "D'acord";
+"Stars.Info.Done" = "Entesos";
 
 "Gift.View.Title" = "Regal";
 "Gift.View.ReceivedTitle" = "Regal rebut";
@@ -13293,6 +13399,8 @@ Sorry for the inconvenience.";
 "PeerInfo.Permissions.EmojiStatus" = "Estat d'emoji";
 "PeerInfo.Permissions.Geolocation" = "Geolocalització";
 "PeerInfo.Permissions.Biometry" = "Biometria";
+"PeerInfo.Permissions.Camera" = "Càmera";
+"PeerInfo.Permissions.Microphone" = "Micròfon";
 
 "Stars.Transaction.Subscription" = "Subscripció";
 "Stars.Transaction.Subscription.Bot" = "Bot";
@@ -13326,6 +13434,13 @@ Sorry for the inconvenience.";
 "WebApp.LocationPermission.Succeed" = "**%@** ara pot accedir a la vostra ubicació.";
 "WebApp.LocationPermission.Undo" = "Desfés";
 
+"WebApp.CameraPermission.Text" = "**%1$@** ha demanat accés a la **càmera**. Podreu gestionar aquest accés en el perfil de **%2$@**.";
+"WebApp.CameraPermission.Succeed" = "**%@** ara pot accedir a la càmera.";
+"WebApp.MicrophonePermission.Text" = "**%1$@** ha demanat accés al **micròfon**. Podreu gestionar aquest accés en el perfil de **%2$@**.";
+"WebApp.MicrophonePermission.Succeed" = "**%@** ara pot accedir al micròfon.";
+"WebApp.CameraMicrophonePermission.Text" = "**%1$@** ha demanat accés a la **càmera** i al **micròfon**. Podreu gestionar aquest accés en el perfil de **%2$@**.";
+"WebApp.CameraMicrophonePermission.Succeed" = "**%@** ara pot accedir a la càmera i el micròfon.";
+
 "WebApp.Download.Photo" = "Baixeu la foto";
 "WebApp.Download.Video" = "Baixeu el vídeo";
 "WebApp.Download.Document" = "Baixeu el document";
@@ -13357,6 +13472,8 @@ Sorry for the inconvenience.";
 "Camera.CollageDelete" = "Elimina";
 "Camera.CollageManagementTooltip" = "Toqueu-ne un per a eliminar-lo o reordenar-lo.";
 "Camera.CollageReorderingInfo" = "Manteniu i arrossegueu per a reordenar-los.";
+"Camera.CollageReorderHint" = "Manteniu i arrossegueu per a reordenar-los";
+"Camera.CollageRemoveHint" = "Toqueu per a eliminar la graella";
 
 "MediaPicker.InvertCaptionTooltip" = "Toqueu per a apujar la llegenda.";
 "MediaPicker.InvertCaption.Updated.Up.Title" = "S'ha apujat la llegenda";
@@ -13561,7 +13678,7 @@ Sorry for the inconvenience.";
 "Gift.Transfer.SendUnlocks.Days_1" = "%@ dia";
 "Gift.Transfer.SendUnlocks.Days_any" = "%@ dies";
 
-"Gift.Transfer.UnlockPending.Title" = "Desblocatge en procés";
+"Gift.Transfer.UnlockPending.Title" = "Desblocatge en curs";
 "Gift.Transfer.UnlockPending.Text" = "D'aquí a %@ podreu enviar aquest col·leccionable a qualsevol adreça de la cadena de blocs TON fora de Telegram per a vendre'l o subhastar-lo.";
 "Gift.Transfer.UnlockPending.Text.Days_1" = "%@ dia";
 "Gift.Transfer.UnlockPending.Text.Days_any" = "%@ dies";
@@ -13805,6 +13922,7 @@ Sorry for the inconvenience.";
 "PeerInfo.Gifts.Unlimited" = "Il·limitats";
 "PeerInfo.Gifts.Limited" = "Limitats";
 "PeerInfo.Gifts.Unique" = "Únics";
+"PeerInfo.Gifts.OnSale" = "A la venda";
 "PeerInfo.Gifts.Displayed" = "Mostrats";
 "PeerInfo.Gifts.Hidden" = "Amagats";
 
@@ -13929,7 +14047,7 @@ Sorry for the inconvenience.";
 "Chat.NonContactUser.GroupsCount_any" = "%@ grups";
 "Chat.NonContactUser.GroupsNone" = "Cap";
 "Chat.NonContactUser.Disclaimer" = "No és un compte oficial";
-"Chat.NonContactUser.AnonymousNumber" = "Anònim";
+"Chat.NonContactUser.AnonymousNumber" = "Col·leccionable";
 
 "Chat.NonContactUser.UpdatedName" = "L'usuari ha actualitzat el nom %1$@";
 "Chat.NonContactUser.UpdatedPhoto" = "L'usuari va actualitzar la foto %1$@";
@@ -14133,13 +14251,13 @@ Sorry for the inconvenience.";
 
 "ChatList.Search.Ad" = "Anunci";
 
-"Login.Fee.Title" = "Tarifa per SMS";
+"Login.Fee.Title" = "Tarifa única per SMS";
 "Login.Fee.SmsCost.Title" = "Costs d'SMS alts";
 "Login.Fee.SmsCost.Text" = "A causa dels comptes falsos i els costos alts pels SMS al vostre país, cal que assumiu el cost de la creació del compte.";
 "Login.Fee.Verification.Title" = "Cal una verificació";
 "Login.Fee.Verification.Text" = "Telegram necessita enviar-vos un SMS amb un codi de verificació per a confirmar el número de telèfon.";
 "Login.Fee.Support.Title" = "Doneu suport amb el [Telegram Premium >]()";
-"Login.Fee.Support.Text" = "Contracteu una subscripció d'una setmana al Telegram Premium per a ajudar a cobrir els costos dels SMS.";
+"Login.Fee.Support.Text" = "Obteniu una setmana del Telegram Premium per a ajudar a cobrir els costos dels SMS.";
 "Login.Fee.SignUp" = "Uniu-vos-hi per %@";
 "Login.Fee.GetPremiumForAWeek" = "Obteniu una setmana de Telegram Premium";
 
@@ -14180,6 +14298,7 @@ Sorry for the inconvenience.";
 "NewCall.VideoOption" = "Entra amb la càmera activa";
 "NewCall.ActionCallSingle" = "Truca a %@";
 "NewCall.ActionCallMultiple" = "Truca";
+"NewCall.ParticipantLimitAlert" = "Una trucada pot tenir fins a %@ participants.";
 
 "Chat.ToastCallLinkExpired.Text" = "Aquest enllaç ja no està actiu";
 
@@ -14398,6 +14517,7 @@ Sorry for the inconvenience.";
 "PeerInfo.Topics.DisplayAsInfo" = "Trieu com veuen els membres els temes.";
 "PeerInfo.Topics.Tabs" = "Pestanyes";
 "PeerInfo.Topics.List" = "Llista";
+"PeerInfo.Topics.Sidebar" = "Barra lateral";
 
 "PeerInfo.OptionTopics.Enabled" = "Activat";
 "PeerInfo.OptionTopics.Disabled" = "Desactivat";
@@ -14689,10 +14809,10 @@ Sorry for the inconvenience.";
 
 "Stars.SellGiftMinAmountToast.Text" = "El mínim per a vendre un regal és %@";
 
-"Premium.Week.SignUp" = "Registreu-vos per a %@";
+"Premium.Week.SignUp" = "Uniu-vos-hi per %@";
 "Premium.Week.SignUpInfo" = "Obteniu el Telegram Premium durant 1 setmana";
 
-"Settings.MyTon" = "Els meus Grams";
+"Settings.MyTon" = "Guanys de Gram";
 
 "Stars.Gift.Ton.Text" = "Useu Grams per a comprar regals i suggerir publicacions als canals.";
 "Stars.Ton.Title" = "Saldo de Grams";
@@ -14997,6 +15117,13 @@ Sorry for the inconvenience.";
 "Ton.WithdrawViaFragment" = "Retira mitjançant Fragment";
 "Ton.WithdrawViaFragment.Info" = "Retireu els vostres Grams amb Fragment. [Més informació >]()";
 "Ton.WithdrawViaFragment.Info_URL" = "https://telegram.org/tos/bot-developers#6-2-2-tpa-balance";
+"Ton.Withdraw" = "Retira";
+"Ton.WithdrawToWallet.Title" = "Retireu %@";
+"Ton.WithdrawToWallet.Text" = "Els Grams aniran a la cartera que custodieu (%@).";
+"Ton.WithdrawToWallet.WalletCreating" = "S'està configurant la cartera. Torneu a provar-ho d'aquí a un minut.";
+"Ton.WithdrawToWallet.WalletUnavailable" = "La cartera no es troba disponible ara mateix. Torneu a provar més tard.";
+"Ton.WithdrawToWallet.AmountTooLarge" = "La quantitat supera el límit de retirada.";
+"Ton.WithdrawToWallet.OutcomeUnknown" = "No s'ha pogut confirmar la retirada. Comproveu l'historial de transaccions abans de tornar a provar.";
 
 "MESSAGE_GIFT_THEME" = "%1$@ ha canviat el tema a %2$@";
 
@@ -15144,8 +15271,10 @@ Error: %8$@";
 "MESSAGE_SUGGEST_BIRTHDAY" = "us ha suggerit afegir la data de naixement";
 
 "Gift.UnavailableAction.Title" = "Acció blocada";
-"Gift.UnavailableAction.Text" = "Per a desblocar aquesta acció, transferiu el regal al vostre compte de Telegram al Fragment.";
+"Gift.UnavailableAction.Text" = "Moveu el regal de la cartera al perfil per a desblocar aquesta acció.";
 "Gift.UnavailableAction.OpenFragment" = "Obre el Fragment";
+"Gift.UnavailableAction.MoveToProfileText" = "Moveu el regal de la cartera al perfil per a desblocar aquesta acció.";
+"Gift.UnavailableAction.UnlistText" = "Traieu el regal de la venda per a desblocar aquesta acció.";
 
 "Gift.Unique.Telegram" = "Telegram";
 
@@ -15371,7 +15500,7 @@ Error: %8$@";
 "LiveStreamSettings.AllowComments" = "Permet els comentaris";
 "LiveStreamSettings.AllowScreenshots" = "Permet les captures de pantalla";
 "LiveStreamSettings.PricePerComment" = "PREU PER COMENTARI";
-"LiveStreamSettings.PricePerCommentInfo" = "El preu a pagar per a enviar un comentari.";
+"LiveStreamSettings.PricePerCommentInfo" = "El preu a pagar per enviar un comentari.";
 "LiveStreamSettings.PricePerComment.Free" = "De franc";
 "LiveStreamSettings.PricePerComment.Stars_1" = "%@ estrella";
 "LiveStreamSettings.PricePerComment.Stars_any" = "%@ estrelles";
@@ -15437,7 +15566,7 @@ Error: %8$@";
 
 "LiveStream.CommentsDisabledPlaceholder" = "S'han desactivat els comentaris";
 "LiveStream.LoadingStatus" = "s'està carregant...";
-"LiveStream.StoryViewerEmpty" = "cap assistent";
+"LiveStream.StoryViewerEmpty" = "cap espectador";
 "LiveStream.StoryViewerCount_1" = "1 assistent";
 "LiveStream.StoryViewerCount_any" = "%@ assistents";
 
@@ -15639,8 +15768,9 @@ Error: %8$@";
 "Gift.WearPreview.LearnMore" = "Més informació sobre com portar regals del Telegram >";
 
 "Notification.StarGift.Sold" = "venut";
+"Notification.StarGift.Bought" = "comprat";
 "Notification.StarGiftOffer.Offer" = "L'usuari us ha ofert **%2$@** pel vostre regal **%3$@**.";
-"Notification.StarGiftOffer.OfferYou" = "Heu oferit **%1$@** **%2$@** pel seu regal **%3$@**.";
+"Notification.StarGiftOffer.OfferYou" = "Heu ofert **%2$@** a **%1$@** pel seu regal **%3$@**.";
 "Notification.StarGiftOffer.Offer.Stars_1" = "%@ estrella";
 "Notification.StarGiftOffer.Offer.Stars_any" = "%@ estrelles";
 
@@ -15795,7 +15925,7 @@ Error: %8$@";
 "AuthConfirmation.LoginFail.Text" = "Proveu d'iniciar sessió de nou a [%@]().";
 "AuthConfirmation.LoginFail.TextUnknown" = "Proveu de tornar a iniciar la sessió.";
 
-"Notification.GroupCreatorChangePending" = "%2$@ esdevindrà el nou administrador principal d'aquí a 7 dies si %1$@ no retorna.";
+"Notification.GroupCreatorChangePending" = "%2$@ esdevindrà el nou administrador principal d'aquí a 7 dies si %1$@ no torna.";
 "Notification.GroupCreatorChangeApplied" = "%1$@ ha transferit la propietat del grup a %2$@.";
 
 "Notification.StarGift.Crafted.Title" = "Regal fabricat";
@@ -15817,8 +15947,8 @@ Error: %8$@";
 "FormattedDate.InSeconds_any" = "en %@ segons";
 "FormattedDate.InMinutes_1" = "en %@ minut";
 "FormattedDate.InMinutes_any" = "en %@ minuts";
-"FormattedDate.InHours_1" = "en %@ hora";
-"FormattedDate.InHours_any" = "en %@ hores";
+"FormattedDate.InHours_1" = "d'aquí a %@ hora";
+"FormattedDate.InHours_any" = "d'aquí a %@ hores";
 "FormattedDate.InDays_1" = "en %@ dia";
 "FormattedDate.InDays_any" = "en %@ dies";
 
@@ -16059,11 +16189,42 @@ Error: %8$@";
 
 "PeerInfo.PanePolls" = "Enquestes";
 
-"MediaPlayer.SavedMusic.RemoveFromProfileShort" = "Elimina de la llista";
+"MediaPlayer.SavedMusic.RemoveFromProfileShort" = "Elimina del perfil";
 
 "Gift.Store.ShowStarsListings" = "Mostra només vendes per estrelles";
 "Gift.Store.AllListings" = "Totes les vendes";
 "Gift.Store.StarsOnlyListings" = "Només per estrelles";
+"Gift.Store.Filter.Stars" = "Per estrelles";
+"Gift.Store.Filter.Ton" = "Per Grams";
+"Gift.Store.Filter.Fragment" = "Des del Fragment";
+
+"Gift.Onchain.Buy.Sent" = "S'ha enviat la compra. **%@** apareixerà en la cartera quan la xarxa ho confirmi.";
+"Gift.Onchain.Buy.SentGift" = "S'ha enviat el regal. **%1$@** s'entregarà a **%2$@** pròximament.";
+"Gift.Onchain.Buy.SentGiftNoName" = "S'ha enviat el regal. **%@** s'entregarà al destinatari pròximament.";
+"Gift.Onchain.List.Sent" = "**%@** es posarà a la venda quan la xarxa ho confirmi.";
+"Gift.Onchain.Unlist.Sent" = "**%@** es retirarà de la venda quan la xarxa ho confirmi.";
+"Gift.Onchain.Reprice.Sent" = "**%1$@** s'ha canviat de preu a **%2$@**.";
+ 
+"Gift.Onchain.WalletRequired.Text" = "Les vendes del Fragment es paguen amb i es venen des de la vostra cartera de Telegram.";
+"Gift.Onchain.WalletCreating.Text" = "Encara s'està creant la cartera. Torneu a provar-ho en uns moments.";
+"Gift.Onchain.OpenWallet" = "Obre els meus Diners";
+"Gift.Onchain.InsufficientBalance.Text" = "No hi ha prou Grams en la cartera. Això requereix **%@** incloent-hi les tarifes de xarxa.";
+"Gift.Onchain.Error.SaleDisabled" = "Les vendes del Fragment no estan disponibles ara mateix.";
+"Gift.Onchain.Error.NotForSale" = "El regal ja no està a la venda.";
+"Gift.Onchain.Error.SelfPurchase" = "No podeu comprar el vostre propi ítem.";
+"Gift.Onchain.Error.PriceInvalid" = "El preu està fora del rang permés.";
+"Gift.Onchain.Error.NotMinted" = "El regal encara no és en la cadena de blocs.";
+"Gift.Onchain.Error.NotOwner" = "El regal no és en la cartera.";
+"Gift.Onchain.Error.SaleActive" = "El regal encara està a la venda. Espereu que es completi la transacció anterior i torneu a provar-ho.";
+"Gift.Onchain.Error.SaleInactive" = "El regal no és a la venda.";
+"Gift.Onchain.Error.OnlyForSelf" = "Els ítems del Fragment només es poden comprar per a un mateix.";
+"Gift.Onchain.Error.CancellationPending" = "El regal s'ha retirat de la venda, però la xarxa encara no ho ha confirmat. Establiu el preu nou en confirmar-se.";
+"Gift.Onchain.Error.RelistFailed" = "El regal s'ha retirat de la venda, però no s'hi ha pogut tornar a posar amb el preu nou: %@";
+"Gift.Onchain.WalletCannotSign.Text" = "La vostra cartera no pot signar transaccions en aquest dispositiu. Obriu-la per a restablir-ne l'accés.";
+"Gift.Onchain.UseEarnings.Title" = "Voleu usar els guanys de Grams?";
+"Gift.Onchain.UseEarnings.Text" = "**%@** es mourà dels guanys de Grams al vostre saldo i s'usarà per a comprar el regal.";
+"Gift.Onchain.UseEarnings.Proceed" = "Continua";
+"Gift.Onchain.UseEarnings.Pending" = "Els guanys de Grams estan de camí a la vostra cartera. Compreu el regal en rebre'ls.";
 
 "MessagePoll.ViewVotes" = "Mostra els vots (%@)";
 "MessagePoll.ViewVote_1" = "%@ vot >";
@@ -16153,14 +16314,23 @@ Error: %8$@";
 "CreateBot.SectionName" = "NOM DEL BOT";
 "CreateBot.SectionUsername" = "NOM D'USUARI DEL BOT";
 "CreateBot.NamePlaceholder" = "Nom";
-"CreateBot.UsernameStatus.Checking" = "S'està comprovant...";
 "CreateBot.UsernameStatus.Invalid" = "Només podeu usar **a-z**, **0-9** i guions baixos. ";
 "CreateBot.UsernameStatus.Taken" = "El nom d'usuari ja es troba en ús.";
 "CreateBot.UsernameStatus.Short" = "El nom d'usuari ha de tenir almenys 5 caràcters.";
 "CreateBot.UsernameStatus.Number" = "El nom d'usuari no pot començar amb un nombre.";
 "CreateBot.UsernameStatus.LimitExceeded_1" = "Només podeu crear com a màxim %d bot.";
 "CreateBot.UsernameStatus.LimitExceeded_any" = "Només podeu crear com a màxim %d bots.";
-"CreateBot.UsernameStatus.Link" = "Enllaç: t.me/%@";
+"CreateBot.UsernameHint" = "Ha d'acabar en %1$@, o en %2$@ amb el [Telegram Premium]().";
+"CreateBot.UsernameHintFree" = "Ha d'acabar en %@.";
+"CreateBot.UsernameEnding" = "«%@»";
+"CreateBot.UsernameEndingDelimiter" = ", ";
+"CreateBot.UsernameEndingFinalDelimiter" = " o ";
+"CreateBot.UsernameStatus.Long" = "Un nom d'usuari no pot tenir més de 32 caràcters.";
+"CreateBot.UsernameStatus.PremiumRequired" = "Els usuaris acabats en %@ requereixen el Telegram Premium.";
+"CreateBot.UsernameStatus.Subscribe" = "Subscriu-me >";
+"CreateBot.UsernameStatus.SuffixLimit" = "Només podeu tenir %1$@ acabat en %2$@ en tots els vostres bots.";
+"CreateBot.UsernameStatus.SuffixLimitCount_1" = "%d nom d'usuari";
+"CreateBot.UsernameStatus.SuffixLimitCount_any" = "%d noms d'usuari";
 "CreateBot.UnsavedAlert.Title" = "Canvis sense desar";
 "CreateBot.UnsavedAlert.Text" = "No heu acabat de crear el bot.";
 "CreateBot.UnsavedAlert.Discard" = "Descarta";
@@ -16299,8 +16469,8 @@ Error: %8$@";
 
 "Login.Fee.Support.NewText.Days_1" = "%@ dia";
 "Login.Fee.Support.NewText.Days_any" = "%@ dies";
-"Login.Fee.Support.NewText" = "Obteniu una subscripció al Telegram Premium per %@ per a ajudar a cobrir els costs dels SMS.";
-"Login.Fee.Support.NewTextNone" = "Obteniu una subscripció al Telegram Premium per a ajudar a cobrir els costs dels SMS.";
+"Login.Fee.Support.NewText" = "Obteniu el Telegram Premium per %@ per a ajudar a cobrir els costs dels SMS.";
+"Login.Fee.Support.NewTextNone" = "Obteniu el Telegram Premium per a ajudar a cobrir els costs dels SMS.";
 
 "Login.Fee.GetPremiumNone" = "Obteniu el Telegram Premium";
 "Login.Fee.GetPremiumForDays" = "Obteniu el Telegram Premium per %@";
@@ -16562,6 +16732,8 @@ Error: %8$@";
 "RichText.RemoveFormattingText" = "El missatge utilitza format enriquit, que requereix el Telegram Premium.";
 "RichText.SubscribeToPremium" = "Subscriviu-vos al Premium";
 "RichText.SendWithoutFormatting" = "Envia sense format";
+"RichText.CaptionRemoveFormattingText" = "Les llegendes dels fitxers multimèdia no poden contenir botons, capçaleres, llistes, taules o altre format enriquit. La llegenda es desarà sense aquests elements.";
+"RichText.SaveWithoutFormatting" = "Desa sense formatar";
 "RichText.LinkTitle" = "Enllaç";
 "RichText.LinkText" = "Estableix un URL per al text seleccionat";
 "RichText.LinkSet" = "Estableix";
@@ -16580,19 +16752,1030 @@ Error: %8$@";
 "RichText.MenuPullquote" = "Cita destacada";
 "RichText.MenuCode" = "Codi";
 "RichText.MenuFormula" = "Equació";
+"RichText.MenuFormulaInline" = "Integrada";
+"RichText.MenuFormulaStandalone" = "Independent";
 "RichText.Menu.List.None" = "Cap";
 "RichText.Menu.List.Bullet" = "Llista amb pics";
 "RichText.Menu.List.Numbered" = "Llista numerada";
 "RichText.Menu.List.Checklist" = "Llista de comprovació";
+"RichText.Menu.List.Detail" = "Commuta el bloc";
 "RichText.Menu.Table.Copy" = "Copia la taula";
 "RichText.Menu.Table.ConvertToText" = "Converteix a text";
 "RichText.Menu.Table.Delete" = "Elimina la taula";
+"RichText.Menu.Table.HighlightOn" = "Ressalta";
+"RichText.Menu.Table.HighlightOff" = "Elimina el ressaltat";
+"RichText.Menu.Table.CompactOn" = "Compacta";
+"RichText.Menu.Table.CompactOff" = "Amplia";
+"RichText.Menu.Table.AddColumnLeft" = "Insereix a l'esquerra";
+"RichText.Menu.Table.AddColumnRight" = "Insereix a la dreta";
+"RichText.Menu.Table.DeleteColumn" = "Elimina la columna";
+"RichText.Menu.Table.AddRowAbove" = "Insereix a sobre";
+"RichText.Menu.Table.AddRowBelow" = "Insereix a sota";
+"RichText.Menu.Table.DeleteRow" = "Elimina la fila";
+"RichText.Menu.Table.MergeCells" = "Fusiona les cel·les";
+"RichText.Menu.Table.SplitCell" = "Divideix les cel·les";
+"RichText.PlaceholderBody" = "Escriviu alguna cosa...";
+"RichText.PlaceholderQuote" = "Introduïu una cita";
+"RichText.PlaceholderQuoteAuthor" = "Afegiu un autor";
+"RichText.PlaceholderCaption" = "Afegiu una llegenda";
+"RichText.PlaceholderCode" = "Escriviu codi";
+"RichText.PlaceholderCodeLanguage" = "Llengua";
+"RichText.PlaceholderDetailTitle" = "Títol";
 
 "TextProcessing.TitleAICompose" = "Creeu amb IA";
 "TextProcessing.ActionAddToPage" = "Afegeix a la pàgina";
 "TextProcessing.ActionGenerate" = "Genera";
 "TextProcessing.StyleList.Prompt" = "Indicació";
 "TextProcessing.PromptPlaceholder" = "Genereu text, equacions, taules...";
+
+"GroupInfo.WelcomeMessages" = "Missatge de benvinguda";
+"WelcomeMessages.Title" = "Missatge de benvinguda";
+"WelcomeMessages.EmptyTitle" = "Creeu un missatge de benvinguda";
+"WelcomeMessages.EmptyText" = "Saludeu de manera automàtica els membres nous en unir-s'hi.";
+"WelcomeMessages.Off" = "No";
+"WelcomeMessages.ServiceHeader1" = "Els membres nous veuran aquests missatges en unir-s'hi";
+"WelcomeMessages.ServiceHeader2" = "Manteniu premut per a eliminar-lo";
+"WelcomeMessages.MessageLimitReachedText_1" = "S'ha assolit el límit d'%@ missatge";
+"WelcomeMessages.MessageLimitReachedText_any" = "S'ha assolit el límit de %@ missatges";
+"Chat.Placeholder.WelcomeMessage" = "Afegiu un missatge...";
+
+"Chat.EphemeralMessage.BadgeYou" = "Ningú més el pot veure";
+"Chat.EphemeralMessage.Badge" = "Només %@ el pot veure";
+"Chat.EphemeralMessage.AnchoredInfo" = "Ningú més pot veure aquesta versió del missatge.";
+"Chat.EphemeralMessage.Revert" = "Reverteix";
+"Chat.EphemeralMessage.RevertInfo" = "Restableix el missatge a la versió original";
+
+"Channel.EditAdmin.PermissionManageWelcomeMessages" = "Gestionar els missatges de benvinguda";
+"Channel.EditAdmin.PermissionSendWelcomeMessagesGroup" = "Enviar missatges de benvinguda";
+"Channel.EditAdmin.PermissionSendWelcomeMessagesChannel" = "Enviar missatges de benvinguda";
+
+"RichText.ButtonEditorTitle" = "Botó";
+"RichText.ButtonLabelPlaceholder" = "Etiqueta";
+"RichText.ButtonURLPlaceholder" = "URL";
+"RichText.ButtonSectionContent" = "CONTINGUT";
+"RichText.ButtonSectionStyle" = "ESTIL";
+"RichText.ButtonDelete" = "Elimina el botó";
+"RichText.ButtonStyleDefault" = "Normal";
+"RichText.ButtonStylePrimary" = "Blau";
+"RichText.ButtonStyleDanger" = "Vermell";
+"RichText.ButtonStyleSuccess" = "Verd";
+"RichText.ButtonStyleLink" = "Enllaç";
+"RichText.ButtonActionDisabled" = "Desactivat";
+"RichText.ButtonActionNotEditable" = "L'acció d'aquest botó no es pot editar";
+"RichText.ButtonSectionAction" = "ACCIÓ";
+"RichText.ButtonActionTypeURL" = "URL";
+"RichText.ButtonActionTypeCopy" = "Copia el text";
+"RichText.ButtonActionTypeUserProfile" = "Perfil d'usuari";
+"RichText.ButtonCopyTextPlaceholder" = "Text per copiar";
+"RichText.ButtonChooseUser" = "Trieu un usuari";
+"RichText.MenuInlineButton" = "Botó";
+"RichText.MenuButtonRow" = "Filera de botons";
+"RichText.MenuButtonInline" = "Integrat";
+"RichText.ButtonRowAlignment" = "Alineació";
+"RichText.ButtonRowAlignJustify" = "Justificat";
+"RichText.ButtonRowAlignLeft" = "Esquerra";
+"RichText.ButtonRowAlignCenter" = "Centre";
+"RichText.ButtonRowAlignRight" = "Dreta";
+"RichText.ButtonRowDelete" = "Elimina la filera";
+"RichText.ButtonRowAdd" = "Afegeix un botó";
+"RichText.Menu.Table.BordersOn" = "Mostra les vores";
+"RichText.Menu.Table.BordersOff" = "Amaga les vores";
+
+"Notification.JoinedGroupViaCommunity" = "%@ s'ha unit al grup via una comunitat";
+"Notification.JoinedGroupViaCommunityYou" = "Us heu unit al grup via una comunitat";
+"Gift.Message.InputPlaceholder" = "Afegiu un missatge…";
+"Gift.Message.MakePublic" = "Fes el missatge públic";
+"Gift.Message.PreviewInChat" = "Previsualització";
+"Gift.Message.SendNow" = "Envia-ho";
+"Gift.Message.ToastText" = "Podeu afegir un missatge per a **%@** o enviar **%@** directament.";
+"Gift.Message.ToastTitle" = "Afegiu un missatge";
+"Gift.Message.YourMessage" = "El vostre missatge...";
+
+"REACT_PHOTO_SECRET" = "%1$@|ha reaccionat amb %2$@ a la foto amb autodestrucció";
+"REACT_VIDEO_SECRET" = "%1$@|ha reaccionat amb %2$@ al vídeo amb autodestrucció";
+"REACT_TODO_APPEND" = "%1$@|ha reaccionat amb %2$@ a la vostra actualització";
+"REACT_TODO_DONE" = "%1$@|ha reaccionat amb %2$@ a la vostra actualització";
+"REACT_GAME_SCORE" = "%1$@|ha reaccionat amb %2$@ a la puntuació";
+"REACT_PAID_MEDIA" = "%1$@|ha reaccionat amb %2$@ a la publicació de pagament";
+"REACT_STORY_MENTION" = "%1$@|ha reaccionat amb %2$@ a la menció en la història";
+"REACT_GIVEAWAY_STARS" = "%1$@|ha reaccionat amb %2$@ al sorteig";
+"REACT_GIFTCODE" = "%1$@|ha reaccionat amb %2$@ al codi regal";
+"REACT_THEME" = "%1$@|ha reaccionat amb %2$@ al canvi de tema";
+"REACT_GIFT_THEME" = "%1$@|ha reaccionat amb %2$@ al canvi de tema";
+"REACT_NOTHEME" = "%1$@|ha reaccionat amb %2$@ al canvi de tema";
+"REACT_WALLPAPER" = "%1$@|ha reaccionat amb %2$@ al fons nou";
+"REACT_SAME_WALLPAPER" = "%1$@|ha reaccionat amb %2$@ al mateix fons";
+"REACT_SUGGEST_USERPIC" = "%1$@|ha reaccionat amb %2$@ al suggeriment de foto";
+"REACT_SUGGEST_BIRTHDAY" = "%1$@|ha reaccionat amb %2$@ al suggeriment d'aniversari";
+"REACT_RECURRING_PAY" = "%1$@|ha reaccionat amb %2$@ al pagament";
+"REACT_STARGIFT" = "%1$@|ha reaccionat amb %2$@ al vostre regal que val %3$@ estrelles";
+"REACT_UNIQUE_STARGIFT" = "%1$@|ha reaccionat amb %2$@ al regal";
+"REACT_STARGIFT_UPGRADE" = "%1$@|ha reaccionat amb %2$@ al regal millorat";
+"REACT_STARGIFT_PREPAID_UPGRADE" = "%1$@|ha reaccionat amb %2$@ al regal millorat que val %3$@";
+"REACT_STARGIFT_UNPACK_UPGRADE" = "%1$@|ha reaccionat amb %2$@ al regal que heu ajudat a millorar";
+"REACT_GRAM_TRANSFER" = "%1$@|ha reaccionat amb %2$@ a la transferència de %3$@";
+"REACT_GRAM_TRANSFER_COMMENT" = "%1$@|ha reaccionat amb %2$@ a la transferència de %3$@: %4$@";
+"REACT_WALLET_TONCONNECT_REQUEST" = "%1$@|ha reaccionat amb %2$@ a la sol·licitud de TON Connect";
+"REACT_PROXIMITY" = "%1$@|ha reaccionat amb %2$@ a l'alerta de proximitat";
+"REACT_SCREENSHOT" = "%1$@|ha reaccionat amb %2$@ a la captura de pantalla";
+
+"CHAT_REACT_GAME_SCORE" = "%2$@|%1$@ ha reaccionat amb %3$@ a la puntuació";
+"CHAT_REACT_STORY" = "%2$@|%1$@ ha reaccionat amb %3$@ a la història";
+"CHAT_REACT_THEME" = "%2$@|%1$@ ha reaccionat amb %3$@ al canvi de tema";
+"CHAT_REACT_NOTHEME" = "%2$@|%1$@ ha reaccionat amb %3$@ al canvi de tema";
+"CHAT_REACT_POLL_APPEND" = "%2$@|%1$@ ha reaccionat amb %3$@ a l'actualització de l'enquesta";
+"CHAT_REACT_TODO_APPEND" = "%2$@|%1$@ ha reaccionat amb %3$@ a la vostra actualització";
+"CHAT_REACT_TODO_DONE" = "%2$@|%1$@ ha reaccionat amb %3$@ a la vostra actualització";
+
+"RichTextPreview.EmbeddedContent" = "Contingut incrustat";
+"RichTextPreview.Channel" = "Canal";
+
+"RichText.AddEmoji" = "Afegeix un emoji";
+
+"ChatList.FoldersTip" = "Manteniu premut #**Xats**\nper a veure totes les carpetes.";
+
+"VoiceOver.Chat.Stop" = "Atura";
+
+"Attachment.Money" = "Diners";
+"Settings.Money" = "Diners";
+
+"PasscodeSettings.UpdateError" = "No s'ha pogut actualitzar el codi d'accés. Desbloqueu de nou i torneu a provar-ho.";
+"PasscodeSettings.VerificationError" = "No s'ha pogut verificar el codi d'accés. Torneu a provar-ho.";
+"PasscodeSettings.LockTelegram" = "Blocatge de Telegram";
+"PasscodeSettings.LockWallet" = "Blocatge de diners";
+"PasscodeSettings.WalletConfirmWithPasscode" = "Confirma amb el codi d'accés";
+"PasscodeSettings.WalletConfirmWithFaceId" = "Confirma amb Face ID";
+"PasscodeSettings.WalletConfirmWithTouchId" = "Confirma amb Touch ID";
+"PasscodeSettings.WalletProtectionInfo" = "Necessari en enviar diners o en confirmar altres accions delicades.";
+"PasscodeSettings.WalletProtectionError" = "No s'ha pogut actualitzar la protecció de la cartera. Torneu a provar-ho.";
+"PasscodeSettings.WalletEnableBiometricsReason" = "Activeu l'accés biomètric a les vostres carteres";
+"PasscodeSettings.TurnOffWalletProtectionWarning" = "Això també desactivarà el codi de blocatge i la protecció biomètrica de la cartera en aquest dispositiu.";
+
+"Notification.GramTransfer" = "%1$@ us ha enviat %2$@";
+"Notification.GramTransfer.Compact" = "us ha enviat %@";
+"Notification.GramTransferYou" = "Heu enviat %2$@ a %1$@";
+"Notification.GramTransfer.WithFiat" = "%1$@ us ha enviat %2$@ (%3$@)";
+"Notification.GramTransfer.WithFiatYou" = "Heu enviat %1$@ %2$@ (%3$@)";
+"Chat.GramTransfer.Received" = "rebut";
+"Chat.GramTransfer.Sent" = "enviat";
+
+"Wallet.Unavailable" = "Els diners no es troben disponibles actualment.";
+"Wallet.AuthenticationReason" = "Confirmeu l'accés a la cartera";
+"Wallet.SendMoney" = "Envia diners";
+"Wallet.PublicBalanceNotice" = "El vostre saldo és públic a causa de la transparència de la cadena de blocs.";
+"Wallet.PeerBalanceNotice" = "%1$@ té %2$@ en la cadena de blocs TON.";
+"Wallet.HowDoesItWork" = "Com funciona?";
+"Wallet.CopyAddress" = "Copia l'adreça";
+"Wallet.ViewProfile" = "Mostra el perfil >";
+"Wallet.UnlinkedAddress" = "L'adreça no té cap compte de Telegram enllaçat.";
+
+"Wallet.Transaction.Transfer" = "Transferència";
+"Wallet.Transaction.CallContract" = "Crida el contracte";
+"Wallet.Transaction.Excess" = "Excés";
+"Wallet.Transaction.UnknownOperation" = "Operació desconeguda";
+"Wallet.Transaction.Withdrawal" = "Retirada";
+"Wallet.Transaction.Deposit" = "Dipòsit";
+"Wallet.Transaction.DeployContract" = "Aplica el contracte";
+"Wallet.Sign.BinaryContent" = "Contingut binari";
+"Wallet.Sign.BinaryWarning" = "Ho esteu signant a cegues. Signeu dades només de fonts en què confieu.";
+"Wallet.Sign.Data" = "Dades";
+"Wallet.Sign.ConfirmAction" = "Confirmeu l'acció";
+"Wallet.Sign.Error" = "No s'ha pogut completar la sol·licitud. Torneu a provar-ho.";
+"Wallet.Sign.SignData" = "Signa les dades";
+"Wallet.Sign.Sign" = "Signa";
+"Wallet.Sign.Confirm" = "Confirma";
+"Wallet.Import.InvalidPhraseTitle" = "Frase secreta no vàlida";
+"Wallet.Import.InvalidPhraseText" = "Comproveu l'ordre de les paraules.\n\nNomés hi podeu importar una frase secreta creada en Telegram.";
+"Wallet.Import.RecoveryExplanation" = "Atès que heu desactivat les còpies de seguretat de la cartera, cal que introduïu manualment la frase secreta en cada nova sessió de Telegram.";
+"Wallet.Import.WrongPhraseTitle" = "Frase secreta incorrecta";
+"Wallet.Import.WrongPhraseText" = "Les paraules que heu introduït no coincideixen amb la cartera.";
+"Wallet.Import.PhraseChangedTitle" = "La frase secreta ha canviat";
+"Wallet.Import.PhraseChangedText" = "La clau d'aquesta cartera ha canviat. Introduïu la frase secreta actual de 24 paraules.";
+"Wallet.Import.Proceed" = "Continua";
+"Wallet.Import.Title" = "Importeu una cartera";
+"Wallet.Import.Text" = "Introduïu la frase secreta de 12 o 24 paraules d'altra de les vostres carteres.";
+"Wallet.Import.Action" = "Importa";
+"Wallet.Import.EnterPhraseText" = "Introduïu la frase secreta de la vostra\ncartera per a continuar. [Per què?]()";
+"Wallet.Import.TestTitle" = "Feu la prova";
+"Wallet.Import.InvalidCurrentPhraseLength" = "La frase secreta actual ha de contenir exactament 12 o 24 paraules. La frase enganxada en conté %@.";
+"Wallet.Import.InvalidPhraseLength" = "Una frase secreta ha de contenir exactament 12 o 24 paraules. La frase que heu enganxat conté %@.";
+"Wallet.Import.TestText" = "Comproveu que heu escrit correctament la frase secreta.\nIntroduïu les paraules **%1$@**, **%2$@** i **%3$@**.";
+"Wallet.Import.TestTextFallback" = "Comproveu que heu apuntat correctament la frase secreta.";
+"Wallet.Import.WordCount_1" = "%@ paraula";
+"Wallet.Import.WordCount_any" = "%@ paraules";
+"Wallet.SecretPhrase" = "Frase secreta";
+"Wallet.Continue" = "Continua";
+"Wallet.Info.Title" = "Com funciona";
+"Wallet.Info.InstantTransfersText" = "Envieu Grams en qualsevol xat, com si\ncompartíssiu una foto.";
+"Wallet.Info.ZeroFeesText" = "Les primeres 5 transferències diàries són de franc. La resta costen quasi res.";
+"Wallet.Info.BlockchainVerifiedTitle" = "Verificat a la cadena de blocs";
+"Wallet.Info.BlockchainVerifiedText" = "Totes les transaccions queden registrades\ni són verificables en un registre públic.";
+"Wallet.Info.Text" = "Només vós controleu els vostres fons:\nningú més hi té accés.";
+"Wallet.Info.InstantTransfersTitle" = "Transferències immediates";
+"Wallet.Info.ZeroFeesTitle" = "Sense comissions";
+"Wallet.Info.GramTitle" = "Gram";
+"Wallet.Info.GramText" = "La moneda nativa de la cadena de blocs TON.";
+"Wallet.Info.FastTitle" = "Ràpida";
+"Wallet.Info.FastText" = "Les transferències es confirmen en segons, arreu del món.";
+"Wallet.Info.CheapTitle" = "Barata";
+"Wallet.Info.CheapText" = "Les tarifes són quasi zero, inclús en transferències grans.";
+"Wallet.Info.UsefulTitle" = "Útil";
+"Wallet.Info.UsefulText" = "Pagueu per aplicacions, serveis i tarifes arreu de l'ecosistema TON.";
+"Wallet.Info.FirstGramsTitle" = "Els vostres primers Grams";
+"Wallet.Info.FirstGramsText" = "Podeu:";
+"Wallet.Info.SendTitle" = "Envia";
+"Wallet.Info.SendText" = "Transferiu els Grams a qualsevol.\nToqueu # → Diners als xats.";
+"Wallet.Info.TradeTitle" = "Intercanviar";
+"Wallet.Info.TradeText" = "Convertiu Grams a diners o criptomonedes.";
+"Wallet.Info.StoreTitle" = "Emmagatzemar";
+"Wallet.Info.StoreText" = "Manteniu els Grams al Telegram (#→ Diners) o a altres carteres.";
+"Wallet.Info.NeverSharePhrase" = "**No compartiu mai** la frase secreta amb ningú.";
+"Wallet.Info.PhraseTheftWarning" = "Si algú l'aconseguís, **podrien robar els vostres fons**.";
+"Wallet.Info.PhraseSupportWarning" = "L'Assistència de Telegram **no us demanarà mai** la frase secreta.";
+"Wallet.Info.GramRateText" = "La moneda nativa de la cadena de blocs TON. **1 Gram** equival actualment a **%@**.";
+"Wallet.Info.FirstGramsRateText" = "**1 Gram** equival actualment a **%@**.\nEls podeu:";
+"Wallet.SecretPhraseInfo" = "La frase secreta és la clau de la còpia de seguretat de la vostra cartera. Manteniu-la sempre secreta i segura.";
+"Wallet.ShowSecretPhrase" = "Mostra la frase secreta";
+"Wallet.GotIt" = "Entesos";
+"Wallet.Send" = "Envia";
+"Wallet.TermsText" = "En usar aquest servei, accepteu les seves [Condicions]().";
+"Wallet.TermsText_URL" = "https://telegram.org/tos";
+"Wallet.Recipient.Error" = "S'ha produït un error desconegut. Torneu a provar-ho.";
+"Wallet.Recipient.InvalidAddress" = "El text enganxat no és una adreça TON vàlida.";
+"Wallet.Recipient.ScanQR" = "Trobeu un codi QR que contingui l'adreça d'una cartera";
+"Wallet.Recipient.NoResults" = "Sense resultats";
+"Wallet.Recipient.NoRecentRecipients" = "Els destinataris recents\napareixeran aquí";
+"Wallet.Recipient.NoResultsText" = "No hi ha cap resultat per a «%@».\nProveu amb un altre nom o adreça.";
+"Wallet.Recipient.InvalidAddressText" = "L'adreça d'aquesta cartera no és vàlida.\nComproveu-la o proveu-ne una altra.";
+"Wallet.Receive.ShowQR" = "Mostra el meu codi QR";
+"Wallet.Receive.PeerShowQR" = "Mostra el QR";
+"Wallet.Receive.PeerText" = "Envieu Grams a aquesta adreça\no escanegeu el codi QR.";
+"Wallet.Receive.CopyAddress" = "Copia la meva adreça";
+"Wallet.Receive.Text" = "Compartiu l'adreça o el\ncodi QR per a rebre GRAM.";
+"Wallet.Receive.Buy" = "Compra amb diners o criptomoneda";
+"Wallet.Receive.BuyShort" = "Compreu amb diners o criptomonedes";
+"Wallet.Receive.PurchaseUnavailableTitle" = "Compra no disponible";
+"Wallet.Receive.PurchaseUnavailableText" = "La compra no es troba disponible actualment. Torneu a provar-ho més tard.";
+"Wallet.Receive.PurchaseFailedTitle" = "Ha fallat la compra";
+"Wallet.Receive.PurchaseFailedText" = "La compra no s'ha pogut iniciar. Torneu a provar-ho.";
+"Wallet.AddressCopied" = "S'ha copiat l'adreça";
+"Wallet.WaltBalance" = "També teniu fons en Walt";
+"Wallet.Transactions" = "Transaccions";
+"Wallet.Collectibles" = "Col·leccionables";
+"Wallet.ScanQR" = "Trobeu un codi QR que contingui l'adreça d'una cartera\no connecteu una aplicació";
+"Wallet.Currency" = "Moneda";
+"Wallet.PasscodeFaceId" = "Codi i Face ID";
+"Wallet.PasscodeTouchId" = "Codi d'accés i Touch ID";
+"Wallet.AddFunds" = "Afegeix fons";
+"Wallet.ProtectAccount" = "Protegiu el compte";
+"Wallet.Empty.InstantTransfersTitle" = "Transferències instantànies";
+"Wallet.Empty.ZeroFeesTitle" = "Zero comissions";
+"Wallet.EarningsBalance" = "Teniu %@ en guanys de Gram";
+"Wallet.PreviousWalletsBalance" = "També teniu %@ en carteres antigues";
+"Wallet.KeysAndBackup" = "Claus i còpia de seguretat";
+"Wallet.Recipient.LinkedAddress" = "Aquesta adreça de la cadena de blocs TON està enllaçada a %@ al Telegram.";
+"Wallet.Recipient.UnlinkedAddress" = "Aquesta adreça de la cadena de blocs TON no té enllaçat cap compte de Telegram.";
+"Wallet.Transfer.Success" = "S'han enviat els Grams a **%@**.";
+"Wallet.Transfer.PendingTitle" = "Transferència pendent";
+"Wallet.Transfer.PendingText" = "La transferència podria haver-se enviat. No l'envieu de nou mentre es comprova el seu estat.";
+"Wallet.Transfer.CommentTooLongTitle" = "Comentari massa llarg";
+"Wallet.Transfer.CommentTooLongText" = "El comentari xifrat és massa llarg. Acurteu-lo i torneu a provar-ho.";
+"Wallet.Transfer.CommentEncryptionErrorTitle" = "No s'ha pogut xifrar el comentari";
+"Wallet.Transfer.CommentEncryptionUnavailable" = "La cartera no pot rebre comentaris xifrats actualment.";
+"Wallet.Transfer.CommentEncryptionErrorText" = "El comentari no s'ha pogut xifrar per a aquesta cartera. Comproveu la connexió de xarxa i torneu a provar-ho.";
+"Wallet.Transfer.ErrorTitle" = "Ha fallat la transferència";
+"Wallet.Transfer.ErrorText" = "La transferència no s'ha pogut preparar o enviar. Comproveu l'adreça, el saldo i la connexió de xarxa, i torneu a provar-ho.";
+"Wallet.Transfer.CollectibleTopUpText" = "Us calen almenys 0,1 Grams en la cartera per a transferir un NFT. Recarregueu el saldo i torneu a provar-ho.";
+"Wallet.Transfer.TopUpText" = "No hi ha prou Grams en la vostra cartera per al pagament i la tarifa de xarxa. Recarregueu el saldo i torneu a provar-ho.";
+"Wallet.TonAddressCopied" = "S'ha copiat l'adreça TON al porta-retalls";
+"Wallet.OptionalMessage" = "Missatge opcional";
+"Wallet.Transfer.KeyChangedTitle" = "La clau de la cartera ha canviat";
+"Wallet.Transfer.KeyChangedText" = "La clau de la cartera ha canviat. Recarregueu la cartera i restabliu-ne l'accés amb la frase secreta, si cal. Llavors, torneu a confirmar la transferència.";
+"Wallet.Send.UnlinkedWallet" = "Cartera sense enllaçar";
+"Wallet.Send.EditComment" = "Edita el comentari";
+"Wallet.Send.AddComment" = "Afegeix un comentari";
+"Wallet.Send.PublicComment" = "Fes el comentari públic";
+"Wallet.Send.Add" = "Afegeix";
+"Wallet.Send.DepositFunds" = "Depositeu fons";
+"Wallet.Send.Title" = "Envia diners a";
+"Wallet.Send.AmountPlaceholder" = "Toqueu per a establir una quantitat";
+"Wallet.Send.InsufficientFunds" = "Fons insuficients.";
+"Wallet.Send.NetworkFee" = "Tarifa de xarxa:";
+"Wallet.Send.RecipientWallet" = "Cartera de: %@";
+"Wallet.Send.Balance" = "Saldo: %@";
+"Wallet.Send.Amount" = "Envia %@";
+"Wallet.Send.DiscardAlertText" = "Voleu descartar la transferència?";
+"Wallet.Settings.Backup" = "Còpia de seguretat xifrada";
+"Wallet.Settings.EnableBackup" = "Activa la còpia de seguretat";
+"Wallet.Settings.DisableBackup" = "Desactiva la còpia de seguretat";
+"Wallet.Settings.DeleteWallet" = "Elimina la cartera";
+"Wallet.Settings.EnterSecretPhrase" = "Introduïu la frase secreta";
+"Wallet.Settings.EnterSecretPhraseInfo" = "Introduïu la frase secreta per a restablir l'accés a aquesta cartera.";
+"Wallet.Settings.SecretPhraseInfo" = "Podeu transferir la cartera a un altre dispositiu copiant la frase secreta de 12 o 24 paraules.";
+"Wallet.Settings.BackupEnabledInfo" = "La clau de la còpia de seguretat xifrada es divideix en tres parts, i s'emmagatzemen arreu de tres continents.\n\nNomés es pot tornar a unir als vostres dispositius, per la qual cosa ningú (ni tan sols Telegram) hi pot accedir.";
+"Wallet.Settings.BackupDisabledInfo" = "La clau de la còpia de seguretat xifrada es dividirà en tres parts i s'emmagatzemaran arreu de tres continents.\n\nNomés es pot tornar a unir als vostres dispositius, per la qual cosa ningú (ni tan sols Telegram) hi pot accedir.";
+"Wallet.Settings.PreviousWallets" = "Carteres anteriors";
+"Wallet.Settings.PreviousWalletsInfo" = "Les carteres que heu fet servir abans en aquest dispositiu. Deseu les frases secretes: s'eliminaran si tanqueu la sessió o reinstal·leu l'aplicació.";
+"Wallet.Settings.WalletImportedTitle" = "S'ha importat la cartera";
+"Wallet.Settings.WalletImportedText" = "La cartera s'ha restaurat amb la frase secreta.";
+"Wallet.Settings.LastUsed" = "\n%1$@ — usada %2$@";
+"Wallet.Transaction.IncomingCollectible" = "Col·leccionable rebut";
+"Wallet.Transaction.IncomingTransfer" = "Transferència rebuda";
+"Wallet.Transaction.OutgoingCollectible" = "Col·leccionable enviat";
+"Wallet.Transaction.Telegram" = "Telegram";
+"Wallet.Transaction.MovedFromProfile" = "moguda del perfil";
+"Wallet.Transaction.MovedToProfile" = "moguda al perfil";
+"Wallet.Transaction.OutgoingTransfer" = "Transferència enviada";
+"Wallet.Transaction.CardTopUp" = "Recàrrega de la targeta";
+"Wallet.Transaction.CryptoTopUp" = "Recàrrega de criptomoneda";
+"Wallet.Transaction.CollectibleGift" = "Regal col·leccionable";
+"Wallet.Transaction.Username" = "Nom d'usuari";
+"Wallet.Transaction.AnonymousNumber" = "Número col·leccionable";
+"Wallet.Transaction.Collectible" = "Col·leccionable";
+"Wallet.Transaction.CollectibleReceived" = "Rebut";
+"Wallet.Transaction.CollectibleSent" = "Enviat";
+"Wallet.Transaction.CollectiblePurchased" = "Comprat";
+"Wallet.Transaction.CollectibleSold" = "Venut";
+"Wallet.Transaction.CollectiblePutOnSale" = "Posat a la venda";
+"Wallet.Transaction.CollectiblePutOnSaleFor" = "Posa a la venda per %@";
+"Wallet.Transaction.CollectibleRepricedTo" = "Preu canviat a %@";
+"Wallet.Transaction.CollectibleRepricedTitle" = "Canvi de preu";
+"Wallet.Transaction.NewPrice" = "Preu nou";
+"Wallet.Transaction.OldPrice" = "Preu antic";
+"Wallet.Transaction.CollectibleRemovedFromSale" = "Retirat de la venda";
+"Wallet.Transaction.CollectibleOfferSent" = "L'oferta s'ha enviat";
+"Wallet.Transaction.CollectibleOfferAccepted" = "L'oferta s'ha acceptat";
+"Wallet.Transaction.CollectibleOfferCancelled" = "L'oferta s'ha cancel·lat";
+"Wallet.Transaction.CollectibleOfferDeclined" = "L'oferta s'ha rebutjat";
+"Wallet.Transaction.CollectibleOfferExpired" = "L'oferta ha caducat";
+"Wallet.Transaction.OfferPrice" = "Preu";
+"Wallet.Transaction.OfferPlatformFee" = "Tarifa de la plataforma";
+"Wallet.Transaction.OfferCancellationFee" = "Tarifa de cancel·lació";
+"Wallet.Transaction.OfferExpiration" = "Caducitat";
+"Wallet.Transaction.OfferSeller" = "Venedor";
+"Wallet.Transaction.OfferBuyer" = "Comprador";
+"Wallet.Transaction.CollectibleMovedFromProfile" = "S'ha mogut des del perfil";
+"Wallet.Transaction.CollectibleMovedToProfile" = "S'ha mogut al perfil";
+"Wallet.Transaction.KeyUpdate" = "Actualització de la clau";
+"Wallet.Transaction.Failed" = "Ha fallat";
+"Wallet.Transaction.UnknownAddress" = "Adreça desconeguda";
+"Wallet.Transaction.Fee" = "Tarifa";
+"Wallet.Transaction.NetworkFee" = "Tarifa de xarxa";
+"Wallet.Transaction.PrivateComment" = "Visible només per a vós i el destinatari.";
+"Wallet.Transaction.PublicComment" = "El comentari és visible per a tothom.";
+"Wallet.Transaction.NetworkFeesTitle" = "Tarifes de la xarxa";
+"Wallet.Transaction.CommentDecryptionErrorTitle" = "No s'ha pogut desxifrar el comentari";
+"Wallet.Transaction.CommentDecryptionErrorText" = "No s'ha pogut desxifrar el comentari.";
+"Wallet.Transaction.Processing" = "S'està processant...";
+"Wallet.Transaction.Address" = "Adreça";
+"Wallet.Transaction.Sender" = "Remitent";
+"Wallet.Transaction.Recipient" = "Destinatari";
+"Wallet.Transaction.Send" = "envia";
+"Wallet.Transaction.Date" = "Data";
+"Wallet.Transaction.FreeFee" = "De franc (pagat per Telegram)";
+"Wallet.Transaction.GramInfo" = "Què són els Grams?";
+"Wallet.Transaction.WhatIsGram" = "Què són els Grams?";
+"Wallet.Transaction.CommentPrivacy" = "Privadesa del comentari";
+"Wallet.Transaction.SendCollectible" = "Envia el col·leccionable";
+"Wallet.Transaction.OpenWallet" = "Obre els meus Diners";
+"Wallet.Transaction.Transfers_1" = "%@ transferència";
+"Wallet.Transaction.Transfers_any" = "%@ transferències";
+"Wallet.Transaction.NetworkFeesText" = "Cada transferència té una petita tarifa de xarxa%1$@.\n\nTelegram cobreix cada dia: %2$@.";
+"Wallet.Transfer.CollectibleSuccess" = "S'ha enviat el col·leccionable a **%@**.";
+"Wallet.ViewInExplorer" = "Mostra a l'explorador";
+"Wallet.Words.Title" = "La vostra frase secreta";
+"Wallet.Words.NewTitle" = "Frase secreta nova";
+"Wallet.Words.NewText" = "S'ha generat una frase secreta nova per a la cartera. Apunteu-la i manteniu-la secreta.";
+"Wallet.Words.TooFastTitle" = "Ho heu fet?";
+"Wallet.Words.TooFastText" = "No heu tingut prou temps per a apuntar-les.";
+"Wallet.Words.TooFastAction" = "D'acord";
+
+"Wallet.Sign.Fee" = "Tarifa: %@.";
+"Wallet.Sign.FeeWithFiat" = "Tarifa: %1$@ (%2$@).";
+"Wallet.Settings.WalletCreatedTitle" = "S'ha creat la cartera";
+"Wallet.Settings.WalletCreatedText" = "Està llesta perquè la useu.";
+"Poll.Timer.MinutesSeconds" = "%1$@:%2$@";
+"Wallet.Transaction.FailedOperation" = "%@ · Ha fallat";
+"Wallet.Import.EnableBackupText" = "Introduïu la frase secreta de 12 o 24 paraules de la vostra cartera per a activar la còpia de seguretat xifrada.";
+
+"Wallet.Apps.Permissions" = "L'aplicació pot veure l'adreça, el saldo i l'activitat de la cartera. No pot moure fons sense la vostra aprovació.";
+"Wallet.Apps.Disconnect" = "Desconnecta";
+"Wallet.Apps.DisconnectAllTitle" = "Voleu desconnectar totes les aplicacions?";
+"Wallet.Apps.DisconnectAllText" = "Aquestes aplicacions perdran l'accés a la cartera. Podeu connectar-les de nou en qualsevol moment.";
+"Wallet.Apps.DisconnectAllAction" = "Desconnecta-ho tot";
+"Wallet.Apps.AllDisconnected" = "S'han desconnectat totes les aplicacions.";
+"Wallet.Apps.DisconnectAllError" = "No s'han pogut desconnectar aquestes aplicacions. Torneu-ho a provar.";
+"Wallet.Apps.DisconnectError" = "No s'ha pogut desconnectar aquesta aplicació. Torneu-ho a provar.";
+"Wallet.Apps.DisconnectAll" = "Desconnecta totes les aplicacions";
+"Wallet.Apps.ActiveConnections" = "Connexions actives";
+"Wallet.Apps.Disconnected" = "%@ desconnectada.";
+"Wallet.Apps.Title" = "Aplicacions connectades";
+"Wallet.Connect.Error" = "No s'ha pogut connectar aquesta aplicació. Torneu a provar-ho.";
+"Wallet.Connect.Permissions" = "Podrà veure l'adreça,\nsaldo i activitat de la cartera.";
+"Wallet.Connect.Action" = "Connecta";
+"Wallet.Connect.Title" = "Connecta amb %@";
+"Wallet.Connect.Proof" = "%@ necessita que demostreu la propietat de la cartera.";
+"Wallet.Connect.Disclaimer" = "%@ no podrà moure fons sense el vostre permís.";
+"Wallet.Sign.TextExplanation" = "Reviseu amb cura el missatge i, si hi esteu d'acord, signeu les dades.";
+"Wallet.Sign.MessageExplanation" = "Reviseu els detalls del missatge i signeu si hi esteu d'acord.";
+"Wallet.Sign.Submission" = "L'aplicació enviarà la transferència.";
+"Wallet.Sign.SubmissionUntil" = "L'aplicació pot enviar la transferència fins a %@.";
+
+"Wallet.Authorization.PasswordTitle" = "Contrasenya del Telegram";
+"Wallet.Authorization.PasswordText" = "Introduïu la contrasenya de verificació en dos passos de Telegram per a continuar.";
+"Wallet.Backup.VerifyPhraseErrorTitle" = "No s'ha pogut verificar la frase secreta";
+"Wallet.Backup.VerifyPhraseErrorText" = "La frase secreta d'aquesta cartera podria estar desactualitzada. Introduïu la frase secreta actual per a activar la còpia de seguretat.";
+"Wallet.Backup.PhraseUpdatePendingTitle" = "Pendent actualitzar la frase secreta";
+"Wallet.Backup.EnablePhraseUpdatePendingText" = "Telegram encara no ha pogut confirmar el canvi de la frase secreta en la cadena de blocs. Espereu un moment i torneu a provar-ho, o introduïu la frase secreta actual.";
+"Wallet.Authorization.VerificationExpiredTitle" = "La verificació ha caducat";
+"Wallet.Backup.EnableVerificationExpiredText" = "La sol·licitud de verificació de la cartera ha caducat. Proveu d'activar de nou la còpia de seguretat.";
+"Wallet.Backup.InvalidPhraseText" = "Comproveu totes les paraules de la frase secreta actual i torneu a provar-ho.";
+"Wallet.Backup.WalletChangedTitle" = "La cartera ha canviat";
+"Wallet.Backup.EnableWalletChangedText" = "La cartera ha canviat mentre s'activava la còpia de seguretat. Obriu la seva configuració i torneu a provar-ho.";
+"Wallet.Backup.EnableErrorTitle" = "No s'ha pogut activar la còpia de seguretat";
+"Wallet.NetworkError" = "Comproveu la connexió i torneu a provar-ho.";
+"Wallet.Authorization.TwoStepRequiredTitle" = "Cal la verificació en dos passos";
+"Wallet.Authorization.TwoStepRequiredText" = "Definiu una contrasenya abans de canviar la cartera.";
+"Wallet.Authorization.PasswordTooNewTitle" = "La contrasenya és massa recent";
+"Wallet.Authorization.SessionTooNewTitle" = "La sessió és massa recent";
+"Wallet.Authorization.BackupDisabledTitle" = "S'ha desactivat la còpia de seguretat";
+"Wallet.Authorization.BackupDisabledText" = "Activeu la còpia de seguretat xifrada abans de restablir la frase secreta des de Telegram.";
+"Wallet.Authorization.BackupUnavailableTitle" = "Còpia de seguretat no disponible";
+"Wallet.Authorization.BackupUnavailableText" = "La còpia de seguretat xifrada no es troba disponible per a aquesta cartera.";
+"Wallet.Backup.UpdatePhraseErrorTitle" = "No s'ha pogut actualitzar la frase secreta";
+"Wallet.Authorization.UpdatePhraseErrorText" = "La frase secreta nova no s'ha activat. La frase i còpia de seguretat xifrada anteriors encara són vàlides.";
+"Wallet.Authorization.VerifyWalletErrorTitle" = "No s'ha pogut verificar la cartera";
+"Wallet.Authorization.VerifyWalletErrorText" = "Telegram no ha pogut verificar que aquesta cartera us pertany. Torneu a provar d'importar-la.";
+"Wallet.Authorization.VerificationExpiredText" = "La sol·licitud de verificació de la cartera ha caducat. Proveu d'importar-la de nou.";
+"Wallet.RestoreErrorTitle" = "No s'ha pogut restaurar la cartera";
+"Wallet.Retry" = "Torna a provar";
+"Wallet.Settings.ShowPhraseErrorTitle" = "No s'ha pogut mostrar la frase secreta";
+"Wallet.Backup.DisableTitle" = "Voleu desactivar la còpia de seguretat?";
+"Wallet.Backup.DisableText" = "Només podreu recuperar els fons introduint de manera manual la frase secreta.";
+"Wallet.Backup.UpdatePhrase" = "Actualitza la frase secreta";
+"Wallet.Backup.UpdatePhraseTopUpText" = "Us cal un saldo major que zero per a poder actualitzar la frase secreta.";
+"Wallet.Backup.NewPhraseText" = "Obtindreu una altra frase secreta que haureu d'anotar. L'adreça i el saldo romanen iguals.";
+"Wallet.Backup.TopUp" = "Recarrega";
+"Wallet.Backup.Disable" = "Desactiva";
+"Wallet.Backup.DisableWithNewPhraseText" = "S'eliminarà la còpia de seguretat xifrada distribuïda. La cartera canviarà a la nova frase secreta. Aquesta frase serà l'única manera de recuperar la cartera.";
+"Wallet.Backup.DisableConfirmationText" = "La còpia de seguretat xifrada distribuïda s'eliminarà. La frase secreta serà l'única manera de recuperar la cartera.";
+"Wallet.Backup.CancelDisablingTitle" = "Voleu mantenir la còpia de seguretat?";
+"Wallet.Backup.CancelDisablingText" = "La clau secreta no s'actualitzarà.";
+"Wallet.Backup.CancelDisabling" = "Cancel·la la desactivació";
+"Wallet.Backup.DisableVerificationErrorText" = "Telegram no ha pogut verificar que aquesta cartera us pertany. Torneu a provar-ho.";
+"Wallet.Backup.DisableVerificationExpiredText" = "La sol·licitud de verificació de la cartera ha caducat. Toqueu Desactiva per a tornar a provar-ho.";
+"Wallet.Backup.DisablePhraseUpdatePendingText" = "Telegram no ha pogut confirmar encara en la cadena de blocs el canvi de la frase secreta. Espereu un moment i torneu a tocar en Desactiva.";
+"Wallet.Backup.DisablePhraseUpdateErrorText" = "El canvi de la frase secreta no s'ha pogut completar. Comproveu l'estat de la cartera i torneu a provar-ho.";
+"Wallet.Backup.InsufficientFundsTitle" = "No hi ha prou Grams";
+"Wallet.Backup.DisableErrorTitle" = "No s'ha pogut desactivar";
+"Wallet.Backup.DisableErrorText" = "No s'ha pogut confirmar que s'ha desactivat la còpia de seguretat. Comproveu la connexió de la xarxa i torneu a provar-ho.";
+"Wallet.Backup.DisableWalletChangedText" = "La frase secreta de la cartera ha canviat mentre actualitzàveu la configuració de la còpia de seguretat. Restabliu l'accés fent servir la frase secreta actual i torneu a provar-ho.";
+"Wallet.Backup.EnterCurrentPhrase" = "Introduïu la frase secreta actual";
+"Wallet.Backup.UpdateErrorTitle" = "No s'ha pogut actualitzar la còpia de seguretat";
+"Wallet.Settings.DeleteWalletTitle" = "Voleu eliminar la cartera?";
+"Wallet.Settings.DeleteWalletText" = "Perdreu l'accés als vostres fons llevat que hàgiu desat la frase secreta.";
+"Wallet.Settings.DeleteAnyway" = "Elimina-la";
+"Wallet.Settings.ReplaceWalletTitle" = "Com voleu reemplaçar la cartera antiga?";
+"Wallet.Settings.CreateWallet" = "Crea una altra cartera";
+"Wallet.Settings.ImportWallet" = "Importa una cartera";
+"Wallet.Settings.ReplaceWalletErrorTitle" = "No s'ha pogut substituir la cartera";
+"Wallet.Backup.NetworkFee" = "Tarifa de xarxa: %@.";
+"Wallet.Backup.DisableRetryText" = "%@\n\nToqueu Desactiva per a tornar a provar.";
+"Wallet.Backup.RequiredBalanceText" = "Afegiu fons fins a arribar a %@ per a poder actualitzar la frase secreta.";
+"Wallet.Backup.DisabledTitle" = "S'ha desactivat la còpia de seguretat";
+"Wallet.Backup.DisabledText" = "La frase secreta és ara l'única manera de recuperar la cartera.";
+"Wallet.Backup.EnabledTitle" = "S'ha activat la còpia de seguretat";
+"Wallet.Backup.EnabledText" = "Les claus s'emmagatzemen xifrades als centres de dades de Telegram.";
+"Wallet.Import.InvalidWord" = "Paraula no vàlida";
+"Wallet.Import.ErrorTitle" = "No s'ha pogut importar la cartera";
+"Wallet.Import.ErrorText" = "Comproveu la frase secreta i la connexió a la xarxa i torneu a provar-ho.";
+"Wallet.Apps.AllPermissions" = "Les aplicacions connectades poden veure l'adreça, el saldo i l'activitat de la cartera. No poden moure fons sense la vostra aprovació.";
+"Wallet.Connect.SuccessTitle" = "Connexió correcta";
+"Wallet.Connect.SuccessText" = "Heu establert una connexió amb [%@]().";
+"Wallet.PasswordSetTitle" = "S'ha definit la contrasenya";
+"Wallet.PasswordSetText" = "El vostre compte s'ha protegit.";
+"Wallet.GramTooltip" = "Gram — Moneda digital de Telegram";
+"Wallet.HiddenTransactions" = "Les transaccions inferiors a %@ no es mostren.";
+"Wallet.Recipient.GramWallet" = "Cartera de Grams";
+"Wallet.Send.Grams" = "Grams";
+"Wallet.Recipient.Title" = "Trieu el destinatari";
+"Wallet.Recipient.Placeholder" = "Nom o adreça de la cartera";
+"Wallet.Transfer.RecipientCount_1" = "%@ destinatari";
+"Wallet.Transfer.RecipientCount_any" = "%@ destinataris";
+"Wallet.Transfer.AllBalance" = "Tot el saldo";
+"Wallet.Transfer.Unavailable" = "No disponible";
+"Wallet.Transfer.ToAddress" = "a %@";
+"Wallet.Transfer.Header" = "TRANSFERÈNCIA";
+"Wallet.Transfer.HeaderMultiple" = "TRANSFERÈNCIES";
+"Wallet.Transfer.DetailsHeader" = "DETALLS";
+"Wallet.Transfer.PreviewHeader" = "PREVISUALITZACIÓ";
+"Wallet.Transaction.ItemCount_1" = "%@ ítem";
+"Wallet.Transaction.ItemCount_any" = "%@ ítems";
+"Wallet.Sign.FieldValidUntil" = "valid_until";
+"Wallet.Sign.FieldMessage" = "missatge";
+"Wallet.Sign.FieldAddress" = "adreça";
+"Wallet.Sign.FieldAmount" = "quantitat";
+"Wallet.Sign.FieldComment" = "comentari";
+"Wallet.Sign.FieldPayload" = "payload (BOC/Base64)";
+"Wallet.Sign.FieldStateInit" = "stateInit (BOC/Base64)";
+
+"Wallet.Authorization.PasswordRetryAfter" = "Torneu a provar-ho d'aquí a %@.";
+"Wallet.Authorization.SessionRetryAfter" = "Per seguretat, torneu a provar-ho d'aquí a %@.";
+
+"Monetization.Withdraw.AmountTooSmallError" = "No podeu retirar menys de 10 Grams.";
+
+"MESSAGE_GRAM_TRANSFER" = "%1$@ us ha enviat %2$@";
+"MESSAGE_GRAM_TRANSFER_COMMENT" = "%1$@ us ha enviat %2$@: %3$@";
+"MESSAGE_WALLET_TONCONNECT_REQUEST" = "Teniu una sol·licitud de TON Connect";
+"MESSAGE_WALLET_TONCONNECT_REQUEST_DAPP" = "Teniu una sol·licitud de TON Connect de %2$@";
+"MESSAGE_GRAM_TRANSFER_UNKNOWN" = "Heu rebut %2$@";
+"MESSAGE_GRAM_TRANSFER_UNKNOWN_COMMENT" = "Heu rebut %2$@: %3$@";
+
+"Story.Editor.CollageDraftAllMediaMissing" = "Cap dels fitxers d'aquesta composició es troba disponible. L'esborrany s'eliminarà.";
+
+"Notification.GramTransferUnknown" = "Algú us ha enviat %@";
+"Notification.GramTransferUnknown.WithFiat" = "Algú us ha enviat %1$@ (%2$@)";
+"Notification.GramTransferReceived" = "Heu rebut %@";
+"Notification.GramTransferReceived.WithFiat" = "Heu rebut %1$@ (%2$@)";
+"Notification.GramTransfer.UnknownUser" = "USUARI DESCONEGUT";
+
+"Chat.ViewStyle" = "MOSTRA L'ESTIL";
+"News.Time.Now" = "ara";
+"News.Time.Seconds" = "%@ s";
+"News.Time.Minutes" = "%@ min";
+"News.Time.Hours" = "%@ h";
+"News.Time.Days" = "%@ d";
+"News.Interests.Title" = "Què us interessa?";
+"News.Empty.Added" = "Les publicacions dels vostres canals apareixeran aquí";
+"News.Error.Text" = "No s'han pogut carregar";
+"News.Error.Retry" = "Torna a provar";
+"News.NewPostsPill" = "Publicacions noves";
+
+
+
+
+
+
+"News.Title" = "Notícies";
+"News.Segment.ForYou" = "Per a vós";
+"News.Segment.Added" = "Afegit";
+"News.MarkAllAsRead" = "Marca-ho tot com a llegit";
+"News.ReloadFeed" = "Recarrega els continguts";
+"News.Display.Compact" = "Compacte";
+"News.Display.Expanded" = "Ampliat";
+"News.ShowMore" = "Mostra'n més";
+"Channel.AddToNews" = "Afegeix a Notícies";
+"Channel.AddedToNews" = "Afegit a Notícies";
+"Channel.AddToChats" = "Afegeix a Xats";
+"Channel.RemoveFromNews" = "Elimina de Notícies";
+"Channel.AddedToChats" = "Afegit a Xats";
+"Channel.Notify" = "Notifica";
+"Channel.DoNotNotify" = "No notifiquis";
+"Channel.RemoveFromChats" = "Elimina de Xats";
+"Channel.IslandMenuHint" = "Obre un menú.";
+"Channel.Toast.AddedToNews" = "**%@** afegit a **Notícies**.";
+"Channel.Toast.AddedToChats" = "**%@** afegit a **Xats**.";
+"Channel.Toast.RemovedFromNews" = "**%@** eliminat de **Notícies**.";
+"Channel.Toast.RemovedFromChats" = "**%@** eliminat de **Xats**.";
+"Channel.Toast.NotificationsOn" = "Notificacions **activades**.";
+"Channel.Toast.NotificationsOff" = "Notificacions **desactivades**.";
+"Channel.Toast.Archived" = "**%@** arxivat.";
+"Channel.Toast.Unarchived" = "**%@** restaurat.";
+"News.Empty.ForYou" = "Encara no hi ha publicacions";
+"News.Refresh" = "Recarrega";
+"News.Swipe.Interesting" = "Interessant";
+"News.Swipe.NotInterested" = "No hi tinc interés";
+"News.Feedback.Hidden" = "Publicació amagada. Doneu més detalls.";
+"News.Feedback.HideChannel" = "No mostris publicacions de %@";
+"News.Feedback.FewerLikeThis" = "No mostris publicacions com aquesta";
+"News.Feedback.RemoveFromNews" = "Elimina %@ de Notícies";
+"News.Feedback.Done.HideChannel" = "No veureu publicacions de %@";
+"News.Feedback.Done.FewerLikeThis" = "Veureu menys publicacions com aquesta";
+"News.Feedback.Done.RemoveFromNews" = "S'ha eliminat %@ de Notícies";
+
+"ShareScreen.Title" = "Comparteix amb";
+"ShareScreen.Caption" = "Afegiu una llegenda...";
+"ShareScreen.RecentChats" = "Xats recents";
+"ShareScreen.CreateGroupTooltip" = "Creeu un grup per a compartir-ho";
+
+"Wallet.Sticker.AddToCard" = "Afegeix a la targeta";
+"Wallet.Sticker.RemoveFromCard" = "Elimina de la targeta";
+"Wallet.Sticker.ApplyColor" = "Aplica el color";
+"Wallet.Sticker.RemoveColor" = "Elimina el color";
+"Wallet.Collectible.Header.ApplyColor" = "aplica el color";
+"Wallet.Collectible.Header.RemoveColor" = "elimina el color";
+"Wallet.Collectible.Header.AddToCard" = "afegeix a la targeta";
+"Wallet.Collectible.Header.RemoveFromCard" = "elimina de la targeta";
+"Wallet.Sticker.TutorialTile" = "Arrossegueu el col·leccionable sobre la targeta per a decorar-la.";
+"Wallet.Sticker.TutorialCard" = "Arrossegueu el col·leccionable aquí.";
+"Wallet.Sticker.TutorialDone" = "Podeu afegir diversos col·leccionables.";
+"Wallet.Sticker.GridFooter" = "Manteniu premut un regal per a treure'l i enganxar-lo en la vostra targeta. Manteniu premut un regal en la targeta per a tornar a treure'l, i useu un altre dit per a girar-lo o canviar-lo de mida.";
+
+"Wallet.Sticker.SaveErrorTitle" = "No s'ha pogut desar la targeta";
+"Wallet.Sticker.ProfileError" = "Un regal mostrat al vostre perfil no pot a més ser un adhesiu de la targeta. Amagueu-lo del perfil primer.";
+"Wallet.Sticker.InvalidError" = "Un d'aquests adhesius no es pot usar en la targeta. Només els regals d'aquesta cartera són compatibles.";
+"Wallet.Sticker.LimitError" = "Podeu posar fins a %@ regals en la targeta.\nElimineu-ne un per a afegir-ne un altre.";
+"Wallet.Sticker.BackgroundNotAllowedError" = "No es pot establir aquest regal com a fons de la targeta.";
+"Wallet.Sticker.ColorRestricted" = "Només es pot usar el %@ per a canviar el color de la targeta.";
+"Wallet.Sticker.ColorRestrictedCollection" = "%@";
+
+"QrStudio.Colors.Profile" = "Colors";
+"QrStudio.Gifts.Title" = "Col·leccionables";
+"QrStudio.Gifts.EmptyTitle" = "Encara no hi ha regals";
+"QrStudio.Gifts.EmptyText" = "Useu un dels vostres col·leccionables\nper a donar estil al codi QR.";
+"QrStudio.Gifts.Browse" = "Explora els regals";
+"Notification.NoPaidMessagesTokenUsed" = "%@ ha usat el vostre enllaç per a enviar missatges de franc";
+"Notification.NoPaidMessagesTokenUsedYou" = "Heu usat l'enllaç de %@ per a enviar missatges de franc";
+"QrStudio.NoPaidToken.Imported" = "Ja podeu escriure a %@ de franc.";
+"QrStudio.NoPaidToken.Invalid" = "Aquest enllaç no és vàlid o ha caducat.";
+"QrStudio.Pill.Free" = "De franc";
+"QrStudio.Pill.RemoveFee" = "Elimina la tarifa (%@)";
+"QrStudio.Pill.Permanent" = "Permanent";
+"QrStudio.Pill.ExpiresIn" = "Caduca d'aquí a %@";
+"QrStudio.Menu.Reset" = "Sol·licita un codi";
+"QrStudio.Menu.DisableTimer" = "Sense caducitat";
+"QrStudio.Menu.DisableTimerInfo" = "De franc per a sempre";
+"QrStudio.Menu.Expire" = "Vàlid per 1 minut";
+"QrStudio.Menu.Restore" = "Restableix la tarifa";
+
+"QrStudio.Toast.LinkCopied" = "S'ha copiat l'enllaç al porta-retalls.";
+"QrStudio.Toast.ImageSaved" = "S'ha desat la imatge a Fotos.";
+"QrStudio.Toast.FeeRemoved" = "Els missatges amb aquest codi són de franc.";
+"QrStudio.Toast.FeeRestored" = "S'ha tornat a aplicar la tarifa.";
+"QrStudio.Toast.PremiumEmoji" = "Subscriviu-vos al Premium per a poder usar tots els emojis.";
+"QrStudio.Toast.Subscribe" = "Subscriu-me";
+"QrStudio.Toast.Expires" = "El codi caducarà d'aquí a 1 minut.";
+"QrStudio.Toast.Permanent" = "Aquest codi ja no caducarà.";
+"QrStudio.Toast.NewCode" = "S'ha creat el codi. L'antic ja no funcionarà.";
+"QrStudio.Toast.Failed" = "Alguna cosa ha anat malament. Torneu a provar-ho.";
+"QrStudio.Share.Share" = "Comparteix…";
+"QrStudio.Share.CopyLink" = "Copia l'enllaç";
+"QrStudio.Colors.Themes" = "Temes";
+
+"Gift.View.Context.ShowOnProfile" = "Mostra al perfil";
+"Gift.View.Context.HideFromProfile" = "Amaga al perfil";
+"Gift.Transfer.MoveToWallet" = "Mou a la meva cartera";
+"Gift.Transfer.MoveToGifts" = "Mou als meus regals";
+"Gift.MoveToWallet.Title" = "Moviment a la meva cartera";
+"Gift.MoveToWallet.Text" = "Voleu transferir el regal a la vostra cartera de la cadena de blocs?";
+"Gift.MoveToWallet.Location" = "Apareixerà en";
+"Gift.MoveToWallet.Move" = "Mou";
+"Gift.MoveToWallet.KeepOnProfile" = "Mantén-ho al meu perfil";
+"Gift.MoveToWallet.Success" = "S'ha mogut el regal a la vostra cartera.";
+"Gift.MoveToGifts.Title" = "Mou als meus regals";
+"Gift.MoveToGifts.Text" = "Voleu transferir-lo fora de la cadena de blocs, al vostre compte de Telegram?";
+"Gift.MoveToGifts.Success" = "S'ha mogut el regal al vostre compte.";
+"Wallet.Collectible.AlsoShowInMyGifts" = "mostra-ho també als meus regals";
+
+"Gift.View.Context.Delete" = "Elimina el regal";
+"Gift.Delete.Title" = "Elimineu el regal";
+"Gift.Delete.Text" = "Voleu eliminar aquest regal?\n\nDesapareixerà del vostre perfil i no el podreu restablir.";
+"Gift.Delete.Success" = "S'ha eliminat el regal";
+
+"MediaEditor.AddGeneratedImage" = "Imatge";
+
+"Message.WidgetStopped" = "S'ha aturat el giny";
+"Message.Widget" = "Giny";
+"Message.WidgetNetworkMarkerInfo" = "Els tocs al giny poden enviar dades al bot.";
+
+"Agent.AddKey" = "Afegiu la clau API de la IA";
+"Agent.AddKeyInfo" = "Aquest xatbot només funciona si teniu una subscripció activa en un servei d'IA.";
+"Agent.AddAnotherProvider" = "Afegeix un altre proveïdor";
+"Agent.ProvidersInfo" = "Manteniu premut per a eliminar.";
+"Agent.Connect.Title" = "Connecteu una clau API";
+"Agent.Connect.ProviderHeader" = "Proveïdor";
+"Agent.Connect.ProviderInfo" = "Seleccioneu un proveïdor API en què tingueu un compte.";
+"Agent.Key.Title" = "Clau API";
+"Agent.Key.Header" = "Clau API";
+"Agent.Key.Invalid" = "Clau API no vàlida";
+"Agent.Key.Placeholder" = "Enganxeu la clau API de %@";
+"Agent.Key.Info" = "Obteniu una clau API o testimoni API en la [configuració del proveïdor d'IA]().";
+"Agent.Key.Connect" = "Connecta el %@";
+"Agent.Key.Connecting" = "S'està connectant...";
+"Agent.Key.ProviderUnavailable" = "%@ no respon. Torneu a provar-ho més tard.";
+"Agent.Connected.Title" = "%@ connectat";
+"Agent.Connected.Text" = "Ara podeu usar el %@.";
+"Agent.Connected.Start" = "Inicia";
+"Agent.InputPlaceholder" = "Pregunteu-li a l'agent";
+"Agent.Effort" = "Esforç";
+"Agent.Effort.Fast" = "Ràpid";
+"Agent.Effort.Medium" = "Mitjà";
+"Agent.Effort.Expert" = "Expert";
+"Agent.Effort.Ultra" = "Ultra";
+"Agent.Models.Search" = "Cerca models";
+"Agent.Models.NotFound" = "No s'ha trobat cap model";
+"Agent.ConnectModel" = "Connecta el model";
+
+"Chat.SideList.Open" = "Mostra la llista de xats";
+"Chat.SideList.Close" = "Amaga la llista de xats";
+"Chat.SideList.NewTopic" = "Tema nou";
+"Chat.SideList.DirectMessages" = "Missatges directes";
+"Chat.SideList.AllMessages" = "Tots els missatges";
+
+"VoiceOver.Stories.Unseen" = "Històries noves";
+"VoiceOver.Stories.Position" = "Història %1$@ de %2$@";
+"VoiceOver.Stories.NextPeer" = "Següent: %@";
+"VoiceOver.Stories.PreviousPeer" = "Anterior: %@";
+"VoiceOver.Stories.Sound" = "So";
+"VoiceOver.Stories.Like" = "Agradament";
+"VoiceOver.Stories.Repost" = "Republica";
+"VoiceOver.Common.Verified" = "Verificat";
+"VoiceOver.Camera.Collage" = "Composició";
+"VoiceOver.Camera.Flash" = "Flaix";
+"VoiceOver.Camera.SwitchCamera" = "Canvia de càmera";
+"VoiceOver.Camera.DualCamera" = "Càmera dual";
+"VoiceOver.Camera.RecordVideo" = "Enregistra un vídeo";
+"VoiceOver.MessageInput.Timer" = "Temporitzador";
+"VoiceOver.MediaEditor.Adjustments" = "Ajustaments";
+"VoiceOver.MediaEditor.Rotate" = "Gira";
+"VoiceOver.MediaEditor.Crop" = "Escapça";
+"VoiceOver.MediaEditor.AspectRatio" = "Relació d'aspecte";
+"VoiceOver.Reactions.ShowAll" = "Mostra totes les reaccions";
+"VoiceOver.Reactions.Premium" = "Reaccions prèmium";
+"VoiceOver.Passcode.Incorrect" = "Codi d'accés incorrecte. Torneu a provar-ho.";
+
+"Chat.Dictation.Hint" = "Llisqueu per a convertir-ho a text";
+"Chat.Dictation.ConvertToText" = "Converteix a text";
+"Chat.Dictation.Listening" = "S'està escoltant…";
+"Chat.Dictation.Downloading" = "S'està baixant… %@";
+"Chat.Dictation.DownloadingModels" = "S'estan baixant els models… %@";
+"Chat.Dictation.Stop" = "Atura el dictat";
+"Chat.Dictation.ErrorSpeechDenied" = "Permeteu que el Telegram accedeixi al reconeixement de la parla en la Configuració per a dictar.";
+"Chat.Dictation.ErrorUnavailable" = "El dictat no es troba disponible per a aquesta llengua.";
+"Chat.Dictation.ErrorGeneric" = "No s'ha pogut reconèixer la parla. Torneu a provar-ho.";
+"Chat.Dictation.Enhance" = "Millora";
+"Chat.Dictation.Enhancing" = "S'està millorant…";
+"Chat.Dictation.AllStyles" = "Tots els estils";
+"Chat.Dictation.EnhanceErrorLimit" = "Heu assolit el límit de la IA. Torneu a provar-ho més tard.";
+"Chat.Dictation.EnhanceErrorTooLong" = "El text és massa llarg per a poder millorar-lo.";
+"Chat.Dictation.EnhanceErrorGeneric" = "No s'ha pogut millorar el text. Torneu a provar-ho.";
+
+"ChatList.ContextShowUnread" = "Mostra els xats per llegir";
+"ChatList.UnreadOnlyPanel.ShowAll" = "Mostra tots els xats";
+"ChatList.UnreadOnlyPanel.Info" = "només es mostren els xats per llegir";
+
+"TextProcessing.AlwaysUse" = "Usa-la sempre en aquest xat";
+"TextProcessing.AlwaysUseFooter" = "Cada missatge que envieu en aquest xat es reescriurà amb aquests paràmetres.";
+"TextProcessing.AlwaysUseSummary" = "→ %@";
+"TextProcessing.AlwaysUseSummaryStyledLanguage" = "%1$@ %2$@";
+"TextProcessing.AlwaysUseSummaryWithEmoji" = "%@ + emojis";
+"TextProcessing.AlwaysUseSummaryEmoji" = "Emojis";
+"TextProcessing.AlwaysUseSummaryFix" = "Corregeix la gramàtica";
+
+"Chat.AlwaysUseAI.ErrorTooLong" = "El missatge és massa llarg per a la IA, i per això no s'ha enviat. Toqueu Envia per a enviar-lo tal qual.";
+"Chat.AlwaysUseAI.ErrorGeneric" = "No s'ha pogut reescriure el missatge, i per això no s'ha enviat. Toqueu Envia per a enviar-lo tal qual.";
+"Chat.AlwaysUseAI.HintTitle" = "La reescriptura automàtica està activada";
+"Chat.AlwaysUseAI.HintText" = "Manteniu premut per a desactivar-ho.";
+"Chat.AlwaysUseAI.HintOffTitle" = "La reescriptura automàtica està desactivada";
+"Chat.AlwaysUseAI.HintOffText" = "Manteniu premut per a activar-ho.";
+"Chat.SendMessageMenu.RewriteWithAI" = "Reescriu amb IA";
+"Chat.SendMessageMenu.AIRewriteTurnOff" = "Desactiva la reescriptura automàtica";
+"Chat.AlwaysUseAI.LimitTitle" = "S'ha assolit el límit d'IA";
+"Chat.AlwaysUseAI.LimitText" = "La reescriptura automàtica no pot escriure més missatges, de moment, i per tant aquest no s'ha enviat. Obteniu el Telegram Premium per a obtenir límits d'IA més alts, o desactiveu la reescriptura per a enviar missatges mentre els escriviu.";
+"Chat.AlwaysUseAI.LimitGetPremium" = "Obteniu el Premium";
+
+"PeerInfo.GroupsInCommon.CreateGroup" = "Crea un grup amb %@";
+
+"Gift.OnchainOffer.PriceDescription" = "Introduïu el nombre de Grams que voleu oferir per **%@**.";
+"Gift.OnchainOffer.OwnerWillReceive" = "El propietari rebrà **%@**.";
+"Gift.OnchainOffer.DurationDescription" = "Trieu quant de temps té el propietari per a acceptar l'oferta. En caducar, se us reemborsaran els Grams de manera automàtica.";
+"Gift.OnchainOffer.InsufficientFunds" = "Fons insuficients.";
+"Gift.OnchainOffer.DepositFunds" = "Dipositeu fons >";
+"Gift.OnchainOffer.MinAmountToast" = "No podeu oferir menys de %@ per aquest regal";
+"Gift.OnchainOffer.Confirm.Title" = "Confirmeu l'oferta";
+"Gift.OnchainOffer.Confirm.Text" = "Segur que voleu oferir **%1$@** per **%2$@**?";
+"Gift.OnchainOffer.Confirm.PlatformFee" = "Tarifa de la plataforma";
+"Gift.OnchainOffer.Confirm.YouPay" = "Pagueu";
+"Gift.OnchainOffer.Confirm.OwnerReceives" = "El propietari rep";
+"Gift.OnchainOffer.Confirm.YouReceive" = "Rebeu";
+"Gift.OnchainOffer.Confirm.Expires" = "L'oferta caduca";
+"Gift.OnchainOffer.Confirm.Refund" = "Si el venedor rebutja l'oferta o aquesta caduca, se us reemborsaran automàticament **%@**.";
+"Gift.OnchainOffer.Confirm.Confirm" = "Confirma";
+"Gift.OnchainOffer.Sent.Title" = "S'ha enviat l'oferta";
+"Gift.OnchainOffer.Sent.Text" = "%1$@ reservats fins al dia %2$@.";
+"Gift.OnchainOffer.Sale.Title" = "Confirmeu la venda";
+"Gift.OnchainOffer.Sale.Text" = "Voleu vendre **%1$@** per **%2$@**?";
+"Gift.OnchainOffer.Sale.Price" = "Preu";
+"Gift.OnchainOffer.Sale.Sell" = "Ven";
+"Gift.OnchainOffer.Sale.Decline" = "Rebutja";
+"Gift.OnchainOffer.Sale.Sent.Title" = "Oferta acceptada";
+"Gift.OnchainOffer.Sale.Sent" = "S'ha fet la venda. Rebreu **%@** en confirmar-se en la cadena.";
+"Gift.OnchainOffer.Decline.Title" = "Voleu rebutjar l'oferta?";
+"Gift.OnchainOffer.Decline.Text" = "Es reemborsaran al comprador els seus **%@**.";
+"Gift.OnchainOffer.Decline.Action" = "Rebutja";
+"Gift.OnchainOffer.Withdraw.Title" = "Voleu retirar l'oferta?";
+"Gift.OnchainOffer.Withdraw.Text" = "La retirada anticipada costa **%1$@**.\n\nSe us reemborsaran **%2$@**.";
+"Gift.OnchainOffer.Withdraw.TextFree" = "**%@** se us reemborsaran.";
+"Gift.OnchainOffer.Withdraw.Action" = "Retira per %@";
+"Gift.OnchainOffer.Withdraw.ActionFree" = "Retira";
+"Gift.OnchainOffer.Withdraw.Sent" = "S'ha enviat la retirada. En confirmar-se en la cadena, se us reemborsaran els Grams.";
+"Gift.OnchainOffer.Error.NotOwner" = "El regal ja no es troba en la cartera.";
+"Gift.OnchainOffer.Error.OnSale" = "Aquest regal està a la venda. Retireu-lo de la venda per a poder acceptar l'oferta.";
+"Gift.OnchainOffer.Error.AlreadyActive" = "Ja teniu una oferta activa per aquest regal. Retireu-la en el xat amb Telegram per a fer-ne una altra.";
+"Gift.OnchainOffer.Error.InProgress" = "Encara s'està processant la vostra oferta anterior per aquest regal. Torneu a provar-ho en un minut.";
+
+"Notification.StarGiftOnchainOffer.Offer" = "Us han ofert **%1$@** (%2$@) per **%3$@**.";
+"Notification.StarGiftOnchainOffer.OfferNoValue" = "Us han ofert **%1$@** per **%2$@**.";
+"Notification.StarGiftOnchainOffer.OfferYou" = "Heu ofert **%1$@** per **%2$@**.";
+"Notification.StarGiftOnchainOffer.Status.Expires" = "L'oferta caduca d'aquí a";
+"Notification.StarGiftOnchainOffer.Status.Withdrawn" = "L'oferta s'ha retirat.";
+"Notification.StarGiftOnchainOffer.Status.Declined" = "L'oferta s'ha rebutjat.";
+"Notification.StarGiftOnchainOffer.Status.Expired" = "L'oferta ha caducat.";
+"Notification.StarGiftOnchainOffer.Status.Cancelling" = "S'està cancel·lant la venda.";
+"Notification.StarGiftOnchainOffer.Status.Settling" = "S'està completant la venda.";
+"Notification.StarGiftOnchainOffer.Status.Accepted" = "S'ha acceptat l'oferta.";
+"Notification.StarGiftOnchainOffer.Outcome.AcceptedYou" = "La vostra oferta de **%1$@** per **%2$@** s'ha acceptat";
+"Notification.StarGiftOnchainOffer.Outcome.Accepted" = "Heu acceptat l'oferta";
+"Notification.StarGiftOnchainOffer.Outcome.Sold" = "Heu venut **%1$@** per **%2$@**";
+"Notification.StarGiftOnchainOffer.Outcome.DeclinedYou" = "La vostra oferta de **%1$@** per **%2$@** s'ha rebutjat";
+"Notification.StarGiftOnchainOffer.Outcome.Declined" = "Heu rebutjat l'oferta";
+"Notification.StarGiftOnchainOffer.Outcome.WithdrawnYou" = "Heu retirat l'oferta de **%1$@** per **%2$@**";
+"Notification.StarGiftOnchainOffer.Outcome.Withdrawn" = "L'oferta de **%1$@** per **%2$@** s'ha retirat";
+"Notification.StarGiftOnchainOffer.Outcome.ExpiredYou" = "La vostra oferta de **%1$@** per **%2$@** ha caducat";
+"Notification.StarGiftOnchainOffer.Outcome.Expired" = "L'oferta de **%1$@** per **%2$@** ha caducat";
+"Notification.StarGiftOnchainOffer.Review" = "Revisa";
+"Notification.StarGiftOnchainOffer.Withdraw" = "Retira";
+"Notification.StarGiftOnchainOffer.Sold" = "VENUT";
+"Notification.StarGiftOnchainOffer.ListOffer" = "Us han ofert %1$@ per %2$@";
+"Notification.StarGiftOnchainOffer.ListOfferYou" = "Heu ofert %1$@ per %2$@";
+
+"ChatList.DeleteChatsAlert.Title_1" = "Voleu eliminar el xat?";
+"ChatList.DeleteChatsAlert.Title_any" = "Voleu eliminar els %@ xats?";
+"ChatList.DeleteChatsAlert.Text_1" = "S'eliminarà el xat de la llista de xats.";
+"ChatList.DeleteChatsAlert.Text_any" = "S'eliminaran els xats de la llista de xats.";
+"ChatList.DeleteTopicsAlert.Title_1" = "Voleu eliminar el tema?";
+"ChatList.DeleteTopicsAlert.Title_any" = "Voleu eliminar els %@ temes?";
+"ChatList.DeleteTopicsAlert.Text_1" = "Això eliminarà el tema i tots els seus missatges.";
+"ChatList.DeleteTopicsAlert.Text_any" = "Això eliminarà els temes i tots els seus missatges.";
+"ContactList.DeleteAlert.Title_1" = "Voleu eliminar el contacte?";
+"ContactList.DeleteAlert.Title_any" = "Voleu eliminar els %@ contactes?";
+"ContactList.DeleteAlert.Text_1" = "S'eliminarà el contacte de la llista de contactes.";
+"ContactList.DeleteAlert.Text_any" = "S'eliminaran els contactes de la llista de contactes.";
+"QuickReply.DeleteAlert.TitleSingle" = "Voleu eliminar la resposta ràpida?";
+"QuickReply.DeleteAlert.TitleMultiple" = "Voleu eliminar les respostes ràpides?";
+"QuickReply.DeleteAlert.TextSingle" = "S'eliminarà aquesta resposta ràpida i tots els seus missatges.";
+"QuickReply.DeleteAlert.TextMultiple" = "S'eliminaran aquestes respostes ràpides i tots els seus missatges.";
+"StickerPacks.DeleteStickerPacksAlert.Title_1" = "Voleu eliminar el paquet d'adhesius?";
+"StickerPacks.DeleteStickerPacksAlert.Title_any" = "Voleu eliminar els %@ paquets d'adhesius?";
+"StickerPacks.DeleteEmojiPacksAlert.Title_1" = "Voleu eliminar el paquet d'emojis?";
+"StickerPacks.DeleteEmojiPacksAlert.Title_any" = "Voleu eliminar els %@ paquets d'emojis?";
+"StickerPacks.DeletePacksAlert.Text_1" = "El paquet s'eliminarà de la llista.";
+"StickerPacks.DeletePacksAlert.Text_any" = "Els paquets s'eliminaran de la llista.";
+"StickerPacks.ArchivePacksAlert.Title_1" = "Voleu arxivar el paquet d'adhesius?";
+"StickerPacks.ArchivePacksAlert.Title_any" = "Voleu arxivar els %@ paquet d'adhesius?";
+"StickerPacks.ArchivePacksAlert.Text_1" = "Podeu restablir el paquet més tard des de la secció Adhesius arxivats.";
+"StickerPacks.ArchivePacksAlert.Text_any" = "Podeu restablir els paquets més tard des de la secció Adhesius arxivats.";
+"StickerPacks.UnarchivePacksAlert.Title_1" = "Voleu restablir el paquet?";
+"StickerPacks.UnarchivePacksAlert.Title_any" = "Voleu restablir els %@ paquets?";
+"StickerPacks.UnarchivePacksAlert.Text_1" = "El paquet es tornarà a afegir a la llista.";
+"StickerPacks.UnarchivePacksAlert.Text_any" = "Els paquets es tornaran a afegir a la llista.";
+"Channel.Moderator.DismissAlert.Title" = "Voleu descartar l'administrador?";
+"Channel.Moderator.DismissAlert.Text" = "L'administrador perdrà tots els drets.";
+"Channel.Moderator.DismissAlert.Action" = "Descarta";
+"GroupPermission.DeleteAlert.Title" = "Voleu eliminar l'excepció?";
+"GroupPermission.DeleteAlert.Text" = "Els permisos de l'usuari es restabliran als predefinits del grup.";
+"Appearance.RemoveThemeAlert.Title" = "Voleu eliminar el tema?";
+"Appearance.RemoveThemeAlert.Text" = "Segur que voleu eliminar aquest tema?";
+"Business.Links.DeleteItemAlert.Title" = "Voleu eliminar l'enllaç?";
+"Business.Links.DeleteItemAlert.Text" = "Segur que voleu eliminar aquest enllaç?";
+"DataUsage.ResetAlert.Title" = "Voleu restablir les estadístiques?";
+"DataUsage.ResetAlert.Action" = "Restableix";
+"Avatar.RemovePhotoConfirmation.Title" = "Voleu eliminar la foto?";
+"Avatar.CancelUploadConfirmation.Title" = "Voleu cancel·lar la pujada?";
+"PeerInfo.DeleteMessagesConfirmation.Title_1" = "Voleu eliminar 1 missatge?";
+"PeerInfo.DeleteMessagesConfirmation.Title_any" = "Voleu eliminar %@ missatges?";
+"LiveStream.DeleteMessageConfirmation.Title" = "Voleu eliminar el missatge?";
+"Story.DeleteConfirmation.Title" = "Voleu eliminar la història?";
+"BotPreview.DeleteConfirmation.Title" = "Voleu eliminar la vista prèvia?";
+
+"Wallet.TonConnect.Error.Unavailable" = "Aquesta sol·licitud de TON Connect ja no es troba disponible.";
+"Wallet.TonConnect.Error.InvalidLink" = "Aquest enllaç de TON Connect no és vàlid.";
+"Wallet.TonConnect.Error.ConflictingLink" = "Aquesta aplicació ja usa una sol·licitud de connexió diferent. Torneu a connectar des de l'aplicació.";
+"Wallet.TonConnect.Error.InvalidManifest" = "No s'ha pogut carregar un manifest vàlid per a aquesta aplicació.";
+"Wallet.TonConnect.Error.WrongNetwork" = "L'aplicació ha sol·licitat una xarxa de cartera diferent.";
+"Wallet.TonConnect.Error.BridgeUnavailable" = "La resposta del TON Connect espera l'enviament a la xarxa.";
+"Wallet.TonConnect.Error.OutcomeUnknown" = "L'operació podria haver-se signat o enviat. No es tornarà a signar. Comproveu l'historial de la cartera.";
+"Wallet.TonConnect.Error.KeyMismatch" = "Aquesta connexió pertany a una clau de cartera diferent.";
+"Wallet.TonConnect.Error.Expired" = "Aquesta sol·licitud de TON Connect ha caducat.";
+"Wallet.TonConnect.Error.HandledElsewhere" = "La sol·licitud s'ha gestionat en un altre dispositiu.";
+"Wallet.TonConnect.Error.InsufficientBalance" = "No hi ha prou fons en la cartera per a enviar la transacció.";
+"Profile.Music.ShowPlaylist" = "Mostra la llista de reproducció";
+
+"Notification.BotInvite.Invited" = "%@ us ha convidat al bot";
+"Notification.BotInvite.InvitedUnknown" = "Us han convidat al bot";
+"Notification.BotInvite.UserInvited" = "%@ ha convidat l'usauri al bot";
+"Notification.BotInvite.UserInvitedUnknown" = "S'ha convidat l'usuari al bot";
+"PeerInfo.InviteToBot" = "Convida al bot";
+"BotInvite.SelectUsers.Title" = "Convideu al bot";
+"BotInvite.Sent_1" = "S'ha enviat la invitació.";
+"BotInvite.Sent_any" = "S'ha enviat les %@ invitacions.";
+"BotInvite.Error.AlreadyStarted" = "Aquest usuari ja té un xat amb el bot.";
+"BotInvite.Error.AlreadyStartedMultiple" = "Aquests usuaris ja tenen un xat amb el bot.";
+"BotInvite.Error.Privacy" = "La configuració de privadesa de l'usuari no permet que el convideu a bots.";
+"BotInvite.Error.TooMany" = "Podeu convidar fins a 10 usuaris a la vegada.";
+"BotInvite.Error.NotOwner" = "Només el propietari del bot pot convidar usuaris.";
+"BotInvite.Error.RateLimited" = "Massa intents. Torneu a provar-ho més tard.";
+"BotInvite.Error.Generic" = "No s'ha pogut convidar els usuaris. Torneu a provar-ho més tard.";
+"Conversation.BotInvite.InvitedBy" = "%@ us ha convidat a usar aquest xatbot";
+"Conversation.BotInvite.ReportSpamAndBlock" = "Denuncia brossa i bloca";
+"Chat.BotInvite.OwnedBy" = "%1$@ pertany a %2$@";
+"SpeechToText.Title" = "Transcripció";
+"SpeechToText.FeatureDictationTitle" = "Dictat";
+"SpeechToText.FeatureDictationText" = "Feu un missatge de veu i envieu-lo com a text.";
+"SpeechToText.FeatureCaptionsTitle" = "Subtítols";
+"SpeechToText.FeatureCaptionsText" = "Subtítols automàtics per a trucades, històries i vídeos.";
+"SpeechToText.FeaturePrivateTitle" = "100% Privat";
+"SpeechToText.FeaturePrivateText" = "Tot es processa al dispositiu.";
+"SpeechToText.LearnMore" = "Més informació";
+"SpeechToText.ActionDownload" = "Baixa";
+"SpeechToText.ActionUpdate" = "Actualitza";
+"SpeechToText.ActionPause" = "Posa en pausa";
+"SpeechToText.ActionVariants" = "Trieu la variant";
+"SpeechToText.LiveText" = "Text al moment, mentre s'enregistra";
+"SpeechToText.LiveTextInfo" = "Us permet enviar el text en compte d'un missatge de veu. La transcripció es fa al dispositiu.";
+"SpeechToText.LanguagesHeader" = "Llengües";
+"SpeechToText.AutoDetect" = "Detecta automàticament";
+"SpeechToText.DownloadProgress" = "%1$@ / %2$@";
+"SpeechToText.UpdateSize" = "Actualització disponible · %@";
+"SpeechToText.VariantMixed" = "%@ (mesclat)";
+"SpeechToText.DeleteAllModels" = "Elimina tots els models";
+"SpeechToText.DeleteAllModelsText" = "Voleu eliminar aquests models de la parla? Es baixaran de nou si els necessiteu.";
+"SpeechToText.VoiceMessagesHeader" = "Transcripció de missatges de veu";
+"SpeechToText.VoiceMessagesOnDevice" = "Al dispositiu";
+"SpeechToText.VoiceMessagesCloud" = "Al núvol";
+"SpeechToText.VoiceMessagesInfo" = "«Al dispositiu» funciona amb les llengües de sobre i manté la vostra veu privada. «Al núvol» permet més llengües.";
+"SpeechToTextInfo.Title" = "Privat per disseny";
+"SpeechToTextInfo.Description" = "Els missatges de veu es converteixen en text just aquí, al dispositiu.";
+"SpeechToTextInfo.Private.Title" = "Completament privat";
+"SpeechToTextInfo.Private.Text" = "Cap dada surt del dispositiu. La transcripció es fa de manera local.";
+"SpeechToTextInfo.Models.Title" = "Models de Telegram";
+"SpeechToTextInfo.Models.Text" = "Models d'IA personalitzats de parla a text entrenats per Telegram.";
+"SpeechToTextInfo.Compact.Title" = "Compacta les llengües";
+"SpeechToTextInfo.Compact.Text" = "Vora 30 MB per llengua. Manteniu només els que necessiteu.";
+"SpeechToTextInfo.Sample" = "Ep! Faig tard vora deu minuts, ens veiem al café del costat de l'estació";
+"SpeechToTextInfo.Understood" = "Entesos";
+
+"Chat.SpamBadge" = "Brossa";
+"Conversation.AutoSpamInfo" = "El missatge s'ha marcat com a brossa de manera automàtica.";
+"Conversation.NotSpam" = "No és brossa";
+"Conversation.NotSpamDone.Title" = "Entesos";
+
+"Gift.StarsResaleTon.Title" = "No hi ha prou estrelles";
+"Gift.StarsResaleTon.Text" = "Podeu pagar **%1$@** de la cartera per a comprar **%2$@** per %3$@.";
+"Gift.StarsResaleTon.Pay_1" = "Paga %@ Gram";
+"Gift.StarsResaleTon.Pay_any" = "Paga %@ Grams";
+"Gift.StarsResaleTon.BuyStars" = "Compra estrelles";
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+"Wallet.Staking.ErrorInsufficientFunds" = "Us calen almenys %@ en la cartera per a aquesta operació. La majoria de la tarifa retorna.";
 
 
 /* new from translations.telegram.org */
@@ -16635,7 +17818,7 @@ Error: %8$@";
 "Appstore.new.Powerful.chat2.message" = "Però quina hora et penses que és?";
 "Appstore.new.Powerful.chat2.name" = "Vós";
 "Appstore.new.Powerful.chat3.name" = "Rosanna";
-"Appstore.new.Powerful.chat3.option1" = "Clar!";
+"Appstore.new.Powerful.chat3.option1" = "I tant!";
 "Appstore.new.Powerful.chat3.option2" = "No ho tinc clar";
 "Appstore.new.Powerful.chat3.poll" = "És encara de matí?";
 "Appstore.new.Powerful.chat4.name" = "Gemma";
@@ -16776,7 +17959,11 @@ Error: %8$@";
 "Channel.EditAdmin.PermissionInviteUsers" = "Afegir usuaris";
 "ChannelMessages.PriceSectionFooter" = "El canal rebrà un 85 % de la tarifa seleccionada per cada missatge rebut.";
 "ChannelReactions.ToastLevelBoostRequired" = "El canal necessita assolir el **nivell %1$@** per a afegir **%2$@** emojis com a reaccions.";
+"Chat.AlwaysUseAI.ErrorLimit" = "Heu assolit el límit de la IA, i per això el missatge no s'ha enviat. Toqueu Envia per a enviar-lo tal qual.";
 "Chat.AttachmentLimitExceeded" = "No podeu seleccionar més ítems alhora.";
+"Chat.Dictation.ErrorUnsupportedLanguage" = "El dictat encara no és compatible amb %@.";
+"Chat.GramTransfer.WithFiat" = "%1$@ us ha enviat %2$@ (%3$@)";
+"Chat.GramTransfer.WithFiatYou" = "Heu enviat %2$@ (%3$@) a %1$@";
 "Chat.PsaTooltip.psa" = "Aquest és un missatge oficial del CEO de Telegram sobre el conflicte en curs.";
 "Chat.TagSearchHideMessages" = "Amaga els altres missatges";
 "Chat.TagSearchShowMessages" = "Mostra els altres missatges";
@@ -16791,6 +17978,8 @@ Error: %8$@";
 "Conversation.JoinVoiceChat" = "ENTRA AL XAT";
 "Conversation.SelectedMessages_1" = "%@ seleccionat";
 "Conversation.SelectedMessages_any" = "%@ seleccionats";
+"CreateBot.UsernameStatus.Checking" = "S'està comprovant...";
+"CreateBot.UsernameStatus.Link" = "Enllaç: t.me/%@";
 "DataUpgrade.Running" = "S'està optimitzant...";
 "ENCRYPTED_MESSAGE" = "Teniu un missatge nou%1$@";
 "ENCRYPTION_ACCEPT" = "S'ha acceptat el xat secret %1$@";
@@ -16805,6 +17994,8 @@ Error: %8$@";
 "ForwardedDices_any" = "%@ daus reenviats";
 "Gift.Craft.Select.SaleGifts" = "Regals aptes a la venda";
 "Gift.Craft.SuccessChanceSuffix" = "% de probabilitat d'èxit";
+"Gift.OnchainOffer.Confirm.YourOffer" = "La vostra oferta";
+"Gift.Store.Filter.FixedSale" = "En la cadena";
 "Group.Appearance.EmojiPackUpdated" = "S'ha actualitzat el paquet d'emojis del grup.";
 "Group.Setup.ApproveNewMembersApplyToExistingInviteLinksDisable" = "desactivar";
 "Group.Setup.ApproveNewMembersApplyToExistingInviteLinksEnable" = "activar";
@@ -16881,6 +18072,9 @@ Error: %8$@";
 "NEW_MESSAGE_FWDS_SEPARATED_any" = "%1$@|us ha reenviat %2$d missatges";
 "NEW_MESSAGE_PHOTOS_SEPARATED_1" = "%1$@|us ha enviat una foto";
 "NEW_MESSAGE_PHOTOS_SEPARATED_any" = "%1$@|us ha enviat %2$d fotos";
+"News.NewPostsCount" = "%@ nou";
+"News.Swipe.Collapse" = "Replega";
+"News.Swipe.Expand" = "Amplia";
 "Notification.ChannelMigratedFrom" = "El grup s'ha convertit en un supergrup";
 "Notification.TopicClosed" = "S'ha tancat el tema";
 "Notification.TopicClosedAuthor" = "%1$@ ha tancat el tema";
@@ -16952,6 +18146,7 @@ Error: %8$@";
 "PUSH_CHAT_MESSAGE_VIDEOS_1" = "%2$@|%1$@: 📹 Vídeo";
 "PUSH_CHAT_MESSAGE_VIDEOS_any" = "%2$@|%1$@: 📹 %3$d vídeos";
 "PUSH_CHAT_REACT_STORY" = "%2$@|%1$@ %3$@ a la vostra història";
+"PUSH_MARK_FORWARDED" = "Reenviat";
 "PUSH_MESSAGES_1" = "%1$@|📷📹 Àlbum";
 "PUSH_MESSAGES_any" = "%1$@|📷📹 Àlbums";
 "PUSH_MESSAGE_ALBUM" = "%1$@|📷 Àlbum";
@@ -16982,10 +18177,14 @@ Error: %8$@";
 "ProfileLevelInfo.MyDescriptionPreview" = "La qualificació s'actualitzarà en %@.\nN'hi ha %@ pendents. [Previsualitza >]()";
 "ProfileLevelInfo.MyDescriptionToday_1" = "La qualificació s'actualitza avui.\nHi ha pendent %@ punt.";
 "ProfileLevelInfo.MyDescriptionToday_any" = "La qualificació s'actualitza avui.\nHi ha pendents %@ punts.";
+"RichText.ButtonActionCopy" = "Copia el text";
 "ScheduleVoiceChat.ChannelText" = "Es notificarà els subscriptors del canal que el directe comença en %@.";
 "ScheduleVoiceChatChannel.Title" = "Programació del xat";
 "Settings.EditProfileMedia" = "Edita";
 "SocksProxySetup.UseSocks5" = "Utilitza SOCKS5";
+"SpeechToText.IntroText" = "Els missatges de veu que dicteu es transcriuen al dispositiu. És completament privat.";
+"SpeechToText.VoiceTranscription" = "Transcripció de veu al dispositiu";
+"SpeechToText.VoiceTranscriptionInfo" = "Els missatges de veu es transcriuen de manera privada: res surt del dispositiu.";
 "SponsoredMessageInfo.ActionUrl" = "https://ads.telegram.org";
 "SponsoredMessageInfo.Text" = "Aneu a https://telegram.org";
 "SponsoredMessageInfoScreen.Text" = "A diferència d'altres aplicacions, el Telegram no usa mai les vostres dades privades per a suggerir anuncis. Els missatges patrocinats en el Telegram es basen únicament en el tema dels canals públics on es mostren. Això vol dir que no s'extreu ni s'analitza cap dada d'usuari per a mostrar anuncis, i tothom qui veu un canal al Telegram veu els mateixos missatges patrocinats.\n\nA diferència d'altres aplicacions, el Telegram no rastreja si heu tocat en un missatge patrocinat, i no crea un perfil basat en la vostra activitat. També evitem enllaços als missatges patrocinats per a assegurar que ningú no pot espiar els nostres usuaris. Creiem que tothom té dret a la privadesa, i les plataformes tecnològiques ho haurien de respectar.\n\nEl Telegram ofereix un servei gratuït i il·limitat a centenars de milions d'usuaris, i això suposa costos importants en servidors i trànsit. Per tal de romandre independent i mantenir-se fidel als seus valors, Telegram ha desenvolupat una eina de pagament per a promocionar missatges tenint present la privadesa dels usuaris. Donem la benvinguda a anunciants responsables a:\n[url]\nEls missatges patrocinats estan en proves. Una vegada s'hagin llançat del tot i permetin que Telegram cobreixi els seus costos bàsics, començarem a compartir els ingressos publicitaris amb els propietaris dels canals públics en els quals es mostren els missatges patrocinats.\n\nEls anuncis no haurien de ser sinònim d'abús de la privadesa dels usuaris. Redefinim com ha d'operar una empresa tecnològica: fem-ho junts.";
@@ -17076,5 +18275,6 @@ Error: %8$@";
 "VoiceChat.Panel.MembersSpeaking_1" = "Parla %@ participant";
 "VoiceChat.Panel.MembersSpeaking_any" = "Xerren %@ participants";
 "VoiceChat.UserInvited" = "Heu convidat **%@** al xat de vídeo";
+"Wallet.Transaction.CollectibleRepriced" = "S'ha canviat el preu a %@";
 "WebApp.MessagePreview" = "Vista prèvia";
 "WebApp.Send" = "Envia";

@@ -183,6 +183,7 @@
     <string name="NewSecretChat">Crea un xat secret</string>
     <string name="AwaitingEncryption">Esperant que {0} es connecti…</string>
     <string name="EncryptionRejected">S\'ha cancel·lat el xat secret</string>
+    
 
     <string name="EncryptedChatStartedOutgoing">{0} s\'ha unit al xat secret</string>
     <string name="EncryptedChatStartedIncoming">Us heu unit al xat secret</string>
@@ -328,7 +329,7 @@
 
     <string name="HideNewChatsAlertTitle">Voleu amagar els xats nous?</string>
     <string name="HideNewChatsAlertText">Esteu rebent molts xats nous d\'usuaris que no són a la vostra llista de contactes. Voleu que **se silenciïn** i **s\'arxivin de manera automàtica**?</string>
-
+    
     <string name="OpenProfile">Obre el perfil</string>
     <string name="OpenChannel2">Obre el canal</string>
 
@@ -486,7 +487,15 @@
     <string name="ChannelSettings">Configuració</string>
     <string name="ChannelJoin">AFEGEIX-M\'HI</string>
     <string name="ChannelJoinRequest">SOL·LICITA ACCÉS AL GRUP</string>
-
+    
+    
+    
+    
+    
+    
+    
+    
+    
 
 
 
@@ -640,6 +649,7 @@
     <string name="EditAdminTransferAlertTitle">Comprovació de seguretat</string>
     <string name="EditAdminTransferAlertText">Podeu transferir aquest grup a **{0}** només si:</string>
     <string name="EditChannelAdminTransferAlertText">Podeu transferir aquest canal a **{0}** només si:</string>
+    <string name="WithdrawChannelAlertText">Només podeu retirar recompenses si teniu:</string>
 
     <string name="EditAdminTransferAlertText1">Fa més de **7 dies** que heu activat la **Verificació en 2 passos**.</string>
     <string name="EditAdminTransferAlertText2">Fa més de **24 hores** que vau iniciar la sessió en aquest dispositiu.</string>
@@ -1470,8 +1480,8 @@
 
 
 
-
-
+    
+    
 
 
 
@@ -1719,6 +1729,7 @@
 
     <string name="JoinToGroupErrorFull">El grup ja està ple.</string>
     <string name="JoinToGroupErrorNotExist">Aquest xat sembla que no existeix.</string>
+    <string name="LinkHashExpired">L\'enllaç ja no és actiu</string>
 
 
 
@@ -1748,16 +1759,16 @@
     <string name="LinkInfo">Qualsevol amb el Telegram instal·lat podrà unir-se al grup amb aquest enllaç.</string>
 
 
-
-
-
-
-
-
-
-
-
-
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     <!--group info view-->
 
     <string name="SharedMedia">Fitxers compartits</string>
@@ -2018,7 +2029,9 @@
 
     <string name="ThemeClassic">Clàssic</string>
 
+    <string name="DeleteThemeTitle">Elimina el tema</string>
     <string name="DeleteThemeAlert">Segur que voleu eliminar aquest tema?</string>
+    <string name="ResetThemeAlert">Segur que voleu restablir el tema al predefinit?</string>
 
 
     <string name="EnterThemeName">Introduïu el nom del tema</string>
@@ -2093,6 +2106,7 @@
     <string name="Create">Crea</string>
     <string name="ColorPickerMainColor">Color d\'èmfasi</string>
     <string name="ColorPickerBackground">Fons</string>
+    <string name="ColorPickerMyMessages">Els vostres missatges</string>
 
 
 
@@ -2168,6 +2182,7 @@
 
 
     <string name="BlockedUsers">Usuaris blocats</string>
+    <string name="BlockedUsersInfo">Els usuaris blocats no poden enviar-vos missatges ni afegir-vos a cap grup. No veuran les vostres fotos de perfil, històries, si sou en línia ni l\'última connexió.</string>
 
 
 
@@ -2454,12 +2469,14 @@
     <string name="UseProxyUsername">Nom d\'usuari</string>
     <string name="UseProxySocks5">Servidor intermediari SOCKS5</string>
     <string name="UseProxyTelegram">Servidor intermediari MTProto</string>
+    <string name="UseProxyWeb">Servidor intermediari WEB</string>
 
     <string name="UseProxySponsor">Canal patrocinat</string>
 
     <string name="UseProxyInfo">Configuració del servidor intermediari SOCKS5.</string>
     <string name="UseProxyTelegramInfo">Configuració del servidor intermediari MTProto.</string>
     <string name="UseProxyTelegramInfo2">Aquest servidor intermediari podria mostrar un canal patrocinat en la llista de xats. Això no revela el vostre trànsit del Telegram.</string>
+    <string name="UseProxyWebWarning">Aquest servidor intermediari WEB executa una pàgina web del proveïdor al rerefons mentre hi sou connectat. Useu-lo només si confieu en el proveïdor. També podria mostrar un canal patrocinat en la llista de xats. Això no revela el vostre tràfic de Telegram.</string>
 
 
     <string name="ConnectingToProxyEnable">Activa</string>
@@ -2543,6 +2560,7 @@
 
 
     <string name="HideSenderNames">Amaga els remitents</string>
+    <string name="ShowSenderNames">Mostra els remitents</string>
 
 
 
@@ -2564,11 +2582,11 @@
 
 
 
-
-
-
-
+    
+    
+    
     <string name="CheckPhoneNumberYes">Sí</string>
+    
     <string name="CheckPhoneNumberNo">No</string>
     <!--cache view-->
     <string name="LocalDatabase">Base de dades local</string>
@@ -2588,6 +2606,7 @@
     <string name="LocalAudioCache">Missatges de veu</string>
     <string name="LocalVideoCache">Vídeo</string>
     <string name="LocalMusicCache">Música</string>
+    <string name="LocalOther">Altres</string>
 
     <string name="KeepMedia">Mantén els fitxers</string>
 
@@ -2889,6 +2908,8 @@
 
 
     <string name="EnterYourPasscode">Introduïu el codi d\'accés</string>
+    
+    
 
 
 
@@ -2974,7 +2995,7 @@
 
 
 
-
+    <string name="SendSelectedLocation">Envia la ubicació seleccionada</string>
 
 
 
@@ -3022,6 +3043,7 @@
     <!--photo gallery view-->
     <string name="Quality">Qualitat</string>
     <string name="QualityAuto">Auto</string>
+    <string name="QualityOriginal">Original</string>
 
     <string name="Speed">Velocitat</string>
     <string name="SpeedSlow">Lenta</string>
@@ -3074,7 +3096,7 @@
 
 
 
-    <string name="CropImage">Retalla la imatge</string>
+    <string name="CropImage">Escapça la imatge</string>
 
 
 
@@ -3120,6 +3142,7 @@
     <string name="ClearSearchRemove">Elimina</string>
     <string name="ClearButton">Esborra-ho tot</string>
     <string name="AddCaption">Afegiu una llegenda...</string>
+    
     <string name="Caption">Llegenda</string>
 
 
@@ -3169,20 +3192,20 @@
     <string name="SetAdditionalPassword">Establiu una contrasenya addicional</string>
     <string name="SetAdditionalPasswordInfo">Podeu definir una contrasenya que se us demanarà per a iniciar la sessió, a més del codi que rebeu per SMS.</string>
     <string name="YourPassword">Contrasenya</string>
-
-
-
-
+    
+    
+    
+    
 
 
     <string name="EnterPassword">Introduïu la contrasenya</string>
 
 
 
+    
+    
 
-
-
-
+    
     <string name="PleaseEnterCurrentPasswordTransfer">Introduïu la contrasenya per a completar la transferència.</string>
     <string name="PleaseEnterCurrentPasswordWithdraw">Introduïu la vostra contrasenya per a retirar.</string>
 
@@ -3196,7 +3219,7 @@
     <string name="RecoveryEmailSubtitle">Establiu una adreça de recuperació per a poder restaurar la contrasenya i recuperar l\'accés al compte de Telegram.</string>
     <string name="YourEmail">Correu electrònic</string>
     <string name="YourNewEmail">Adreça electrònica nova</string>
-
+    
     <string name="YourEmailInfo">Afegiu una adreça vàlida. És l\'única manera de recuperar una contrasenya oblidada.</string>
     <string name="YourEmailSkip">Omet</string>
     <string name="YourEmailSkipWarning">Atenció</string>
@@ -3434,9 +3457,9 @@
     <string name="PrivacyCallsP2PHelp">En desactivar-ho, les trucades es transmetran pels servidors de Telegram perquè no es reveli la vostra IP, però la qualitat de la trucada es reduirà.</string>
     <string name="SyncContactsDelete">Elimina els contactes sincronitzats</string>
     <string name="SuggestContacts">Suggereix contactes freqüents</string>
-    <string name="SuggestContactsInfo">Mostra les persones amb qui us comuniqueu sovint a dalt de tot de la secció de cerca per a un accés més ràpid.</string>
+    <string name="SuggestContactsInfo">Mostra les persones amb qui us comuniqueu sovint a sobre de la secció de cerca per a un accés més ràpid.</string>
 
-    <string name="SuggestContactsAlert">Això eliminarà totes les dades sobre les persones amb qui us comuniqueu sovint, així com els bots en línia que feu servir.</string>
+    <string name="SuggestContactsAlert">Això eliminarà totes les dades sobre les persones amb qui us comuniqueu sovint, així com els bots integrats que feu servir.</string>
 
 
 
@@ -3455,6 +3478,7 @@
     <string name="BotStatusCantRead">no té accés als missatges</string>
     <string name="BotInfoTitle">Què pot fer aquest bot?</string>
     <string name="BotStart">INICIA</string>
+    
     <string name="BotUnblock">REINICIA</string>
     <string name="BotRestart">Reinicia el bot</string>
 
@@ -3508,7 +3532,7 @@
 
     <string name="Continue">Continua</string>
     <string name="CreateLink">Crea un enllaç</string>
-    <string name="Crop">RETALLA</string>
+    <string name="Crop">ESCAPÇA</string>
     <string name="UpdateApp">Actualitza l\'aplicació</string>
     <string name="Update">ACTUALITZA</string>
     <string name="Accept">Accepto</string>
@@ -3530,7 +3554,7 @@
 
     <string name="ActionTTLChanged">un1 ha definit l\'autodestrucció en {0}</string>
     <string name="ActionTTLYouChanged">Heu definit l\'autodestrucció de missatges en {0}</string>
-    <string name="ActionTTLChannelChanged">Els missatges del canal s\'eliminaran automàticament en {0}</string>
+    <string name="ActionTTLChannelChanged">Els missatges del canal s\'eliminaran automàticament d\'aquí a {0}</string>
     <string name="ActionTTLChannelDisabled">Els missatges del canal ja no s\'eliminaran automàticament</string>
     <string name="ActionTTLDisabled">un1 ha desactivat l\'autodestrucció</string>
     <string name="ActionTTLYouDisabled">Heu desactivat l\'autodestrucció</string>
@@ -3651,14 +3675,14 @@
 
 
 
-    <string name="EmailNotAllowed">No es permet aquest domini de correu.</string>
+    <string name="EmailNotAllowed">No es pot usar aquesta adreça.</string>
 
     <string name="EmailAddressInvalid">Correu electrònic no vàlid.</string>
     <string name="EmailLogin">Adreça electrònica</string>
     <string name="EmailLoginChangeMessage">Aquesta adreça de correu s\'usarà cada vegada que inicieu la sessió del Telegram en un dispositiu nou.</string>
     <string name="ChangeEmail">Canvia l\'adreça</string>
     <string name="FloodWait">Heu fet massa intents, torneu a provar-ho més tard.</string>
-    <string name="FloodWaitTime">Heu fet massa intents. Torneu a provar-ho en {0}</string>
+    <string name="FloodWaitTime">Heu fet massa intents. Torneu a provar-ho d\'aquí a {0}</string>
     <string name="InvalidCode">El codi no és vàlid, torneu a provar-ho.</string>
     <string name="PhoneNumberFlood">Heu eliminat i recreat el vostre compte massa vegades recentment. Espereu uns dies abans de registrar-vos de nou.</string>
     <string name="InvalidFirstName">El nom no és vàlid, proveu-ne un altre.</string>
@@ -4246,7 +4270,7 @@
 
     <string name="VoipHintEncryptionKey">Clau de xifratge de la trucada</string>
     <string name="VoipCallEncryptionEndToEnd">La trucada està xifrada d\'extrem a extrem</string>
-    <string name="VoipWeakNetwork">La cobertura de la xarxa és dèbil</string>
+    <string name="VoipWeakNetwork">Poca cobertura mòbil</string>
 
 
     <string name="NoRtmpStreamFromAppOwner">**Ep!** El Telegram no detecta cap transmissió entrant.\n\nComproveu que heu introduït l\'URL del servidor i la clau de transmissió correctes en la vostra aplicació.</string>
@@ -4611,7 +4635,7 @@
 
 
     <string name="AccActionPlay">Reprodueix</string>
-    <string name="AccActionPause">Pausa</string>
+    <string name="AccActionPause">Posa en pausa</string>
 
 
 
@@ -4632,6 +4656,7 @@
     <string name="AccDescrBotKeyboard">Teclat del bot</string>
     <string name="AccDescrVoiceMessage">Enregistra un missatge de veu</string>
     <string name="AccDescrVideoMessage">Enregistra un missatge de vídeo</string>
+    <string name="AccDescrRecordingCanceled">S\'ha cancel·lat l\'enregistrament</string>
     <string name="AccDescrOpenChat">Obre el xat</string>
     <string name="AccDescrProfilePicture">Foto de perfil</string>
 
@@ -4665,8 +4690,30 @@
 
     <string name="AccDescrGIFs">GIF</string>
     <string name="AccDescrStickers">Adhesius</string>
-    <string name="AccDescrExpandPanel">Desplega el tauler</string>
+    <string name="AccDescrExpandPanel">Amplia el tauler</string>
     <string name="AccDescrCollapsePanel">Replega el tauler</string>
+    <string name="AccDescrCollage">Composició</string>
+    <string name="Subscript">Subíndex</string>
+    <string name="Superscript">Superíndex</string>
+    <string name="AccDescrChecked">Marcada</string>
+    <string name="AccDescrNotChecked">No marcada</string>
+    <string name="AccDescrIVTitle">Títol</string>
+    <string name="AccDescrIVHeading">Encapçalament</string>
+    <string name="AccDescrIVBlockquote">Cita</string>
+    <string name="AccDescrIVPullquote">Cita destacada</string>
+    <string name="AccDescrIVFooter">Peu de pàgina</string>
+    <string name="AccDescrIVCode">Codi</string>
+    <string name="AccDescrIVDetails">Detalls</string>
+    <string name="AccDescrIVExpanded">ampliat</string>
+    <string name="AccDescrIVCollapsed">replegat</string>
+    <string name="AccDescrIVTable">Taula</string>
+    <string name="AccDescrIVButtons">Botons</string>
+    <string name="AccDescrIVFormula">Equació</string>
+    <string name="AccDescrIVSlideshow">Presentació de diapositives</string>
+    <string name="AccDescrIVAudio">Àudio</string>
+    <string name="AccDescrIVTextStyle">Estil del text</string>
+    <string name="AccDescrIVListStyle">Estil de la llista</string>
+    <string name="AccDescrIVInsertDate">Insereix una data</string>
 
     <string name="AccDescrRotate">Gira</string>
 
@@ -4674,6 +4721,51 @@
 
 
     <string name="AccDescrPhotoEditor">Editor de fotos</string>
+    <string name="PaintPen">Bolígraf</string>
+    <string name="PaintArrow">Fletxa</string>
+    <string name="PaintMarker">Retolador</string>
+    <string name="PaintNeon">Neó</string>
+    <string name="PaintBlur">Difumina</string>
+    <string name="PaintEraser">Esborrador</string>
+    <string name="PaintColor">Color</string>
+    <string name="PaintSize">Mida</string>
+    <string name="PaintPaletteGrid">Graella</string>
+    <string name="PaintPaletteSpectrum">Espectre</string>
+    <string name="PaintPaletteSliders">Controls</string>
+    <string name="PaintPaletteSlidersRed">VERMELL</string>
+    <string name="PaintPaletteSlidersGreen">VERD</string>
+    <string name="PaintPaletteSlidersBlue">BLAU</string>
+    <string name="PaintPaletteSlidersHexColor">Codi hexadecimal</string>
+    <string name="PaintEyedropper">Comptagotes</string>
+    <string name="PaintMoreColors">Més colors</string>
+    <string name="PaintEdit">Edita</string>
+    <string name="PaintDuplicate">Duplica</string>
+    <string name="PaintDelete">Elimina</string>
+    <string name="TextPlaceholder">Afegiu text</string>
+    <string name="AccDescrPlaceText">Afegeix text</string>
+    <string name="PhotoEditorDraw">Dibuix</string>
+    <string name="PhotoEditorText">Text</string>
+    <string name="PhotoEditorSticker">Adhesiu</string>
+    <string name="PaintShapes">Formes</string>
+    <string name="StoryCrop">Escapça</string>
+    <string name="DiscardChanges">Descarteu els canvis</string>
+    <string name="PhotoEditorDiscardAlert">Segur que voleu descartar tots els canvis?</string>
+    <string name="PaintShapeFilled">Ple</string>
+    <string name="PaintCircle">Cercle</string>
+    <string name="PaintRectangle">Rectangle</string>
+    <string name="PaintStar">Estrella</string>
+    <string name="PaintBubble">Bafarada</string>
+    <string name="PaintTextBackground">Fons del text</string>
+    <string name="FontType">Tipografia</string>
+    <string name="PhotoEditorTypefaceItalic">Cursiva</string>
+    <string name="PhotoEditorTypefaceSerif">Serif</string>
+    <string name="PhotoEditorTypefaceCondensed">Comprimida</string>
+    <string name="PhotoEditorTypefaceMono">Amplada fixa</string>
+    <string name="AccDescrVideoQuality">Qualitat del vídeo</string>
+    <string name="AccDescrVideoCompressLow">Més petit</string>
+    <string name="AccDescrVideoCompressHigh">Més qualitat</string>
+    <string name="VideoQualityIsTooLow">La qualitat del vídeo és massa baixa per a canviar la compressió.</string>
+    <string name="EditorMuteHint">El vídeo s\'ha silenciat, es reproduirà en bucle com a GIF.</string>
 
 
     <string name="AccDescrPageDown">Vés a sota</string>
@@ -4814,7 +4906,7 @@
 
 
     <string name="HideCaption">Amaga la llegenda</string>
-
+    <string name="ShowCaption">Mostra la llegenda</string>
 
     <string name="SetWallpapers">Canvia el fons</string>
     <string name="SelectTheme">Seleccioneu un tema</string>
@@ -4882,8 +4974,12 @@
     <string name="AddToGroup">Afegeix al grup</string>
     <string name="AddToChannel">Afegeix al canal</string>
     <string name="AddToGroupOrChannel">Afegeix a un grup o canal</string>
+    
 
     <string name="Dismiss">Descarta</string>
+
+    <string name="HasBeenAddedToGroup">S\'ha afegit **{0}** al grup</string>
+    <string name="HasBeenAddedToChannel">S\'ha afegit **{0}** al canal</string>
 
 
 
@@ -4968,7 +5064,7 @@
 
 
     <string name="AcceptCalls">Accepta trucades</string>
-
+    
     <string name="Warning">Atenció</string>
 
 
@@ -5065,8 +5161,8 @@
 
 
 
-
-
+    
+    
 
 
 
@@ -5209,6 +5305,7 @@
 
 
     <string name="GiftPremiumOptionDiscount">-{0}%</string>
+    
     <string name="PricePerMonth">{0}/mes</string>
     <string name="PricePerMonthMe">{0}/mes</string>
     <string name="PricePerYear">{0}/any</string>
@@ -5295,6 +5392,8 @@
     <string name="PremiumStickers">Adhesius prèmium</string>
     <string name="CaptionsLimitTitle">Llegendes</string>
     <string name="CaptionsLimitSubtitle">Useu descripcions més llargues a les fotos i vídeos</string>
+    <string name="CaptionPremiumTitle">Longitud màxima assolida</string>
+    <string name="CaptionPremiumSubtitle_other">Multipliqueu el límit **per {0}** a **{1}** caràcters subscrivint-vos al __Telegram Premium__.</string>
 
 
 
@@ -5553,7 +5652,8 @@
 
 
 
-    <string name="AnonymousNumber">Número anònim</string>
+    <string name="AnonymousNumber">Número col·leccionable</string>
+    <string name="AnonymousNumbers">Números col·leccionables</string>
     <string name="AnonymousNumberNotice">Aquest número no és d\'una targeta SIM, es va adquirir al *Fragment*.</string>
     <string name="AutoDeleteMessages">Autodestrueix missatges</string>
     <string name="SetCustomTime">Personalitza la durada</string>
@@ -5761,10 +5861,10 @@
     <string name="TranslationBarHiddenForChat">S\'ha amagat la barra de traducció en aquest xat.</string>
 
 
+    
 
 
-
-
+    
 
 
 
@@ -5797,7 +5897,7 @@
     <string name="LiteOptionsAutoplayReactions">Autoreprodueix a les reaccions</string>
     <string name="LiteOptionsStickers">Adhesius animats</string>
     <string name="LiteOptionsEmoji">Emojis animats</string>
-    <string name="LiteOptionsChat">Animacions als xats</string>
+    <string name="LiteOptionsChat">Efectes als xats</string>
     <string name="LiteOptionsBackground">Rotació del fons</string>
     <string name="LiteOptionsTopics">Menú lateral als temes</string>
     <string name="LiteOptionsSpoiler">Efecte animat d\'espòiler</string>
@@ -5910,7 +6010,7 @@
 
     <string name="ActionSetWallpaperForThisChatSelf">Heu establert un fons per a aquest xat</string>
     <string name="ActionSetWallpaperForThisChannel">El canal ha canviat el fons</string>
-    <string name="ActionSetWallpaperForThisGroup">El grup ha establert un fons nou</string>
+    <string name="ActionSetWallpaperForThisGroup">El grup ha canviat el fons</string>
 
     <string name="ActionSetSameWallpaperForThisChatSelf">Heu establert el mateix fons que el vostre contacte</string>
     <string name="ActionSetWallpaperForThisChat">{0} ha establert un fons nou per al xat</string>
@@ -5939,7 +6039,7 @@
     <string name="FolderLinkHeaderChatsJoin_one">{0} xat a unir</string>
     <string name="FolderLinkHeaderChatsJoin_other">{0} xats a unir</string>
     <string name="FolderLinkHeaderAlready">Xats on ja us heu unit</string>
-    <string name="FolderLinkHint">Podeu desseleccionar els xats on no us voleu unir.</string>
+    <string name="FolderLinkHint">Podeu desmarcar els xats on no us voleu unir.</string>
     <string name="FolderLinkHintRemove">Podeu seleccionar els xats que voleu abandonar.</string>
 
 
@@ -6014,8 +6114,8 @@
 
 
     <string name="BotWebAppInstantViewOpen">Inicia</string>
-
-
+    
+    
     <string name="ReplyPrivately">Responeu per privat…</string>
 
     <string name="SelfStoryTitle">Història</string>
@@ -6033,6 +6133,84 @@
 
 
     <string name="MyStory">Història</string>
+    <string name="AddStory">Afegeix una història</string>
+    
+    <string name="StoryPrivacyAlertTitle">Compartició</string>
+    <string name="StoryPrivacyWhoCanView">Qui pot veure la vostra història</string>
+    <string name="StoryPrivacyOptionEveryone">Tothom</string>
+    <string name="StoryPrivacyOptionContacts">Els meus contactes</string>
+    <string name="StoryPrivacyOptionCloseFriends">Amics íntims</string>
+    <string name="StoryPrivacyOptionSelectedContacts">Usuaris seleccionats</string>
+    <string name="StoryPrivacyOptionPeople_one">{0} persona</string>
+    <string name="StoryPrivacyOptionPeople_other">{0} persones</string>
+    <string name="StoryPrivacyOptionContactsDetail">exclou persones</string>
+    <string name="StoryPrivacyOptionCloseFriendsDetail">edita la llista</string>
+    <string name="StoryPrivacyOptionSelectedContactsDetail">edita la llista</string>
+    <string name="StoryPrivacyOptionExcludePeople_one">excepte {0} persona</string>
+    <string name="StoryPrivacyOptionExcludePeople_other">excepte {0} persones</string>
+    <string name="StoryPrivacyButtonExcludeContacts">Exclou contactes</string>
+    <string name="StoryPrivacyAlertCloseFriendsSubtitle">Trieu amics íntims</string>
+    <string name="StoryPrivacyAlertSelectContactsSubtitle">Trieu contactes</string>
+    <string name="StoryPrivacyAlertExcludeFromEveryoneTitle">Tothom excepte…</string>
+    <string name="StoryPrivacyAlertExcludedContactsTitle">Contactes exclosos</string>
+    <string name="StoryPrivacyAlertCloseFriendsTitle">Amics íntims</string>
+    <string name="StoryPrivacyAlertSelectContactsTitle">Seleccioneu contactes</string>
+    <string name="StoryAllowScreenshots">Permet captures de pantalla</string>
+    <string name="StoryKeep">Publica al meu perfil</string>
+    <string name="StoryKeepInfo_one">Manteniu la història al perfil encara que caduqui d\'aquí a {0} hora. S\'aplicarà la configuració de privadesa.</string>
+    <string name="StoryKeepInfo_other">Manteniu la història al perfil encara que caduqui d\'aquí a {0} hores. S\'aplicarà la configuració de privadesa.</string>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <string name="StoryPeriodHint">Trieu per quant de temps serà visible la història.</string>
+    <string name="StoryPeriodPremium_one">Subscriviu-vos al **Telegram Premium** per a fer desaparèixer les històries d\'aquí a {0} hora.</string>
+    <string name="StoryPeriodPremium_other">Subscriviu-vos al **Telegram Premium** per a fer desaparèixer les històries d\'aquí a {0} hores.</string>
+    <string name="StoryPrivacyButtonPost">Publica la història</string>
+    <string name="UploadingStory">Es puja…</string>
+    <string name="FailedStory">Ha fallat</string>
+    <string name="FailedToUploadStory">la pujada ha fallat</string>
+    <string name="StoryError">No s\'ha pogut pujar</string>
+    <string name="TryAgain">Prova de nou</string>
+    <string name="StoryCancelTooLate">La història s\'ha pujat correctament i es publicarà.</string>
+    <string name="StoryReactionsWidgetLimit2_other">No podeu afegir més de {0} reaccions a la història.</string>
+    <string name="StoryWidgetLink">Enllaç</string>
+    <string name="StoryWidgetLocation">Ubicació</string>
+    <string name="StoryWidgetPhoto">Foto</string>
+    <string name="StoryLinkCreate">Creació d\'un enllaç</string>
+    <string name="StoryLinkAdd">Afegeix l\'enllaç</string>
+    <string name="StoryLinkEdit">Actualitza l\'enllaç</string>
+    <string name="StoryLinkURLPlaceholder">Introduïu un URL</string>
+    <string name="StoryLinkNameHeader">Text de l\'enllaç personalitzat</string>
+    <string name="StoryLinkNamePlaceholder">Text de l\'enllaç</string>
+    <string name="StoryLinkPremium">Subscriviu-vos al **Telegram Premium** per a afegir enllaços a les històries.</string>
+    <string name="StoryPremiumFormatting">Subscriviu-vos a **Telegram Premium ** per a afegir enllaços i format a les històries.</string>
+    <string name="StoryLinkLimitMessage_other">Podeu afegir fins a {0} enllaços per història.</string>
+    <string name="LimitReachedStoriesCount2First_one">Podeu publicar **{0}** història en **24** hores.</string>
+    <string name="LimitReachedStoriesCount2First_other">Podeu publicar **{0}** històries en **24** hores.</string>
+    <string name="LimitReachedStoriesCount2Second_one">Subscriviu-vos al **Telegram Premium** per a augmentar-ne el límit a **{0}**.</string>
+    <string name="LimitReachedStoriesCount2Second_other">Subscriviu-vos al **Telegram Premium** per a augmentar-ne el límit a **{0}**.</string>
+    <string name="LimitReachedStoriesCount2Premium_one">Només podeu publicar com a màxim **{0}** història en **24** hores.</string>
+    <string name="LimitReachedStoriesCount2Premium_other">Només podeu publicar com a màxim **{0}** històries en **24** hores.</string>
+    <string name="LimitReachedStoriesWeekly">Podeu publicar **{0}** històries a la setmana.\nSubscriviu-vos al **Telegram Premium** per a augmentar-ne el límit a **{1}**.</string>
+    <string name="LimitReachedStoriesWeeklyPremium">No podeu publicar més de **{0}** històries a la setmana.</string>
+    <string name="LimitReachedStoriesMonthly">Podeu publicar **{0}** històries al mes.\nSubscriviu-vos al **Telegram Premium** per a augmentar-ne el límit a **{1}**.</string>
+    <string name="LimitReachedStoriesMonthlyPremium">No podeu publicar més de **{0}** històries al mes.</string>
+    <string name="LiveStoryAlreadyStreamingTitle">Ja en directe</string>
+    <string name="LiveStoryAlreadyStreaming">Ja teniu un directe actiu.</string>
 
 
 
@@ -6043,6 +6221,7 @@
 
 
 
+    
     <string name="ExpiredStory">La història ha caducat</string>
     <string name="ProfileStories">Publicacions</string>
 
@@ -6118,6 +6297,8 @@
     <string name="SaveVideo">Desa el vídeo</string>
     <string name="SaveToProfile">Publica al perfil</string>
     <string name="ArchiveStory">Elimina del perfil</string>
+    
+    
     <string name="ArchiveStories_one">Arxiva la història</string>
     <string name="ArchiveStories_other">Arxiva les històries</string>
 
@@ -6217,7 +6398,14 @@
 
     <string name="StorySelectedContactsHint">Només alguns usuaris seleccionats per **{0}** poden veure aquesta història.</string>
     <string name="StoryContactsHint">Només els contactes de: **{0}** poden veure aquesta història.</string>
-    <string name="ExpiredViewsStub">Les visualitzacions desapareixen **24 hores** després que la història caduqui.</string>
+    <string name="ExpiredViewsStub">La llista d\'espectadors desapareix **24 hores** després que la història caduqui.</string>
+    
+    
+    
+    
+    
+    
+    
     <string name="ArchivedStories">Històries arxivades</string>
 
 
@@ -6292,7 +6480,7 @@
 
 
 
-    <string name="GotIt">D\'acord</string>
+    <string name="GotIt">Entesos</string>
 
 
 
@@ -6304,11 +6492,12 @@
 
     <string name="ArchivePeerStories">Amaga les històries</string>
     <string name="UnarchiveStories">Mostra les històries</string>
+    
 
 
 
 
-    <string name="ExpiredViewsStubPremiumDescription">Per a desblocar qui ha vist les històries caducades i publicades, subscriviu-vos al **Telegram Premium**.</string>
+    <string name="ExpiredViewsStubPremiumDescription">Per a desblocar la llista d\'espectadors futurs d\'històries caducades i publicades, subscriviu-vos al **Telegram Premium**.</string>
     <string name="LearnMore">Més informació</string>
 
     <string name="PremiumPreviewStories">Històries</string>
@@ -6375,7 +6564,7 @@
 
 
 
-    <string name="AllViewers">Totes les vistes</string>
+    <string name="AllViewers">Tots els espectadors</string>
     <string name="SortByReactions">Les reaccions primer</string>
 
     <string name="SortByTime">Les noves primer</string>
@@ -6731,6 +6920,8 @@
     <string name="BoostingReassignBoostTextPluralWithLink_one">Per a impulsar **{1}**, reassigneu un impuls anterior o {2} a un amic per a obtenir **{0}** impuls addicional.</string>
     <string name="BoostingReassignBoostTextPluralWithLink_other">Per a impulsar **{1}**, reassigneu un impuls anterior o {2} a un amic per a obtenir **{0}** impulsos addicionals.</string>
     <string name="BoostingReassignBoostTextLink">**regala el Telegram Premium**</string>
+    
+    
 
 
 
@@ -6838,6 +7029,7 @@
     <string name="ChannelNeedBoostsForWallpaperDescription">El canal necessita assolir el **nivell {0}** per a poder canviar el fons. Els usuaris **Premium** el poden impulsar amb aquest enllaç:</string>
     <string name="ChannelNeedBoostsForCustomWallpaperDescription">El canal necessita assolir el **nivell {0}** per a establir un fons personalitzat. Els usuaris **Premium** el poden impulsar amb aquest enllaç:</string>
     <string name="ChannelNeedBoostsDescription">El canal necessita {0} per a poder publicar històries.\n\nDemaneu als vostres subscriptors prèmium que impulsin el canal amb aquest enllaç:</string>
+    
 
     <string name="ChannelNeedBoostsDescriptionForNewFeatures">**{0}** necessita {1} per a desblocar funcions noves.</string>
     <string name="ChannelNeedBoostsForSwitchOffAdsDescription">El canal necessita assolir el **nivell {0}** per a desactivar els anuncis.\n\nDemaneu als subscriptors **Premium** que l\'impulsin amb aquest enllaç:</string>
@@ -6852,6 +7044,7 @@
     <string name="GroupNeedBoostsForWallpaperDescription">El grup necessita assolir el **nivell {0}** per a canviar el fons. Els usuaris **Premium** el poden impulsar amb aquest enllaç:</string>
     <string name="GroupNeedBoostsForCustomWallpaperDescription">El grup necessita assolir el **nivell {0}** per a canviar el fons a un personalitzat. Els usuaris **Premium** el poden impulsar amb aquest enllaç:</string>
     <string name="GroupNeedBoostsDescription">El grup necessita {0} per a activar la publicació d\'històries.\n\nDemaneu als membres **prèmium** que impulsin el grup amb aquest enllaç:</string>
+    
 
     <string name="GroupNeedBoostsDescriptionForNewFeatures">**{0}** necessita {1} per a desblocar funcions noves.</string>
 
@@ -6867,6 +7060,7 @@
     <string name="BoostStories_one">**{0}**&#160;història</string>
     <string name="BoostStories_other">**{0}**&#160;històries</string>
     <string name="BoostingIncreaseLevel">Augment del límit</string>
+    
     <string name="BoostingEnableColor">Activació dels colors</string>
     <string name="BoostingEnableProfileColor">Desbloqueu els colors del perfil</string>
     <string name="BoostingEnableEmojiStatus">Desbloqueu els estats d\'emoji</string>
@@ -6886,7 +7080,7 @@
     <string name="QuoteSelectedPart">Cita la selecció</string>
     <string name="QuoteToAnotherChat">Respon en un altre xat</string>
     <string name="ReplyToAnotherChat">Respon en un altre xat</string>
-
+    <string name="ChangeRecipient">Canvia el destinatari</string>
 
     <string name="ReplyPrivate">La resposta prové d\'un xat privat.</string>
     <string name="ReplyPrivateGroup">La resposta prové d\'un grup privat.</string>
@@ -6911,7 +7105,7 @@
 
 
     <string name="DoNotReply">No responguis</string>
-
+    <string name="DoNotForward">No ho reenviïs</string>
     <string name="DoNotLinkPreview">Amaga la vista prèvia</string>
     <string name="UserColorHint">Aquest color s\'usarà en el vostre nom, enllaços que envieu i respostes als vostres missatges.</string>
     <string name="UserColorPreview">El vostre nom i les respostes als vostres missatges apareixeran amb el color seleccionat.</string>
@@ -7218,6 +7412,7 @@
     <string name="BusinessHoursDayCloseHourPicker">Tireu una hora de tancament</string>
     <string name="BusinessHoursNextDayPicker">L\'endemà, {0}</string>
     <string name="BusinessHoursNextDay">{0} (de l\'endemà)</string>
+    
     <string name="BusinessHoursProfile">Horari comercial</string>
     <string name="BusinessHoursProfileOpen">obert 24 hores</string>
     <string name="BusinessHoursProfileFullOpen">obert 24/7</string>
@@ -7339,7 +7534,7 @@
     <string name="BusinessIntroSticker">Trieu un adhesiu</string>
     <string name="BusinessIntroStickerRandom">A l\'atzar</string>
     <string name="BusinessIntroInfo">Podeu personalitzar el missatge que la gent veu abans d\'iniciar la conversa.</string>
-    <string name="BusinessIntroReset">Restableix per defecte</string>
+    <string name="BusinessIntroReset">Restableix al predefinit</string>
     <string name="BusinessIntroUnsavedChanges">Heu canviat la pàgina inicial. Voleu aplicar els canvis?</string>
     <string name="BusinessLink">Enllaç al xat</string>
     <string name="BusinessLinks">Enllaços al xat</string>
@@ -7416,11 +7611,15 @@
     <string name="MonetizationTransactionPending">Pendent</string>
     <string name="MonetizationTransactionNotCompleted">No completada</string>
     <string name="MonetizationTransactionDetailWithdraw">Retirada de recompenses</string>
-    <string name="MonetizationTransactionDetailWithdrawButton">Mostra a l\'explorador de cadena de blocs</string>
+    <string name="MonetizationTransactionDetailWithdrawButton">Mostra a l\'explorador</string>
     <string name="MonetizationTransactionDetailProceed">Les recompenses per publicitat es mostren en</string>
     <string name="MonetizationTransactionDetailRefund">Reemborsat</string>
     <string name="MonetizationGraphImpressions">Impressions dels anuncis</string>
     <string name="MonetizationGraphRevenue">Recompenses per publicitat</string>
+    <string name="MonetizationSelfWithdraw">Retira via Fragment</string>
+    <string name="ChartInTON">{0} en Grams</string>
+    <string name="ChartInXTR">{0} en estrelles</string>
+    <string name="ChartInUSD">{0} en USD</string>
 
 
 
@@ -7487,8 +7686,13 @@
 
 
     <string name="BirthdaySetupTitle">Afegiu el vostre aniversari &#127874;</string>
-    <string name="BirthdaySetupMessage">Feu saber als vostres contactes quan ho celebreu</string>
+    <string name="BirthdaySetupMessage">Feu saber als vostres contactes quan celebrar-ho.</string>
     <string name="BirthdaySetupLater">Podeu establir l\'aniversari a la configuració del perfil.</string>
+    
+    
+    
+    
+    
 
 
 
@@ -7543,9 +7747,11 @@
     <string name="ShowAdsTitle">Anuncis als canals</string>
     <string name="ShowAds">No amaguis els anuncis</string>
     <string name="ShowAdsInfo">Com a subscriptor Premium, no veieu cap anunci al Telegram, però podeu activar-los, per exemple, per a veure els vostres propis anuncis que hàgiu llançat a la **Plataforma d\'Anuncis de Telegram &gt;**</string>
-
-
-
+    
+    
+    
+    
+    
 
 
 
@@ -7686,7 +7892,8 @@
 
 
     <string name="StarsNeededTextReactions">Compreu estrelles per a enviar reaccions de pagament a **{0}** i a altres canals.</string>
-
+    <string name="StarsNeededTextBuySubscription">Compreu **estrelles** per a subscriure-us a **{0}** i a altres canals.</string>
+    
 
 
 
@@ -8000,8 +8207,20 @@
 
     <string name="StarsSubscriptionAgain">Torna a subscriure\'m</string>
     <string name="StarsSubscriptionCancel">Cancel·la la subscripció</string>
-    <string name="StarsSubscriptionCancelInfo">Si ho cancel·leu, encara podreu accedir a la subscripció fins al {0}.</string>
-    <string name="StarsSubscriptionExpiredInfo">La subscripció va caducar el {0}.</string>
+    <string name="StarsSubscriptionCancelInfo">Si ho cancel·leu, encara podreu accedir a la subscripció fins al dia {0}.</string>
+    <string name="StarsSubscriptionExpiredInfo">La subscripció va caducar el dia {0}.</string>
+    
+    
+    
+    <string name="StarsSubscribeTitle">Subscriviu-vos al canal</string>
+    <string name="StarsSubscribeText_one">Us voleu subscriure a **{1}** per **{0} estrella** al mes?</string>
+    <string name="StarsSubscribeText_other">Us voleu subscriure a **{1}** per **{0} estrelles** al mes?</string>
+    <string name="StarsSubscribeButton">Subscriu-me</string>
+    <string name="StarsSubscribeInfo">En subscriure-us, accepteu les **Condicions del servei**.</string>
+    <string name="StarsSubscribeInfoLink">https://telegram.org/tos/stars</string>
+    <string name="StarsSubscriptionCompleted">Subscripció correcta</string>
+    <string name="StarsSubscriptionCompletedText_one">S\'ha transferit {0} estrella a **{1}**.</string>
+    <string name="StarsSubscriptionCompletedText_other">S\'han transferit {0} estrelles a **{1}**.</string>
 
 
 
@@ -8077,6 +8296,8 @@
     <string name="Gift2HideInfo">{0} no mostrarà al seu perfil el vostre nom ni el missatge. {0} encara veurà el nom i el missatge.</string>
     <string name="Gift2Send_one">Envia un regal que val {0}&#11088;&#65039;</string>
     <string name="Gift2Send_other">Envia un regal que val {0}&#11088;&#65039;</string>
+    
+    
 
     <string name="Gift2ActionTitle">Regal de {0}</string>
     <string name="Gift2ActionTitleInAnonymous">{0} ha rebut un regal</string>
@@ -8107,14 +8328,39 @@
 
     <string name="Gift2TitleReceived">Regal rebut</string>
     <string name="TelegramPremiumShort">Premium</string>
-    <string name="Gift2Info_one">Podeu desar el regal al perfil o convertir-lo en **{0}** estrella.</string>
-    <string name="Gift2Info_other">Podeu desar el regal al perfil o convertir-lo en **{0}** estrelles.</string>
     <string name="Gift2InfoOut_one">{1} pot desar el regal al seu perfil o convertir-lo en **{0}** estrella.</string>
     <string name="Gift2InfoOut_other">{1} pot desar el regal al seu perfil o convertir-lo en **{0}** estrelles.</string>
     <string name="Gift2InfoConverted_one">Heu convertit el regal en **{0}** estrella.</string>
     <string name="Gift2InfoConverted_other">Heu convertit el regal en **{0}** estrelles.</string>
-    <string name="Gift2InfoPinned">Heu desat el regal al perfil.</string>
     <string name="Gift2Info2OutExpired">{0} pot desar el regal al seu perfil.</string>
+    <string name="Gift2TitleSaved">Regal desat</string>
+    <string name="Gift2TitleProfile">Regal</string>
+    <string name="Gift2SelfInfoUpgrade">Podeu desar aquest regal al perfil, o convertir-lo en un col·leccionable transferible únic.</string>
+    <string name="Gift2SelfInfoConvert_one">Deseu-lo al vostre perfil o convertiu-lo en **{0} estrella**.</string>
+    <string name="Gift2SelfInfoConvert_other">Deseu-lo al vostre perfil o convertiu-lo en **{0} estrelles**.</string>
+    <string name="Gift2SelfInfo">Podeu desar aquest regal al perfil.</string>
+    <string name="Gift2Info2ChannelKeep">El canal pot mostrar el regal al seu perfil.</string>
+    <string name="Gift2Info2BotKeep">Podeu desar aquest regal al perfil, o amagar-lo.</string>
+    <string name="Gift2Info2ChannelRemove">El canal pot amagar el regal al seu perfil.</string>
+    <string name="Gift2Info2BotRemove">Podeu eliminar-lo del vostre perfil.</string>
+    <string name="Gift2Info2OutUpgrade">{0} pot desar el regal al seu perfil o millorar-lo a un col·leccionable únic.</string>
+    <string name="Gift2Info3_one">Podeu desar el regal al vostre perfil, o convertir-lo en **{0}** estrella.</string>
+    <string name="Gift2Info3_other">Podeu desar el regal al vostre perfil, o convertir-lo en **{0}** estrelles.</string>
+    <string name="Gift2Info3Channel_one">El vostre canal pot desar el regal al seu perfil o convertir-lo en **{0}** estrella.</string>
+    <string name="Gift2Info3Channel_other">El vostre canal pot desar el regal al seu perfil o convertir-lo en **{0}** estrelles.</string>
+    <string name="Gift2InfoOutPinned">{0} ha desat el regal al seu perfil.</string>
+    <string name="Gift2Refunded">El regal s\'ha restablit perquè s\'ha fet una sol·licitud per a reemborsar el pagament relacionat amb ell, i els diners s\'han retornat.</string>
+    <string name="Gift2InSenderHidden2">Ningú més pot veure el nom del remitent.</string>
+    <string name="Gift2InSenderMessageHidden2">Ningú més pot veure el nom i el missatge del remitent.</string>
+    <string name="Gift2OutSenderHidden2">Només {0} pot veure el nom del remitent.</string>
+    <string name="Gift2OutSenderMessageHidden2">Només {0} pot veure el nom i el missatge del remitent.</string>
+    <string name="Gift2ButtonSendGift">envia un regal</string>
+    <string name="Gift2ChannelMadePublicTitle">Regal mostrat</string>
+    <string name="Gift2ChannelMadePublic">El regal ara és visible al perfil del canal.</string>
+    <string name="Gift2ChannelMadePrivateTitle">Regal amagat</string>
+    <string name="Gift2ChannelMadePrivate">El regal ja no es mostra al perfil del canal.</string>
+    <string name="Gift2ConvertedChannel_one">S\'ha enviat {0} estrella al saldo del canal</string>
+    <string name="Gift2ConvertedChannel_other">S\'han enviat {0} estrelles al saldo del canal</string>
 
 
 
@@ -8180,23 +8426,11 @@
     <!-- new from translations.telegram.org -->
 
 
-    
-    
-    
-    
-
-    
-    
-    
-    
 
 
 
 
-    
-    
-    
-    
+
     <string name="AccDescrPasscodeUnlock">Desbloca l\'aplicació</string>
 
 
@@ -8232,10 +8466,6 @@
 
 
 
-    
-    
-    
-    
     <string name="ActionGroupCallEnded">El xat de vídeo ha finalitzat ({0})</string>
 
     <string name="ActionRequestedPeerChannel">Heu compartit un canal amb un2</string>
@@ -8254,10 +8484,6 @@
 
 
     <string name="ActionRevokedInviteLink">un1 ha revocat l\'enllaç {0}</string>
-    
-    
-    
-    
 
 
 
@@ -8275,14 +8501,6 @@
 
 
 
-    
-    
-    
-    
-    
-    
-    
-    
 
 
 
@@ -8321,10 +8539,6 @@
 
 
 
-    
-    
-    
-    
 
 
 
@@ -8334,16 +8548,8 @@
 
 
 
-    
-    
-    
-    
     <string name="Appearance">Aparença</string>
     <string name="ApplyBackgroundForThisChat">Aplica\'l a aquest xat</string>
-    
-    
-    
-    
 
     <string name="AreYouSureBlockContact">Segur que voleu blocar aquest contacte?</string>
 
@@ -8376,10 +8582,6 @@
 
 
 
-    
-    
-    
-    
 
 
 
@@ -8391,55 +8593,15 @@
 
 
 
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
     <string name="BoostFeatureNameColor_one">{0} color per al nom del canal</string>
-    
-    
-    
 
 
 
 
 
-    
     <string name="BoostFeatureProfileColor_one">{0} color per al perfil del canal</string>
-    
-    
-    
-    
     <string name="BoostFeatureProfileColorGroup_one">{0} color per al perfil del grup</string>
-    
-    
-    
     <string name="BoostFeatureRealTimeTranslations">Traduccions en temps real</string>
-    
-    
-    
-    
-    
-    
-    
-    
 
 
 
@@ -8464,10 +8626,6 @@
 
 
 
-    
-    
-    
-    
 
 
 
@@ -8491,11 +8649,7 @@
 
 
 
-    
     <string name="BoostingBoostsGroupByUserServiceMsgCount_one"></string>
-    
-    
-    
 
 
 
@@ -8524,10 +8678,6 @@
 
 
 
-    
-    
-    
-    
 
 
 
@@ -8540,99 +8690,35 @@
 
 
 
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
 
 
 
 
 
 
-    
-    
-    
-    
-    
-    
-    
-    
 
 
 
 
 
 
-    
-    
-    
-    
-    
-    
-    
-    
 
 
 
 
 
 
-    
-    
-    
-    
-    
-    
-    
-    
 
 
 
 
 
 
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
 
 
 
 
 
-    
-    
-    
-    
     <string name="BoostingGiveawayMsgInfo">**{0}** subscripció al Telegram\nPremium per {1}.</string>
 
 
@@ -8647,19 +8733,11 @@
 
 
 
-    
-    
-    
-    
 
 
 
 
 
-    
-    
-    
-    
 
 
 
@@ -8672,28 +8750,12 @@
 
 
 
-    
-    
-    
-    
 
 
 
 
-    
-    
-    
-    
 
-    
-    
-    
-    
 
-    
-    
-    
-    
 
 
 
@@ -8719,10 +8781,6 @@
 
 
 
-    
-    
-    
-    
 
 
 
@@ -8778,10 +8836,6 @@
 
 
 
-    
-    
-    
-    
 
 
 
@@ -8806,50 +8860,6 @@
 
 
 
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
 
 
 
@@ -8895,31 +8905,19 @@
 
 
 
-    
-    
-    
-    
     <string name="BotOpenPageMessage">**{0}** vol obrir una aplicació web per a continuar.\n\nPodrà accedir a la vostra **adreça IP** i informació bàsica del dispositiu.</string>
     <string name="BotOpenPageTitle">Obre la pàgina</string>
 
 
 
 
-    
-    
-    
-    
     <string name="BotStarsButtonWithdrawAll">Retira-ho tot via Fragment</string>
 
 
 
 
     <string name="BotStarsButtonWithdrawUntil">Retira via Fragment</string>
-    
     <string name="BotStarsWithdrawMinLimit_one">Podeu retirar com a mínim **{0} estrella**.</string>
-    
-    
-    
 
 
     <string name="BotStop">Bloca el bot</string>
@@ -8936,39 +8934,11 @@
     <string name="BuiltInThemes">Temes integrats</string>
     <string name="BusinessBotRemove">Elimina el bot</string>
     <string name="BusinessHoursProfileInYourTime">{0} en la vostra hora</string>
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
     <string name="BusinessHoursProfileTheirTime">allà són les {0}</string>
     <string name="BusinessHoursUnsavedChanges">Heu canviat les hores laborables del negoci. Voleu aplicar els canvis?</string>
     <string name="BusinessLinkShareTitle">Comparteix l\'enllaç al xat</string>
-    
-    
-    
-    
-    
-    
-    
-    
-    
     <string name="BusinessRepliesLimit_one"></string>
-    
-    
-    
-    
     <string name="BusinessRepliesMore_one">+{0} més</string>
-    
-    
-    
     <string name="BusinessRepliesNameReserved">El nom de la drecera està reservat.</string>
 
 
@@ -8977,10 +8947,6 @@
 
 
 
-    
-    
-    
-    
 
 
 
@@ -9024,32 +8990,16 @@
 
 
 
-    
-    
-    
-    
-    
-    
-    
-    
     <string name="ChatCamera">Càmera</string>
 
 
 
     <string name="ChatVideo">Vídeo</string>
-    
-    
-    
-    
 
 
 
 
     <string name="ChatsNearbyHeader">Grups propers</string>
-    
-    
-    
-    
 
 
 
@@ -9067,38 +9017,22 @@
 
 
 
-    
     <string name="ClearHistoryMessageMultiple_one"></string>
-    
-    
-    
 
 
-    
     <string name="ClearHistoryTitleMultiple_one"></string>
-    
-    
-    
     <string name="ClearHistoryTitleSingle">Elimina els missatges de: {0}</string>
     <string name="ClearRecentEmoji">Voleu esborrar els emojis recents?</string>
 
 
 
 
-    
-    
-    
-    
 
 
 
 
 
     <string name="ColorThemes">Colors del tema</string>
-    
-    
-    
-    
 
 
 
@@ -9137,18 +9071,6 @@
 
     <string name="CustomThemes">Temes propis</string>
 
-    
-    
-    
-    
-
-
-
-
-    
-    
-    
-    
 
 
 
@@ -9164,10 +9086,10 @@
 
 
 
-    
-    
-    
-    
+
+
+
+
     <string name="DeleteBanUser">Bandeja l\'usuari</string>
 
 
@@ -9187,10 +9109,6 @@
 
 
 
-    
-    
-    
-    
 
 
 
@@ -9204,10 +9122,6 @@
 
 
 
-    
-    
-    
-    
 
 
     <string name="DiscussionChannelGroupSetHelp">Tots els subscriptors veuran a la part inferior un enllaç a **{0}**.</string>
@@ -9260,10 +9174,6 @@
 
 
 
-    
-    
-    
-    
 
 
 
@@ -9271,10 +9181,6 @@
     <string name="FeaturedStickersInfo">Aquests adhesius són populars al Telegram. Podeu afegir adhesius personalitzats mitjançant el bot @stickers.</string>
 
 
-    
-    
-    
-    
 
 
 
@@ -9299,18 +9205,6 @@
 
 
 
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
     <string name="FilterRemoveFromAlertFullText">No podeu afegir més de 100 xats en una carpeta.</string>
 
 
@@ -9332,30 +9226,10 @@
 
 
 
-    
-    
-    
-    
 
 
 
 
-    
-    
-    
-    
-    
-    
-    
-    
-
-
-
-
-    
-    
-    
-    
 
 
 
@@ -9380,6 +9254,10 @@
 
 
 
+    
+    
+    
+    
 
 
 
@@ -9439,44 +9317,16 @@
 
 
     <string name="FwdMessageToChats">S\'ha reenviat el missatge a **{0}**.</string>
-    
-    
-    
-    
     <string name="FwdMessagesToChats">S\'han reenviat els missatges a **{0}**.</string>
-    
-    
-    
-    
-    
-    
-    
-    
 
 
 
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
 
 
 
 
 
     <string name="Gift2Availability3Value">{0} de: {1}</string>
-    
-    
-    
-    
     <string name="Gift2Availability4Value_other">{0} de {1}</string>
 
 
@@ -9492,22 +9342,6 @@
 
 
 
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
 
 
 
@@ -9520,22 +9354,10 @@
 
 
 
-    
-    
-    
-    
 
 
 
 
-    
-    
-    
-    
-    
-    
-    
-    
 
 
 
@@ -9572,10 +9394,6 @@
 
 
 
-    
-    
-    
-    
     <string name="GroupsAndChannels">Grups i canals</string>
 
 
@@ -9585,10 +9403,6 @@
 
     <string name="HelpUpgradeChannel">Ajudeu a millorar el canal</string>
     <string name="HelpUpgradeGroup">Ajudeu a millorar el grup</string>
-    
-    
-    
-    
 
 
 
@@ -9605,22 +9419,6 @@
 
 
     <string name="InteractionsChartTitle">Interaccions</string>
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
 
 
 
@@ -9656,10 +9454,6 @@
 
 
     <string name="JoinGroup">AFEGEIX-M\'HI</string>
-    
-    
-    
-    
 
 
 
@@ -9669,10 +9463,6 @@
     <string name="KickFromSupergroup">Restringeix l\'usuari</string>
 
 
-    
-    
-    
-    
 
 
 
@@ -9680,14 +9470,6 @@
 
 
 
-    
-    
-    
-    
-    
-    
-    
-    
 
     <string name="LitePowerSaver">Estalvia energia amb bateria baixa</string>
     <string name="LitePowerSaverInfo">Canvia automàticament a baix consum quan el sistema estigui en mode d\'estalvi de bateria.</string>
@@ -9714,14 +9496,6 @@
 
 
 
-    
-    
-    
-    
-    
-    
-    
-    
 
 
 
@@ -9732,10 +9506,6 @@
 
     <string name="MegaDeleteAlert">En eliminar el grup, s\'expulsaran tots els membres i els missatges es perdran. Voleu eliminar-lo?</string>
     <string name="MegaDeleteInfo">Perdreu tots els missatges del grup.</string>
-    
-    
-    
-    
 
 
 
@@ -9749,11 +9519,7 @@
 
 
 
-    
     <string name="MessageContainsEmojiPacks_one">Aquest missatge conté emojis d\'**{0} paquet**.</string>
-    
-    
-    
 
 
 
@@ -9762,41 +9528,6 @@
     <string name="MessageLifetimePhoto">Si establiu un temps, la foto s\'autodestruirà en ser vista.</string>
     <string name="MessageLifetimeVideo">Si establiu un temps, el vídeo s\'autodestruirà en mostrar-se.</string>
 
-    
-    
-    
-    
-    
-    
-    
-    
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    
-    
-    
-    
-
-
-
-    
-    
-    
-    
 
 
 
@@ -9824,18 +9555,25 @@
 
 
 
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
     <string name="NearbyCreateGroup">Crea un grup local</string>
 
 
@@ -9848,14 +9586,6 @@
 
 
 
-    
-    
-    
-    
-    
-    
-    
-    
 
 
     <string name="NoBlockedChannel">Els usuaris bandejats s\'expulsen del canal i només hi poden tornar si un administrador els afegeix. Els enllaços d\'invitació no els funcionaran.</string>
@@ -9938,16 +9668,8 @@
 
 
 
-    
-    
-    
-    
     <string name="OnlyPremiumCanReply">Només els usuaris Premium poden respondre a {0}.\n**Més informació…**</string>
     <string name="OpenUrlAlert">Voleu obrir l\'enllaç: {0}?</string>
-    
-    
-    
-    
 
 
 
@@ -9959,10 +9681,6 @@
 
 
 
-    
-    
-    
-    
 
 
     <string name="PasscodePIN">PIN</string>
@@ -9988,14 +9706,6 @@
 
 
 
-    
-    
-    
-    
-    
-    
-    
-    
     <string name="PeopleNearby">Gent propera</string>
 
 
@@ -10019,10 +9729,6 @@
 
 
 
-    
-    
-    
-    
 
 
 
@@ -10046,10 +9752,6 @@
     <string name="PleaseEnterFirstPassword">Introduïu una contrasenya</string>
 
 
-    
-    
-    
-    
     <string name="PollOptions">Opcions de l\'enquesta</string>
 
 
@@ -10109,16 +9811,8 @@
     <string name="PrivacyPayments">Pagaments</string>
 
     <string name="PrivacyProfilePhotoInfo2">Podeu afegir usuaris o grups sencers com a excepcions que substituiran la configuració anterior.</string>
-    
     <string name="ProfileBirthdayTodayValueYear_one"></string>
-    
-    
-    
-    
     <string name="ProfileBirthdayValueYear_one"></string>
-    
-    
-    
 
 
 
@@ -10157,14 +9851,6 @@
     <string name="Question">Pregunta</string>
 
     <string name="ReEnterYourPasscode">Torneu a introduir el codi d\'accés nou</string>
-    
-    
-    
-    
-    
-    
-    
-    
 
 
 
@@ -10173,14 +9859,6 @@
 
 
 
-    
-    
-    
-    
-    
-    
-    
-    
 
 
 
@@ -10218,10 +9896,6 @@
 
 
 
-    
-    
-    
-    
 
 
 
@@ -10232,10 +9906,6 @@
 
 
     <string name="ResetMyAccountText">Perdreu tots els xats, missatges i fitxers del Telegram si continueu i restabliu el compte.</string>
-    
-    
-    
-    
 
 
 
@@ -10265,10 +9935,6 @@
 
 
 
-    
-    
-    
-    
 
 
 
@@ -10297,10 +9963,6 @@
 
 
 
-    
-    
-    
-    
     <string name="SharedAudioFiles">Fitxers d\'àudio</string>
 
 
@@ -10310,10 +9972,6 @@
 
 
 
-    
-    
-    
-    
 
 
 
@@ -10325,10 +9983,6 @@
     <string name="ShowAllThemes">Mostra tots els temes</string>
 
     <string name="ShowTranslateChatButtonLocked">Subscriviu-vos al **Telegram Premium** per a poder traduir tots els missatges del xat de colp.</string>
-    
-    
-    
-    
     <string name="Shuffle">Ordre aleatori</string>
 
     <string name="SlideToCancel">CANCEL·LEU LLISCANT</string>
@@ -10418,15 +10072,7 @@
 
 
 
-    
     <string name="StarsAcquiredInfo_one">S\'ha afegit **{0} estrella** al saldo.</string>
-    
-    
-    
-    
-    
-    
-    
     <string name="StarsConfirmPurchaseMedia1">Voleu desblocar {0} a **{1}** per **{2}**?</string>
     <string name="StarsConfirmPurchaseMedia2">Voleu desblocar {0} i {1} a **{2}** per **{3}**?</string>
 
@@ -10447,26 +10093,6 @@
 
 
 
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
 
 
 
@@ -10479,27 +10105,11 @@
 
 
 
-    
-    
-    
-    
-    
     <string name="StarsPurchaseCompletedInfo_one">Heu adquirit «**{1}**» en **{2}** per **{0} estrella**.</string>
     
     
     
     
-    
-    
-    
-    
-    
-    
-    
-
-
-
-
 
 
 
@@ -10516,14 +10126,6 @@
 
 
     <string name="StealthMode">Mode d\'incògnit</string>
-    
-    
-    
-    
-    
-    
-    
-    
     <string name="StickersAndMasks">Adhesius i màscares</string>
     <string name="StickersNameInfo">Gestioneu els paquets d\'adhesius, emojis i reaccions.</string>
 
@@ -10532,40 +10134,16 @@
 
 
 
-    
-    
-    
-    
 
 
 
 
-    
     <string name="StoriesPinLimit_one">Podeu fixar com a màxim {0} publicació.</string>
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
 
-    
-    
-    
-    
 
 
 
 
-    
-    
-    
-    
 
 
 
@@ -10678,15 +10256,7 @@
 
 
 
-    
-    
-    
-    
 
-    
-    
-    
-    
 
     <string name="SyncContactsDeleteInfo">Això eliminarà els contactes dels servidors del Telegram. Si teniu activada l\'opció «Sincronitza els contactes» es tornaran a sincronitzar.</string>
 
@@ -10718,18 +10288,6 @@
 
     <string name="ThemePreviewTitle">Vicent</string>
 
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
 
 
 
@@ -10738,18 +10296,6 @@
 
 
 
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
 
 
 
@@ -10789,10 +10335,6 @@
     <string name="Unban">Deixa de bandejar-lo</string>
 
     <string name="UnblockText">Manteniu premut l\'usuari que voleu desblocar.</string>
-    
-    
-    
-    
 
 
 
@@ -10801,10 +10343,6 @@
 
 
 
-    
-    
-    
-    
 
 
 
@@ -10822,10 +10360,6 @@
     <string name="UnsupportedMedia">Aquest missatge no és compatible amb la vostra versió del Telegram. Actualitzeu-la: https://telegram.org/update</string>
 
 
-    
-    
-    
-    
 
 
 
@@ -10838,10 +10372,6 @@
 
     <string name="UserReplyIconHint">Feu que les respostes als vostres missatges destaquin afegint-hi icones personalitzades.</string>
     <string name="UserRestrictionsBy">Restringit per {0}</string>
-    
-    
-    
-    
 
 
     <string name="UserRestrictionsSendFiles">Enviar fitxers</string>
@@ -10852,10 +10382,6 @@
     <string name="UserRestrictionsSendVoices">Enviar missatges de veu</string>
     <string name="UserRestrictionsUntil">Restringit fins</string>
     <string name="UsernamePlaceholder">El vostre nom d\'usuari</string>
-    
-    
-    
-    
 
 
 
@@ -10881,10 +10407,6 @@
 
 
 
-    
-    
-    
-    
 
 
 
@@ -10896,21 +10418,7 @@
     <string name="ViewDetails">MOSTRA EL CONTACTE</string>
     
     
-    
-    
 
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
 
 
 
@@ -10931,25 +10439,6 @@
 
 
 
-    
-    
-    
-    
-    
-    
-    
-    
-
-
-
-
-
-
-
-    
-    
-    
-    
 
 
 
@@ -10961,24 +10450,24 @@
 
 
 
-    
-    
-    
-    
 
-    
-    
-    
-    
+
+
+
+
+
+
+
 
 
     <!-- new from translations.telegram.org -->
 
     <string name="AccDescrChatInfo">Informació del xat</string>
+    <string name="AccDescrChatPinned">Fixat</string>
     <string name="AccDescrCustomEmoji2">Emoji personalitzat</string>
     <string name="AccDescrExitFullScreen">Tanca la pantalla completa</string>
     <string name="AccDescrExitMiniPlayer">Tanca el minireproductor</string>
-    <string name="AccDescrFlip">Inverteix</string>
+    <string name="AccDescrFlip">Capgira</string>
     <string name="AccDescrFullScreen">Pantalla completa</string>
     <string name="AccDescrLinkPreview">Vista prèvia de l\'enllaç</string>
     <string name="AccDescrMiniPlayer">Minireproductor</string>
@@ -10994,18 +10483,16 @@
     <string name="ArchiveMoveToMainMenuInfo">L\'Arxiu s\'ha mogut al menú principal\nFeu clic dret al botó de l\'Arxiu per a retornar-lo a la llista de xats.</string>
     <string name="AreTyping">estan escrivint...</string>
     <string name="AutoStart">Obre l\'Unigram en iniciar el sistema</string>
+    <string name="AutoStartDisabledByPolicyInfo">La vostra organització ha desactivat l\'inici amb el sistema.\n\n\nContacteu amb l\'administració per a canviar-ho.</string>
     <string name="AutoStartDisabledInfo">L\'inici amb el sistema s\'ha desactivat en la configuració de Windows.\n\nActiveu el Unigram en la configuració d\'aplicacions d\'inici.</string>
+    <string name="AutoStartEnabledByPolicyInfo">La vostra organització ha activat l\'inici amb el sistema.\n\n\nContacteu amb l\'administració per a canviar-ho.</string>
     <string name="AutoStartMinized">Inicia\'l minimitzat</string>
     <string name="BizBotStatusAccess">el bot té accés a aquest xat</string>
     <string name="BoostLevel">Nivell {0}</string>
     <string name="BoostLevelPlus">Nivell +{0}</string>
     <string name="BoostLevelUnlocks">El nivell {0} desbloca:</string>
     <string name="BoostsMaxLevelReachedDescription">**{0}** ha assolit **{1}**.</string>
-    
     <string name="BotDAU_one">{0} usuari al mes</string>
-    
-    
-    
     <string name="BotDAU_other">{0} usuaris al mes</string>
     <string name="BotStarsTransactionsMore">Mostra més transaccions</string>
     <string name="BusinessLinksFooterNoUsername">També podeu usar un enllaç simple perquè obrin el vostre xat: {0}.</string>
@@ -11037,6 +10524,7 @@
     <string name="DiagnosticsShowPeerIds">Mostra els ID dels contactes</string>
     <string name="DiagnosticsUseLayoutRounding">Usa una disposició arrodonida</string>
     <string name="DisableProxy">Desactiva el servidor intermediari</string>
+    <string name="DockedLayout">Disposició clàssica acoblada</string>
     <string name="DownloadFolder">Carpeta de baixades</string>
     <string name="DownloadFolderDefault">Per defecte</string>
     <string name="DownloadPath">Ruta de les baixades</string>
@@ -11059,6 +10547,7 @@
     <string name="GroupUpgradedTo">S\'ha actualitzat el grup a supergrup.</string>
     <string name="InAppPreviewInfo">Passeu el cursor sobre un xat per a mostrar l\'últim missatge.</string>
     <string name="InstallBetaUpdates">Instal·la actualitzacions beta</string>
+    <string name="InstanceNotResponding">El Telegram encara s\'està executant, però no respon.\n\nVoleu tancar-lo i tornar a iniciar-lo?</string>
     <string name="InterfaceScale">Escala de la interfície</string>
     <string name="LimitByPeriodCustom">Personalitzat</string>
     <string name="LimitNumberOfUsesCustom">Personalitzat</string>
@@ -11141,29 +10630,28 @@
     <string name="ShowInChat2">Mostra al xat</string>
     <string name="ShowInFolder">Mostra-ho a la carpeta</string>
     <string name="ShowTrayIcon">Mostra la icona a la safata</string>
+    
     <string name="Spelling">Ortografia</string>
+    <string name="SpellingAddToDictionary">Afegeix al diccionari</string>
+    <string name="SpellingIgnoreWord">Ignora la paraula</string>
     <string name="StarsYourBalance">el vostre saldo</string>
-    
     <string name="StoriesRemovedFromProfile_one">{0} història eliminada del perfil.</string>
-    
-    
-    
     <string name="StoriesRemovedFromProfile_other">{0} històries eliminades del perfil.</string>
-    
     <string name="StoriesSavedToProfile_one">S\'ha publicat {0} història al perfil.</string>
-    
-    
-    
     <string name="StoriesSavedToProfile_other">S\'han publicat {0} històries al perfil.</string>
     <string name="StoryContactsHintSelf">Només els vostres contactes poden veure aquesta història.</string>
     <string name="StoryHiddenHint">**{0}** no podrà veure les vostres històries.</string>
     <string name="StoryRemovedFromProfile">S\'ha eliminat del vostre perfil.</string>
     <string name="StorySavedToProfile">S\'ha publicat al vostre perfil.</string>
+    
+    
+    
     <string name="StorySelectedContactsHintSelf">Només alguns usuaris seleccionats poden veure aquesta història.</string>
     <string name="StoryShowTo">No amaguis les històries a {0}</string>
     <string name="StoryShownHint">**{0}** podrà veure les vostres històries.</string>
     <string name="SwipeReply">Respon</string>
     <string name="SwipeShare">Comparteix</string>
+    <string name="SwipeGoBack">Ves enrere</string>
     <string name="SystemIntegration">Integració amb el sistema</string>
     <string name="TabsView">Vista de pestanyes</string>
     <string name="TabsViewInfo">Si teniu moltes carpetes, proveu de moure les pestanyes a l\'esquerra.</string>
@@ -11231,21 +10719,13 @@
 
     <string name="TelegramPremiumUserDialogTitle">**{0}** s\'ha subscrit al Telegram Premium.</string>
     <string name="TelegramPremiumUserDialogSubtitle">Els propietaris de comptes del **Telegram Premium** tenen accés exclusiu a funcions extra.</string>
-    <string name="TelegramPremiumUserStatusDialogTitle">Aquest és l\'estat actual de: {0} de {1}.</string>
+    <string name="TelegramPremiumUserStatusDialogTitle">{0} ha establert aquest emoji de: {1} com a estat actual.</string>
     <string name="TelegramPremiumUserStatusDialogSubtitle">Els estats d\'emojis són una funció prèmium. Altres funcions incloses en el **Telegram Premium**:</string>
     <string name="TelegramPremiumUserStatusDefaultDialogTitle">Aquest és l\'estat actual de: {0}.</string>
 
 
     <!-- new from translations.telegram.org -->
 
-    
-    
-    
-    
-    
-    
-    
-    
 
     <string name="AccDescrMentionReaction">Amb una reacció nova</string>
 
@@ -11270,6 +10750,8 @@
 
     <string name="Gift2MessageOptional">Introduïu un missatge (opcional)</string>
     <string name="Gift2MessagePremiumInfo">Només {0} veurà el missatge.</string>
+    
+    
     <string name="Gift2SendPremium">Envia un regal que val {0}</string>
 
     <string name="TelegramPremiumUserGiftedPremiumDialogTitleWithPlural">**{0}** us ha regalat una subscripció per {1} al Telegram Premium.</string>
@@ -11278,10 +10760,6 @@
     <string name="TelegramPremiumUserGiftedPremiumOutboundDialogTitleWithPlural">Heu regalat a **{0}** una subscripció per {1} al Telegram Premium.</string>
     <string name="TelegramPremiumUserGiftedPremiumOutboundDialogSubtitle">Ara **{0}** té accés a funcions extra.</string>
 
-    
-    
-    
-    
     <string name="Gift2Months_one">{0} mes</string>
     <string name="Gift2Months_other">{0} mesos</string>
 
@@ -11296,40 +10774,16 @@
 
     <string name="AddStickersNotFound">No s\'han trobat adhesius</string>
 
-    
-    
-    
-    
     <string name="RemoveManyEmojiCount_one">Elimina l\'emoji</string>
     <string name="RemoveManyEmojiCount_other">Elimina {0} emojis</string>
-    
-    
-    
-    
     <string name="RemoveManyEmojiPacksCount_one">Elimina el paquet d\'emojis</string>
     <string name="RemoveManyEmojiPacksCount_other">Elimina {0} paquets d\'emojis</string>
-    
-    
-    
-    
     <string name="RemoveManyStickersCount_one">Elimina l\'adhesiu</string>
     <string name="RemoveManyStickersCount_other">Elimina {0} adhesius</string>
-    
-    
-    
-    
     <string name="AddManyEmojiCount_one">Afegeix l\'emoji</string>
     <string name="AddManyEmojiCount_other">Afegeix {0} emojis</string>
-    
-    
-    
-    
     <string name="AddManyEmojiPacksCount_one">Afegeix el paquet</string>
     <string name="AddManyEmojiPacksCount_other">Afegeix els {0} paquets</string>
-    
-    
-    
-    
     <string name="AddManyStickersCount_one">Afegeix l\'adhesiu</string>
     <string name="AddManyStickersCount_other">Afegeix {0} adhesius</string>
     <string name="AddStickersInstalled">S\'han afegit adhesius nous</string>
@@ -11338,20 +10792,12 @@
     <string name="AddEmojiInstalledInfo">{0} s\'ha afegit als paquets d\'emojis.</string>
     <string name="AddEmojiMultipleInstalledInfo_one">S\'ha afegit {0} paquet als emojis.</string>
     <string name="AddEmojiMultipleInstalledInfo_other">S\'han afegit {0} paquets als emojis.</string>
-    
-    
-    
-    
     <string name="StickersRemoved">S\'han eliminat els adhesius</string>
     <string name="StickersRemovedInfo">{0} ja no és als vostres adhesius.</string>
     <string name="EmojiRemoved">S\'han eliminat els emojis.</string>
     <string name="EmojiRemovedInfo">{0} ja no és als vostres emojis.</string>
     <string name="EmojiRemovedMultipleInfo_one">{0} paquet ja no és als vostres emojis.</string>
     <string name="EmojiRemovedMultipleInfo_other">{0} paquets ja no són als vostres emojis.</string>
-    
-    
-    
-    
 
     <string name="StarsTransactionFloodskip">Difusió de pagament</string>
     <string name="StarsTransactionFloodskipMessages_one">{0} missatge</string>
@@ -11362,6 +10808,7 @@
 
     <string name="GiftPremiumAboutThisLink">Aquest enllaç permet **a qui trieu** activar una {0}.</string>
     <string name="GiftPremiumAboutThisLinkEnd">subscripció al **Telegram Premium**</string>
+    
     <string name="GiftPremiumActivateErrorText">Podeu activar l\'enllaç regal en {0} o **enviar-lo** a un amic.</string>
     <string name="GiftPremiumActivateErrorTitle">Ja teniu el Telegram Premium</string>
     <string name="GiftPremiumActivateForFree">Activa-ho de franc</string>
@@ -11391,8 +10838,6 @@
 
     <string name="Gift2ConvertText2_one">Voleu convertir el regal de **{1}** en **{2}**?\n\nHo podreu convertir durant el pròxim **dia**.\n\nAquesta acció no es pot desfer. Això destruirà el regal de manera permanent.</string>
     <string name="Gift2ConvertText2_other">Voleu convertir el regal de **{1}** en **{2}**?\n\nHo podreu convertir durant els pròxims **{0} dies**.\n\nAquesta acció no es pot desfer. Això destruirà el regal de manera permanent.</string>
-    <string name="Gift2Info2Expired_one">Podeu desar aquest regal per {0} estrella al vostre perfil.</string>
-    <string name="Gift2Info2Expired_other">Podeu desar aquest regal per {0} estrelles al vostre perfil.</string>
 
     <string name="NoResult">Cap resultat</string>
     <string name="NoResultFoundFor2">No hi ha resultats amb «{0}».\nProveu amb una altra cerca.</string>
@@ -11411,14 +10856,14 @@
     <string name="AdHidden">Ja no veureu anuncis del Telegram.</string>
     <string name="RevenueSharingAdsAlertSubtitle">Els anuncis del Telegram són molt diferents dels d\'altres plataformes. Anuncis així:</string>
     <string name="RevenueSharingAdsInfo1Title">Respecten la vostra privacitat</string>
-    <string name="RevenueSharingAdsInfo1Subtitle">Els anuncis a Telegram no utilitzen la vostra informació personal, es basen en el canal on els veieu.</string>
+    <string name="RevenueSharingAdsInfo1Subtitle">No utilitzem el contingut dels vostres xats privats o llista de contactes per a mostrar-vos publicitat ni per a altres fins comercials.</string>
     <string name="RevenueSharingAdsInfo2Title">Donen suport al creador del canal</string>
     <string name="RevenueSharingAdsInfo2Subtitle">El 50 % dels ingressos pels anuncis del Telegram es destina al propietari del canal on es mostren.</string>
     <string name="RevenueSharingAdsInfo3Title">Es poden eliminar</string>
     <string name="RevenueSharingAdsInfo3Subtitle">Podeu desactivar els anuncis subscrivint-vos al **Telegram Premium**. Els canals amb nivell {0} poden eliminar-los per als seus subscriptors.</string>
     <string name="RevenueSharingAdsInfo3SubtitleBot">Podeu desactivar els anuncis si us subscriviu al **Telegram Premium**.</string>
     <string name="RevenueSharingAdsInfo4Title">Puc llançar un anunci?</string>
-    <string name="RevenueSharingAdsInfo4Subtitle2">Tothom pot crear un anunci i mostrar-lo en aquest canal, amb poc pressupost. Consulteu la **plataforma d\'anuncis del Telegram** per a més informació. {0}</string>
+    <string name="RevenueSharingAdsInfo4Subtitle2">Tothom pot publicar anuncis en Telegram, amb poc pressupost. Consulteu la **plataforma d\'anuncis del Telegram** per a més detalls. {0}</string>
     <string name="RevenueSharingAdsInfo4SubtitleLearnMore">**Més informació &gt;**</string>
     <string name="RevenueSharingAdsAlertButton">Entesos</string>
     <string name="PromoteUrl">https://ads.telegram.org</string>
@@ -11429,6 +10874,7 @@
     <string name="AttachOnceAudio">Missatge de veu efímer</string>
     <string name="AttachOnceRound">Missatge de vídeo efímer</string>
     <string name="ReverseOrder">Ordre invers</string>
+    <string name="NormalOrder">Ordre normal</string>
 
     <string name="TranslateLanguageAR">Àrab</string>
     <string name="TranslateLanguageBE">Bielorús</string>
@@ -11480,22 +10926,10 @@
     <string name="BoostingBoostsGroupByYouServiceMsg">Heu impulsat el grup</string>
     <string name="BoostingBoostsChannelByYouServiceMsg">Heu impulsat el canal</string>
     <string name="BoostingBoostsGroupByYouServiceMsgCount_other">Heu impulsat el grup {0} vegades</string>
-    
     <string name="BoostingBoostsGroupByYouServiceMsgCount_one"></string>
-    
-    
-    
-    
     <string name="BoostingBoostsChannelByUserServiceMsgCount_one"></string>
-    
-    
-    
     <string name="BoostingBoostsChannelByUserServiceMsgCount_other">{1} ha impulsat el canal {0} vegades</string>
-    
     <string name="BoostingBoostsChannelByYouServiceMsgCount_one"></string>
-    
-    
-    
     <string name="BoostingBoostsChannelByYouServiceMsgCount_other">Heu impulsat el canal {0} vegades</string>
 
     <string name="MediaShowPhotos">Mostra les fotos</string>
@@ -11531,30 +10965,6 @@
 
     <!-- new from translations.telegram.org -->
 
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
 
     <string name="BotShareMessage">Compartiu el missatge</string>
     <string name="BotShareMessageInfo">{0} us ofereix enviar el missatge al xat que seleccioneu.</string>
@@ -11675,6 +11085,8 @@
     <string name="LeaveAffiliateLinkButton">Abandona</string>
 
     <string name="AffiliateLinkExpiredText">Aquest enllaç era part d\'un programa d\'afiliació que el propietari de l\'aplicació ha finalitzat.</string>
+    
+    
     <string name="AffiliateLinkExpiredTitle">Enllaç caducat</string>
 
     <string name="StarsTransactionUnknown">Usuari desconegut</string>
@@ -11701,8 +11113,15 @@
 
     <string name="Gift2HideSelf">Amaga el meu nom</string>
     <string name="Gift2HideSelfInfo">Amaga el vostre nom i el missatge a qui visiti el perfil</string>
+    
+    
+    
+    
     <string name="Gift2Upgrade">Fes-lo únic per {0}&#11088;&#65039;</string>
     <string name="Gift2UpgradeInfo">Activeu-ho per a permetre a {0}convertir el regal en un col·leccionable únic. **Més informació &gt;**</string>
+    
+    
+    
 
     <string name="FilterNameAnimationsEnable">Activa les animacions</string>
     <string name="FilterNameAnimationsDisable">Desactiva les animacions</string>
@@ -11712,10 +11131,39 @@
     <string name="ActionUniqueGiftUpgradeSelf">Heu convertit el regal en un col·leccionable únic</string>
     <string name="ActionUniqueGiftTransferInbound">**un1** us ha transferit un regal</string>
     <string name="ActionUniqueGiftTransferService">**un1** ha transferit un regal a **un2**</string>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     <string name="ActionUniqueGiftTransferOutbound">Heu transferit un regal a **un1**</string>
     <string name="ActionGiftSelf">Heu comprat un regal per **un2**</string>
     <string name="Gift2UniqueRibbon">regal</string>
     <string name="Gift2UniqueTitle">Regal de: {0}</string>
+    <string name="Gift2UniqueTitle2">Regal</string>
     <string name="Gift2UniqueView">Mostra</string>
     <string name="Gift2AttributeModel">Model</string>
     <string name="Gift2AttributeBackdrop">Fons</string>
@@ -11726,6 +11174,11 @@
     <string name="Gift2QuantityIssuedNone_one">No en queda cap</string>
     <string name="Gift2QuantityIssuedNone_other">No queda cap dels {0}</string>
     <string name="Gift2Owner">Propietat</string>
+    <string name="Gift2Host">Telegram</string>
+    <string name="Gift2HostAddress">Propietari</string>
+    <string name="Gift2InBlockchain">El regal és a la cadena de blocs TON. **Mostra &gt;**</string>
+    <string name="Gift2CantDoTitle">Acció blocada</string>
+    <string name="Gift2CantDoText">Moveu el regal de la cartera al perfil per a desblocar aquesta acció.</string>
     <string name="Gift2OwnerChange">canvia</string>
     <string name="Gift2CollectionNumber_one">Col·leccionable núm. {0}</string>
     <string name="Gift2CollectionNumber_other">Col·leccionable núm. {0}</string>
@@ -11737,14 +11190,24 @@
     <string name="Gift2AttributeOriginalDetailsSelfComment">Regalat per {0} el dia {1} amb el comentari: «{2}»</string>
     <string name="Gift2AttributeOriginalDetailsNoSender">Regalat a {0} el dia {1}.</string>
     <string name="Gift2AttributeOriginalDetailsNoSenderComment">Regalat per {0} a {1} amb el comentari: «{2}».</string>
+    
+    
     <string name="Gift2RarityHint">Només un {0} dels col·lacionables tenen aquesta característica.</string>
     <string name="Gift2Transfer">Transfereix «{0}»</string>
     <string name="Gift2TransferText">Voleu transferir la propietat de **{0}** a **{1}**?</string>
+    
+    
+    
+    
     <string name="Gift2TransferPriceText_one">Voleu transferir la propietat de **{1}** a **{2}** per **{0} estrella**?</string>
     <string name="Gift2TransferPriceText_other">Voleu transferir la propietat de **{1}** a **{2}** per **{0} estrelles**?</string>
     <string name="Gift2TransferDo">Transferència</string>
     <string name="Gift2TransferDoPrice">Transfereix per {0} &#11088;&#65039;</string>
     <string name="Gift2TransferredText">Heu transferit correctament **{0}** a **{1}**.</string>
+    
+    
+    
+    
 
     <string name="BotVerifyAccounts">Verificació de comptes</string>
     <string name="BotChooseChatToVerify">Trieu el xat a verificar</string>
@@ -11766,22 +11229,36 @@
     <string name="Gift2UpgradeTitle">Milloreu el regal</string>
     <string name="Gift2UpgradeText">Convertiu-lo en un col·leccionable únic que podeu transferir o subhastar.</string>
     <string name="Gift2UpgradeFeature1Title">Únic</string>
-    <string name="Gift2UpgradeFeature1Text">Afegiu al regal un nombre, model, fons i símbol únics.</string>
     <string name="Gift2UpgradeFeature1TextLearn">El destinatari rebrà un número, model, fons i símbol únics per al regal.</string>
     <string name="Gift2UpgradeFeature2Title">Transferible</string>
-    <string name="Gift2UpgradeFeature2Text">Envieu el regal millorat a qualsevol de les vostres amistats del Telegram.</string>
     <string name="Gift2UpgradeFeature2TextLearn">El destinatari podrà enviar el regal a qualsevol al Telegram.</string>
     <string name="Gift2UpgradeFeature3Title">Intercanviable</string>
     <string name="Gift2UpgradeFeatureSoon">AVIAT</string>
-    <string name="Gift2UpgradeFeature3Text">Veneu o subhasteu el regal a mercats NFT de tercers.</string>
     <string name="Gift2UpgradeFeature3TextLearn">El destinatari podrà subhastar el regal en mercats NFT de tercers.</string>
+    
+    
     <string name="Gift2AddSenderName">Afegeix el nom del remitent</string>
     <string name="Gift2AddSenderNameComment">Afegiu el nom del remitent i el comentari</string>
     <string name="Gift2AddMyNameName">Afegeix el meu nom al regal</string>
+    <string name="Gift2AddMyNameNameChannel">Afegeix-hi el nom del canal</string>
+    <string name="GiftsFeature1Text">Milloreu els vostres regals per a obtenir un número, model, fons i símbol únics.</string>
+    <string name="GiftsFeature2Text">Veneu el vostre regal en Telegram o en mercats NFT de tercers.</string>
+    <string name="GiftsFeature3Title">Portables</string>
+    <string name="GiftsFeature3Text">Mostreu els regals al vostre perfil i establiu-los com a portada o estat.</string>
+    <string name="Gift2UpgradeCostsInfo">Vegeu com es reduirà aquest preu &gt;</string>
+    <string name="Gift2UpgradeCostsTitle">Cost de la millora</string>
+    <string name="Gift2UpgradeCostsText">Els usuaris que milloren primers els seus regals obtenen col·leccionables amb nombres més baixos.</string>
+    <string name="Gift2UpgradeCostsFooter">El cost de la millora es redueix cada minut.</string>
+    <string name="Gift2UpgradedTitle">S\'ha millorat el regal</string>
+    <string name="Gift2UpgradedText">Ara el regal **{0}** té atributs únics, i el podeu transferir a altres.</string>
+    <string name="Gift2UpgradeNext">Millora el regal següent</string>
+    <string name="GiftSkipAnimation">Omet</string>
 
     <string name="Gift2TabInStock">Disponibles</string>
     <string name="Gift2TransferOption">Transfereix</string>
     <string name="UniqueGiftNotFound">No s\'ha trobat el regal.</string>
+    
+    
     <string name="StoryViewGift">Mostra el regal &gt;</string>
     <string name="SimilarBotsTab">Bots similars</string>
 
@@ -11864,6 +11341,17 @@
     <string name="Gift2ShowGift">Mostra</string>
     <string name="Gift2PinnedSubtitle">Ara es mostrarà sempre a sobre.</string>
     <string name="Gift2PinnedTitle">Regal fixat</string>
+    <string name="Gift2Unpinned">Regal no fixat</string>
+    
+    
+    
+    
+    
+    <string name="Gift2ShowOnProfile">Mostra al perfil</string>
+    <string name="Gift2HideFromProfile">Amaga al perfil</string>
+    <string name="Gift2DeleteOption">Elimineu el regal</string>
+    <string name="Gift2DeleteText">Voleu eliminar aquest regal?\n\nDesapareixerà del vostre perfil i no el podreu restablir.</string>
+    <string name="Gift2Deleted">S\'ha eliminat el regal</string>
 
     <string name="ReportSpamUserEmojiStatusHint2">{0} és una marca per als **subscriptors prèmium &gt;**</string>
     <string name="MessageLockedStarsRemoveFee">{0} ha de pagar {1} &#11088;&#65039; per cada missatge enviat.\n**Elimina la tarifa**</string>
@@ -11886,112 +11374,8 @@
 
     <!-- new from translations.telegram.org -->
 
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
     <string name="Gift2QuantityIssued1_one"></string>
-    
-    
-    
-    
     <string name="Gift2QuantityIssued2_one">{0} emès</string>
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
     <string name="GiftsPinLimit_one">Només podeu fixar fins a {0} regal.</string>
     <string name="GiftsPinLimit_other">Només podeu fixar fins a {0} regals.</string>
     <string name="AccountFrozen1Text">El vostre compte s\'ha congelat per incomplir les Condicions del servei del Telegram.</string>
@@ -12000,9 +11384,9 @@
     <string name="AccountFrozen2Title">Mode de només lectura</string>
     <string name="AccountFrozen3Text">Apel·leu via **@SpamBot** abans del dia {0} o el vostre compte s\'eliminarà.</string>
     <string name="AccountFrozen3Title">Apel·leu abans de la desactivació</string>
-    <string name="AccountFrozenAlertSubtitle">Toqueu per a mostrar els detalls i apel·lar.</string>
+    <string name="AccountFrozenAlertSubtitle">Feu clic per a mostrar els detalls i apel·lar.</string>
     <string name="AccountFrozenAlertTitle">El compte està congelat</string>
-    <string name="AccountFrozenBottomSubtitle">Toqueu aquí per a més detalls</string>
+    <string name="AccountFrozenBottomSubtitle">Feu clic per a més detalls</string>
     <string name="AccountFrozenBottomTitle">El compte està congelat</string>
     <string name="AccountFrozenButtonAppeal">Envia una apel·lació</string>
     <string name="AccountFrozenButtonUnderstood">Entesos</string>
@@ -12055,38 +11439,10 @@
 
     <!-- new from translations.telegram.org -->
 
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
 
     <string name="ChannelTopics">Temes</string>
     <string name="SelectAccount">Seleccioneu un compte</string>
-    <string name="AccDescrReactionMentionDown">Aneu a la pròxima reacció per llegir</string>
+    <string name="AccDescrReactionMentionDown">Vés a la pròxima reacció per llegir</string>
 
     <string name="Gift2ProfileInvisible3">El regal no es mostra al vostre perfil. **Mostra &gt;**</string>
     <string name="Gift2ProfileVisible3">El regal es mostra al vostre perfil. **Amaga &gt;**</string>
@@ -12147,23 +11503,213 @@
     <string name="ResellGiftFilterSortPrice">Ordena pel preu</string>
     <string name="ResellGiftFilterSortDate">Ordena per data</string>
     <string name="ResellGiftFilterSortNumber">Ordena pel número</string>
+    
+    
+    
+    
     <string name="Gift2ResaleFiltersSearch">Cerqueu…</string>
     <string name="ResellGiftBuy_one">Compra per {0} &#11088;&#65039;</string>
     <string name="ResellGiftBuy_other">Compra per {0} &#11088;&#65039;</string>
-    
-    
-    
-    
-    
-    
-    
-    
     <string name="Gift2BuyPriceText_one">Segur que voleu comprar **{1}** per **{0} estrella** i regalar-ho a **{2}**?</string>
     <string name="Gift2BuyPriceText_other">Segur que voleu comprar **{1}** per **{0} estrelles** i regalar-ho a **{2}**?</string>
     <string name="Gift2BuyPriceSelfText_one">Segur que voleu comprar **{1}** per **{0} estrella**?</string>
     <string name="Gift2BuyPriceSelfText_other">Segur que voleu comprar **{1}** per **{0} estrelles**?</string>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     <string name="ResellGiftTitle">Preu en estrelles</string>
+    
     <string name="ResellGiftPriceTitle">Introduïu un preu en estrelles</string>
+    
+    
+    
+    
+    
+    
+    
+    
     <string name="ResellGiftButton">Posa a la venda</string>
     <string name="ResellGiftInfo_one">Rebreu **{0}** estrella.</string>
     <string name="ResellGiftInfo_other">Rebreu **{0}** estrelles.</string>
@@ -12172,20 +11718,13 @@
     <string name="Gift2ChangePrice">Canvia el preu</string>
     <string name="Gift2ActionResell">Ven</string>
     <string name="Gift2ActionUnlist">Retira</string>
+    <string name="Gift2ActionShare">Comparteix</string>
     <string name="Gift2UnlistTitle">Retirada del {0}</string>
     <string name="Gift2UnlistText">Segur que voleu retirar el regal de la venda?</string>
     <string name="Gift2AvailabilitySold_other">{0} venuts</string>
     <string name="Gift2AvailabilityLeft_other">{0} restants</string>
-    
     <string name="Gift2AvailabilityLeft_one">{0} restant</string>
-    
-    
-    
-    
     <string name="Gift2AvailabilitySold_one">{0} venut</string>
-    
-    
-    
     <string name="Gift2AvailableForResale">Disponible per a revenda</string>
     <string name="BoughtResoldGiftTitle">S\'ha adquirit el regal</string>
     <string name="BoughtResoldGiftText">{0} ja és vostre.</string>
@@ -12197,8 +11736,20 @@
     <string name="Gift2TransferTimeoutTitle">Proveu-ho més endavant</string>
     <string name="Gift2TransferTimeout">Podreu transferir aquest regal en {0}.</string>
     <string name="Gift2TransferTimeoutDate">Podreu transferir el regal el dia {0}.</string>
-    <string name="Gift2Wear">Posa\'l</string>
-    <string name="Gift2Unwear">Treu-lo</string>
+    <string name="Gift2ActionWear">Posa\'l</string>
+    <string name="Gift2ActionWearOff">Treu-lo</string>
+    <string name="Gift2ActionWearDone">Us heu posat el **{0}**</string>
+    <string name="Gift2ActionWearOffDone">Heu tret el **{0}**</string>
+    <string name="Gift2ActionWearNeededPremium">Subscriviu-vos al **Telegram Premium** per a posar-vos col·leccionables.</string>
+    <string name="Gift2WearTitle">Poseu-vos el {0}</string>
+    <string name="Gift2WearSubtitle">i obteniu aquests beneficis</string>
+    <string name="Gift2WearFeature1Title">Insígnia radiant</string>
+    <string name="Gift2WearFeature1Text">El regal es mostrarà al costat del vostre nom com a una icona relluent.</string>
+    <string name="Gift2WearFeature2Title">Disseny únic del perfil</string>
+    <string name="Gift2WearFeature2Text">El vostre perfil tindrà el mateix fons i símbol que el regal.</string>
+    <string name="Gift2WearFeature3Title">Prova de propietat</string>
+    <string name="Gift2WearFeature3Text">En tocar la icona vora el nom es mostrarà la propietat i els atributs del regal.</string>
+    <string name="Gift2WearStart">Posa-me\'l</string>
     <string name="Gift2ActionTransfer">Transfereix</string>
     <string name="BoostFeatureAutotranslation">Traducció automàtica de missatges</string>
     <string name="ChannelAutotranslation">Tradueix automàticament</string>
@@ -12225,6 +11776,8 @@
     <string name="TopicsLayoutInfo">Trieu com veuen els membres els temes.</string>
     <string name="TopicsLayoutList">Llista</string>
     <string name="TopicsLayoutTabs">Pestanyes</string>
+    <string name="TopicsPanelAllMessages">Tots els missatges</string>
+    <string name="TopicsSidebar">Barra lateral</string>
     <string name="TopicsTitle">Temes</string>
     <string name="TopicsEnabled">Activat</string>
     <string name="TopicsDisabled">Desactivat</string>
@@ -12371,127 +11924,12 @@
 
     <!-- new from translations.telegram.org -->
 
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
     <string name="SendDirectMessage">Envia un missatge directe</string>
     <string name="UnlockPremiumEmojiHint">Subscriviu-vos al **Telegram Premium** per a desblocar aquest emoji.</string>
     <string name="UnlockPremiumEmojiReaction">Subscriviu-vos al **Telegram Premium** per a desblocar aquesta reacció.</string>
     <string name="Gift2ActionSelfTitle">Regal desat</string>
     <string name="HideSendersName">Amaga el remitent</string>
+    <string name="ShowSendersName">Mostra el remitent</string>
     <string name="VirtualKeyModifiersControl">Ctrl</string>
     <string name="VirtualKeyModifiersShift">Majús</string>
     <string name="VirtualKeyModifiersMenu">Alt</string>
@@ -12499,7 +11937,7 @@
     <string name="ProcessingVideo">S\'està processant...</string>
     <string name="ShareQrCode">Comparteix el QR</string>
     <string name="QrCode">Codi QR</string>
-    <string name="LimitReachedPinnedTopics">No podeu fixar més de {0} temes a la part superior.</string>
+    <string name="LimitReachedPinnedTopics">Només podeu fixar com a màxim {0} temes a la part superior.</string>
     <string name="PrivacySettingsChangedAlert">Heu canviat algunes opcions de privadesa. Voleu aplicar els canvis?</string>
     <string name="RevokeStreamKey">Revoca la clau</string>
     <string name="RevokeStreamKeyAlert">Segur que voleu revocar la clau de transmissió?</string>
@@ -12516,7 +11954,7 @@
     <string name="SuggestedOfferRefundByAdminAmountF">S\'han reemborsat {2} &#11088;&#65039; a {0} perquè {1} ha eliminat el missatge</string>
     <string name="SuggestedOfferRefundByUserAmountF">{1} no rebrà {2} &#11088;&#65039; perquè {0} ha sol·licitat un reemborsament</string>
 
-    <string name="SuggestedOfferRefundByAdminAmountUnknown">El pagament s\'ha retornat a {0} perquè {1} ha eliminat el missatge</string>
+    <string name="SuggestedOfferRefundByAdminAmountUnknown">El pagament s\'ha reemborsat a {0} perquè {1} ha eliminat el missatge</string>
     <string name="SuggestedOfferRefundByUserAmountUnknown">{1} no rebrà el pagament perquè {0} ha sol·licitat un reemborsament</string>
 
     <string name="SuggestedOfferCompleteAmountF">{0} ha rebut {1} &#11088;&#65039; per publicar el missatge</string>
@@ -12664,6 +12102,7 @@
     <string name="GiftsCollectionMenuDeleteCollectionAsk">Segur que voleu eliminar la col·lecció **{0}**?</string>
     <string name="GiftsCollectionAddToCollection">Afegeix a una col·lecció</string>
     <string name="GiftsCollectionNewCollection">Col·lecció nova</string>
+    
     <string name="GiftsCollectionAddCollection">Afegeix una col·lecció</string>
     <string name="GiftAddedToCollectionX">El regal s\'ha afegit a la col·lecció **{0}**.</string>
     <string name="GiftRemovedFromCollectionX">El regal s\'ha eliminat de la col·lecció **{0}**.</string>
@@ -12733,6 +12172,10 @@
     <string name="StarRatingLevelNegativeOther">Una puntuació negativa indica que els pagaments de **{0}** no són fiables.</string>
 
     <string name="Gift2LimitedPremium">prèmium</string>
+    
+    
+    
+    
     <string name="Gift2PremiumTitle">Regal prèmium</string>
     <string name="Gift2PremiumSubtitle">Subscriviu-vos al **Telegram Premium** per a enviar aquests regals i desblocar més funcionalitats.</string>
     <string name="Gift2PremiumSubtitleMany_one">Subscriviu-vos al **Telegram Premium** per a enviar fins a **{0}** d\'aquests regals i desblocar més funcionalitats.</string>
@@ -12798,6 +12241,7 @@
     <string name="Gift2PrepayUpgradeTitle">Feu-lo únic</string>
     <string name="StarsGiftUpgradeCompleted">S\'ha enviat la millora</string>
     <string name="StarsGiftUpgradeCompletedText">{0} ara pot millorar el regal de franc.</string>
+    <string name="StarsGiftUpgradeCompletedMoreButton">Regala\'n més</string>
     <string name="ActionPrepaidGiftInbound">un1 ha enviat una millora que val **un2** per al vostre regal</string>
     <string name="ActionPrepaidGiftOutbound">Heu enviat una millora que val **un2** per al regal de **un1**</string>
 
@@ -12817,6 +12261,7 @@
     <string name="GiftValueMinPriceInfo">**{0}** és el preu mínim per als regals de **{1}** que apareixen al Telegram i Fragment.</string>
     <string name="GiftValueOnSaleFragment">a la venda al Fragment &gt;</string>
     <string name="GiftValueOnSaleTelegram">a la venda al Telegram &gt;</string>
+    
 
     <string name="BotCantJoinGroups">Aquest bot no pot unir-se a grups.</string>
 
@@ -12831,91 +12276,7 @@
 
   <!-- new from translations.telegram.org -->
 
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="MessageContainsReactionsPacks_one">S\'han usat com a reaccions emojis d\'**{0} paquet**.</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
 
     <string name="GroupJoinLinkText2One">**{0}** ja s\'ha unit al grup.</string>
     <string name="GroupJoinLinkText2Two">**{0}** i **{1}** ja s\'han unit al grup.</string>
@@ -12987,6 +12348,8 @@
     <string name="DateYear">Any</string>
     <string name="PrivacyBirthdaySetDone">S\'ha afegit la data de naixement.</string>
     <string name="PrivacyBirthdaySetDoneInfo">Podeu canviar la data a la Configuració.</string>
+    
+    
 
     <string name="UserColorApply">Aplica l\'estil</string>
     <string name="UserColorApplyCollectible">Posa\'m el col·leccionable</string>
@@ -13077,7 +12440,7 @@
     <string name="PasskeyTopInfo">Gestioneu les vostres Passkey, emmagatzemades de manera segura al servei al núvol que trieu.</string>
     <string name="PasskeyCreatedOn">Creada el dia {0}</string>
     <string name="PasskeyLastUsedOn">Últim ús: {0}</string>
-    <string name="PasskeyAdd">Afegeix una Passkey</string>
+    <string name="PasskeyAdd">Crea una Passkey</string>
     <string name="PasskeyInfo">La vostra Passkey s\'emmagatzema de manera segura al gestor de contrasenyes. **Més informació &gt;**</string>
     <string name="PasskeyFeatureTitle">Protegiu el vostre compte</string>
     <string name="PasskeyFeatureSubtitle">Inicieu la sessió de manera segura i manteniu el vostre compte protegit.</string>
@@ -13109,6 +12472,7 @@
     <string name="InviteRestrictedUsers2_other">**{0} usuaris** només es poden convidar amb un enllaç, però no teniu permís per a compartir invitacions al grup.</string>
 
     <string name="UseSystemAccentColor">Usa el color d\'èmfasi del sistema</string>
+    <string name="UseSystemAccentColorInfo">El tema s\'actualitza de manera automàtica en canviar el color d\'èmfasi en la configuració del&#160;Windows.</string>
     <string name="AccountSettings">Compte</string>
 
     <string name="LoginWithPasskey">Inici de sessió amb Passkey</string>
@@ -13161,9 +12525,9 @@
     <string name="GiftOfferTransferInfoTextSellStars">Voleu vendre **{2}** a **{1}** per **{0} estrelles**?\n\nRebreu **{3} estrelles** després de les comissions.</string>
     <string name="GiftOfferTransferInfoTextSellTON">Voleu vendre **{2}** a **{1}** per **{0} Grams**?\n\nRebreu **{3} Grams** després de les comissions.</string>
     <string name="GiftOfferOfferedTextStarsOut">Vau oferir **{0}** **{1} estrelles** pel seu regal **{2}**.</string>
-    <string name="GiftOfferOfferedTextTONOut">Heu oferit **{1} Grams** a **{0}** per **{2}**.</string>
+    <string name="GiftOfferOfferedTextTONOut">Heu ofert **{1} Grams** a **{0}** per **{2}**.</string>
     <string name="GiftOfferOfferedTextStars">**{0}** us ha ofert **{1} estrelles** pel vostre regal **{2}**.</string>
-    <string name="GiftOfferOfferedTextTON">**{0}** us ha oferit **{1} Grams** per **{2}**.</string>
+    <string name="GiftOfferOfferedTextTON">**{0}** us ha ofert **{1} Grams** per **{2}**.</string>
     <string name="GiftOfferSentTitle">S\'ha enviat l\'oferta</string>
     <string name="GiftOfferSentText">Heu enviat una oferta per **{0}** a **{1}**.</string>
     <string name="GiftOfferOfferedTextStarsRejectedOut">Heu rebutjat l\'oferta de **{0}** per a comprar el vostre **{2}** per **{1} estrelles**.</string>
@@ -13174,14 +12538,6 @@
     <string name="ShortMinutesAgo_other">{0} m</string>
     <string name="ShortHoursAgo_one">{0} h</string>
     <string name="ShortHoursAgo_other">{0} h</string>
-    
-    
-    
-    
-    
-    
-    
-    
 
     <string name="CocoonFeature1Text">Cap tercer pot accedir a cap dada, com ara traduccions, a dins del **@cocoon**.</string>
     <string name="CocoonFeature1TextLink">https://t.me/cocoon</string>
@@ -13235,21 +12591,34 @@
     <string name="ProxyBottomSheetCheckWarning">Atenció</string>
     <string name="ProxyBottomSheetCheckWarningText">Això exposarà la vostra adreça IP a l\'administrador del servidor.</string>
     <string name="ProxyBottomSheetChecking">S\'està comprovant</string>
+    <string name="ProxyNotTested">No s\'ha provat</string>
     <string name="Proceed">Continua</string>
 
     <string name="BotAuthAllowMessages">Permet els missatges</string>
     <string name="BotAuthAllowMessagesInfo">Això permetrà a {0} enviar-vos missatges.</string>
+    <string name="BotAuthAppSubtitle">L\'aplicació rebrà el vostre **nom**,\n**nom d\'usuari** i **foto de perfil**.</string>
     <string name="BotAuthBasedOnIP">Basada en la IP ({0})</string>
     <string name="BotAuthBotSubtitle">El bot rebrà el vostre **nom**,\n**nom d\'usuari** i **foto de perfil**.</string>
     <string name="BotAuthInfo">Aquest intent d\'inici de sessió prové del dispositiu de sobre.</string>
+    <string name="BotAuthLoggedInFail">Proveu d\'iniciar sessió de nou a **{0}**.</string>
+    <string name="BotAuthLoggedInFailNoDomain">L\'enllaç ha caducat.</string>
+    <string name="BotAuthLoggedInFailTitle">Ha fallat l\'inici de sessió</string>
     <string name="BotAuthLoggedInSuccess">Heu iniciat la sessió en **{0}**.</string>
+    <string name="BotAuthLoggedInSuccessTitle">Inici de sessió correcte</string>
+    <string name="BotAuthLoggedInSuccessWithoutPhoneNumber">Heu iniciat la sessió a **{0}**, però no heu donat accés al vostre número.</string>
     <string name="BotAuthLogin">Inicia la sessió</string>
+    <string name="BotAuthLoginRequestFrom">Sol·licitud d\'inici de sessió des de: **{0}**</string>
+    <string name="BotAuthNotification">Sol·licitud d\'inici de sessió per a {0}, des de: {1}</string>
+    <string name="BotAuthNotificationTitle">Sol·licitud d\'inici de sessió</string>
     <string name="BotAuthPhoneNumber">Número de telèfon</string>
     <string name="BotAuthPhoneNumberAccept">Permet</string>
     <string name="BotAuthPhoneNumberDeny">Denega</string>
     <string name="BotAuthPhoneNumberText">**{0}** vol accedir al número de telèfon **{1}**.\n\nHo voleu permetre?</string>
+    <string name="BotAuthSelectCode">Toqueu el codi que es mostra\na la pantalla d\'inici de sessió</string>
+    <string name="BotAuthSelectEmoji">Toqueu l\'emoji que es mostra\na la pantalla d\'inici de sessió</string>
     <string name="BotAuthSiteSubtitle">El web rebrà el vostre **nom**,\n**nom d\'usuari** i **foto de perfil**.</string>
     <string name="BotAuthTitle">Inicieu la sessió en **{0}**</string>
+    <string name="UnverifiedApp">Aplicació no verificada</string>
 
     <string name="GiftRarityEpic">èpic</string>
     <string name="GiftRarityLegendary">llegendari</string>
@@ -13273,6 +12642,13 @@
     <string name="GiftCraftButtonEmpty">Toqueu + per a afegir el primer regal</string>
     <string name="GiftCraftButtonFailed">Fabriqueu-ne un altre</string>
     <string name="GiftCraftSuccessChance">**{0}** de probabilitat d\'èxit</string>
+    <string name="GiftCraftLaterTitle">Proveu més tard</string>
+    <string name="GiftCraftLaterText">Podreu fabricar aquest regal en {0}.</string>
+    <string name="GiftCraftUnavailableTitle">Fabricació no disponible</string>
+    <string name="GiftCraftUnavailableText">Aquests regals encara no es poden fabricar.</string>
+    <string name="GiftCraftUnavailableTextTime">El regal es podrà fabricar el dia **{0}**.</string>
+    <string name="GiftCraftCantChooseFirstTitle">No pot ser el primer</string>
+    <string name="GiftCraftCantChooseFirst">El regal no es pot usar com a primer en la fabricació perquè s\'ha enregistrat en la cadena de blocs.</string>
 
     <string name="DisableSharing">Desactiva compartir</string>
     <string name="DisableSharingInfoButton">Desactiva-ho</string>
@@ -13303,9 +12679,9 @@
     <string name="InDay">en un dia</string>
     <string name="InDays_one">en {0} dia</string>
     <string name="InDays_other">en {0} dies</string>
-    <string name="InHour">en una hora</string>
-    <string name="InHours_one">en {0} hora</string>
-    <string name="InHours_other">en {0} hores</string>
+    <string name="InHour">d\'aquí a una hora</string>
+    <string name="InHours_one">d\'aquí a {0} hora</string>
+    <string name="InHours_other">d\'aquí a {0} hores</string>
     <string name="InMinute">en un minut</string>
     <string name="InMinutes_one">en {0} minut</string>
     <string name="InMinutes_other">en {0} minuts</string>
@@ -13317,7 +12693,7 @@
     <string name="ReportReactionAndBan">Bandeja i denuncia</string>
     <string name="ReportReaction">Denuncia la reacció</string>
     <string name="ReportAlertReaction">Segur que voleu denunciar les reaccions d\'aquest usuari?</string>
-    <string name="ReportChatSent">S\'ha denunciat</string>
+    <string name="ReportChatSent">S\'ha denunciat.</string>
     <string name="DeleteReactionMenu">Elimina la reacció</string>
     <string name="DeleteAlertReaction">Segur que voleu eliminar la reacció d\'aquest usuari?</string>
     <string name="DeleteReaction">Elimina la reacció</string>
@@ -13397,86 +12773,6 @@
 
   <!-- new from translations.telegram.org -->
 
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
 
     <string name="AIEditor">Editor IA</string>
     <string name="AIEditorHint">Reescriviu, traduïu i corregiu el text amb la IA.</string>
@@ -13497,6 +12793,9 @@
     <string name="AIEditorResult">Resultat</string>
     <string name="AIEditorToneNeutral">Neutre</string>
     <string name="AIEditorEmojify">Emojifica</string>
+    
+    
+    
     <string name="AIEditorStyleText">Afegiu aquest estil per a reescriure\nels vostres missatges a l\'instant.</string>
     <string name="AIEditorBefore">Abans</string>
     <string name="AIEditorAfter">Després</string>
@@ -13524,6 +12823,19 @@
     <string name="PollAddingActionOther">un1 ha afegit «{0}» a l\'enquesta</string>
     <string name="PollRemovedActionYou">Heu eliminat «{0}» de l\'enquesta</string>
     <string name="PollRemovedActionOther">un1 ha eliminat «{0}» de l\'enquesta</string>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     <string name="PollItemQuote">Respon a l\'opció</string>
     <string name="PollMenuTabOption">Opció</string>
     <string name="Unvote">Retira el vot</string>
@@ -13548,7 +12860,19 @@
     <string name="CreateManagedBotLimitTitle">S\'ha assolit el límit de bots</string>
     <string name="CreateManagedBotLimitTextTime">Podreu crear un altre bot d\'aquí a {0}.</string>
     <string name="CreateManagedBotLimitTextPremium">Subscriviu-vos al **Premium** per a crear fins a {0} bots, o elimineu algun dels {0} que teniu via @BotFather</string>
-    <string name="CreateManagedBotLimitText">Podeu crear fins a {0} bots, elimineu-ne algun mitjançant el @BotFather</string>
+    <string name="CreateManagedBotLimitText">Podeu crear fins a {0} bots, o elimineu-ne algun mitjançant el @BotFather</string>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
 
     <string name="AudioSearchLocal">Música local</string>
     <string name="AudioSearchChats">Música compartida</string>
@@ -13590,11 +12914,1285 @@
     <string name="PollV2PollDurationOptionCustom">Personalitzat</string>
     <string name="PollV2HideResults">Amaga els resultats</string>
     <string name="PollV2HideResultsInfo">En activar-ho, els resultats no seran visibles fins que no finalitzi l\'enquesta.</string>
+    <string name="PollEndsIn">acaba d\'aquí a {0}</string>
+    <string name="PollResultsIn">resultats d\'aquí a {0}</string>
+    <string name="PollResultsWillLater">Els resultats apareixeran en acabar l\'enquesta</string>
+    <string name="PollViewBack">&lt; Vota</string>
+    <string name="PollViewVotesAsAdmin_one">{0} vot &gt;</string>
+    <string name="PollViewVotesAsAdmin_other">{0} vots &gt;</string>
+    <string name="PollViewVotesX">Mostra els vots ({0})</string>
 
     <string name="UserRestrictionsSendReactions">Enviar reaccions</string>
     <string name="EventLogRestrictedSendReactions">Enviar reaccions</string>
     <string name="SharedPollTab">Enquestes</string>
     <string name="ProfilePollsCount_one">{0} enquesta</string>
     <string name="ProfilePollsCount_other">{0} enquestes</string>
+    
+    <string name="EditAccountInfoHeader">La vostra informació</string>
+    <string name="EditProfileHours">Canvia l\'horari d\'obertura</string>
+    <string name="EditProfileLocation">Canvia la ubicació</string>
+    <string name="EditProfileChatAutomation">Automatització del xat</string>
+    <string name="EditProfileChatAutomationInfo">Afegiu un bot que respongui als missatges de la vostra part.</string>
+
+    <string name="GuardBotJoinRequestApproved">S\'ha aprovat la sol·licitud d\'unir-vos al **{0}**</string>
+    <string name="GuardBotJoinRequestDeclined">S\'ha rebutjat la sol·licitud d\'unir-vos al **{0}**</string>
+    <string name="GuardBotJoinRequestQueued">La sol·licitud d\'unir-vos al **{0}** s\'ha enviat a l\'administració</string>
+
+    <string name="ChannelSettingsJoinRequestInfo2">Cal que l\'administració aprovi els usuaris que vulguin unir-se al canal.</string>
+    <string name="ChannelSettingsJoinRequestInfoManagedBy">Cal que l\'administració aprovi els usuaris que vulguin unir-se al canal. Gestionat pel **{0}**</string>
+    <string name="GroupPrivateSettingsJoinRequestInfo2">Cal que l\'administració aprovi els usuaris que vulguin unir-se al grup.</string>
+    <string name="GroupPrivateSettingsJoinRequestInfoManagedBy">Cal que l\'administració aprovi els usuaris que vulguin unir-se al canal. Gestionat pel **{0}**</string>
+    <string name="GroupPublicSettingsJoinRequestInfo2">Cal que l\'administració aprovi els usuaris que vulguin enviar missatges al grup.</string>
+    <string name="GroupPublicSettingsJoinRequestInfoManagedBy">Cal que l\'administració aprovi els usuaris que vulguin enviar missatges al grup. Gestionat pel **{0}**</string>
+    <string name="EditAdminProcessJoinRequests">Processar les sol·licituds d\'unió</string>
+    <string name="EditAdminProcessJoinRequestsInfo">Permet que el bot aprovi membres nous amb la seva pròpia interfície, com ara captchas.</string>
+    <string name="ApproveNewMembersApplyToLinksApply">Aplica</string>
+    <string name="ApproveNewMembersApplyToLinksDontApply">No apliquis</string>
+    <string name="ApproveNewMembersApplyToLinksTitle">Apliqueu-ho a tots els enllaços</string>
+    <string name="ApproveNewMembersDisableForLinksChannel_one">Voleu desactivar **Aprova els membres nous** per a **l\'enllaç existent** en aquest canal?</string>
+    <string name="ApproveNewMembersDisableForLinksChannel_other">Voleu desactivar **Aprova els membres nous** per als **{0} enllaços existents** en aquest canal?</string>
+    <string name="ApproveNewMembersDisableForLinks_one">Voleu desactivar **Aprova els membres nous** per a **l\'enllaç existent** en aquest grup?</string>
+    <string name="ApproveNewMembersDisableForLinks_other">Voleu desactivar **Aprova els membres nous** per als **{0} enllaços existents** en aquest grup?</string>
+    <string name="ApproveNewMembersEnableForLinksChannel_one">Voleu activar **Aprova els membres nous** per a **l\'enllaç existent** en aquest canal?</string>
+    <string name="ApproveNewMembersEnableForLinksChannel_other">Voleu activar **Aprova els membres nous** per als **{0} enllaços existents** en aquest canal?</string>
+    <string name="ApproveNewMembersEnableForLinks_one">Voleu activar **Aprova els membres nous** per a **l\'enllaç existent** en aquest grup?</string>
+    <string name="ApproveNewMembersEnableForLinks_other">Voleu activar **Aprova els membres nous** per als **{0} enllaços existents** en aquest grup?</string>
+
+    <string name="EphemeralMessageVisibleToYou">Ningú més el pot veure</string>
+    <string name="EphemeralMessageVisibleToOther">Només visible per a {0}</string>
+    <string name="EphemeralWelcomeMessageMenuHint">Ningú més pot veure aquesta versió del missatge.</string>
+    <string name="EphemeralMessageMenuHint">Ningú més pot veure aquest missatge. Desapareixerà en tornar a iniciar la sessió.</string>
+
+    <string name="AttachArticle">Article</string>
+    <string name="ArticleEditor">Editor enriquit</string>
+    <string name="ArticleHeading1">Capçalera 1</string>
+    <string name="ArticleHeading2">Capçalera 2</string>
+    <string name="ArticleHeading3">Capçalera 3</string>
+    <string name="ArticleHeading4">Capçalera 4</string>
+    <string name="ArticleHeading5">Capçalera 5</string>
+    <string name="ArticleHeading6">Capçalera 6</string>
+    <string name="ArticleHeading">Capçalera</string>
+    <string name="ArticleText">Text</string>
+    <string name="ArticleQuote">Cita</string>
+    <string name="ArticlePullquote">Cita destacada</string>
+    <string name="ArticleCode">Codi</string>
+    <string name="ArticleFooter">Peu de pàgina</string>
+    <string name="ArticleNone">Cap</string>
+    <string name="ArticleToggleBlock">Commuta el bloc</string>
+    <string name="ArticleIndent">Sagnat &gt;</string>
+    <string name="ArticleOutdent">&lt;&#160;Sagnat</string>
+    <string name="ArticleListBulletedList">Llista amb pics</string>
+    <string name="ArticleListNumberedList">Llista numerada</string>
+    <string name="ArticleListChecklist">Llista de comprovació</string>
+    <string name="ArticleListBulleted">Amb pics</string>
+    <string name="ArticleListNumbered">Numerada</string>
+    <string name="ArticleListTodo">Llista de comprovació</string>
+    <string name="ArticleSaveDraftTitle">Voleu desar l\'esborrany?</string>
+    <string name="ArticleDeleteDraft">Elimina l\'esborrany</string>
+    <string name="ArticleDeleteDraftTitle">Voleu eliminar l\'esborrany?</string>
+    <string name="ArticleDeleteDraftMessage">Perdreu el que heu escrit.</string>
+    <string name="ArticleSaveDraftMessage">Podeu desar el text en un esborrany abans de tancar-ho.</string>
+    <string name="ArticleHintTitle">Títol</string>
+    <string name="ArticleHintDetailsTitle">Títol</string>
+    <string name="ArticleHintAuthor">Autor</string>
+    <string name="ArticleHintLanguage">Llengua</string>
+    <string name="ArticleCodeLanguageInfo">Trieu el llenguatge del codi que s\'ha ressaltat, o escriviu-ne un altre. Deixeu-ho buit per a text pla.</string>
+    <string name="ArticleHintCode">Escriviu codi...</string>
+    <string name="ArticleHintText">Escriviu alguna cosa...</string>
+    <string name="ArticleConversionTitle">Elimineu el format</string>
+    <string name="ArticleConversionText">El missatge utilitza format enriquit, que requereix el **Telegram Premium**.</string>
+    <string name="ArticleConversionSubscribe">Subscriviu-vos al Premium</string>
+    <string name="ArticleConversionSendPlain">Envia sense format</string>
+    <string name="ArticleHintQuote">Introduïu una cita</string>
+    <string name="ArticleLatexEquation">Equació LaTeX</string>
+    <string name="ArticleLatexError">Error</string>
+    <string name="ArticleCommandList">Llista</string>
+    <string name="ArticleCommandOrderedList">Llista numerada</string>
+    <string name="ArticleCommandToggle">Commuta</string>
+    <string name="ArticleCommandTable">Taula</string>
+    <string name="ArticleCommandMath">Fórmula</string>
+    <string name="ArticleCommandDivider">Divisor</string>
+    <string name="ArticleCommandImage">Imatge</string>
+    <string name="ArticleCommandVideo">Vídeo</string>
+    <string name="ArticleCommandAudio">Àudio</string>
+    <string name="ArticleCommandMap">Mapa</string>
+    <string name="ArticleAlignment">Alineació</string>
+    <string name="ArticleAlignLeft">A l\'esquerra</string>
+    <string name="ArticleAlignCenter">Al centre</string>
+    <string name="ArticleAlignRight">A la dreta</string>
+    <string name="ArticleAlignTop">A sobre</string>
+    <string name="ArticleAlignMiddle">Al mig</string>
+    <string name="ArticleAlignBottom">A sota</string>
+    <string name="ArticleRemoveHighlight">Elimina el ressaltat</string>
+    <string name="ArticleHighlightCell">Ressalta la cel·la</string>
+    <string name="ArticleHighlightColumn">Ressalta la columna</string>
+    <string name="ArticleHighlightRow">Ressalta la fila</string>
+    <string name="ArticleMergeCells">Fusiona les cel·les</string>
+    <string name="ArticleSplitCells">Divideix les cel·les</string>
+    <string name="ArticleInsertLeft">Insereix a l\'esquerra</string>
+    <string name="ArticleInsertRight">Insereix a la dreta</string>
+    <string name="ArticleInsertAbove">Insereix a sobre</string>
+    <string name="ArticleInsertBelow">Insereix a sota</string>
+    <string name="ArticleDeleteColumn">Elimina la columna</string>
+    <string name="ArticleDeleteRow">Elimina la fila</string>
+    <string name="ArticleDeleteTable">Elimina la taula</string>
+    <string name="ArticleTableTitleHint">Afegiu un títol</string>
+    <string name="ArticleTableBordered">Amb vores</string>
+    <string name="ArticleTableStriped">Files alternes</string>
+    <string name="ArticleTableCompact">Compacta</string>
+    <string name="ArticleLimitMedia">Un missatge pot tenir fins a {0} fitxers.</string>
+    <string name="ArticleLimitLength">Un missatge pot tenir fins a {0} caràcters.</string>
+    <string name="ArticleLimitBlocks">Un missatge pot tenir fins a {0} blocs.</string>
+    <string name="ArticleLimitDepth">Els blocs es poden imbricar fins a {0} nivells.</string>
+    <string name="ArticleLimitTableColumns">Una taula pot tenir fins a {0} columnes.</string>
+    <string name="RichEditorButtonText">Text del botó</string>
+    <string name="RichEditorButtonURL">URL del botó</string>
+    <string name="RichEditorButtonCopyText">Text per copiar</string>
+    <string name="RichEditorButton">Botó</string>
+    <string name="RichEditorAddButton">Afegeix un botó</string>
+    <string name="RichEditorEditButton">Editeu el botó</string>
+    <string name="RichEditorButtonSeparateLine">Filera de botons</string>
+    <string name="RichEditorButtonDefault">Normal</string>
+    <string name="RichEditorButtonActive">Blau</string>
+    <string name="RichEditorButtonAccept">Verd</string>
+    <string name="RichEditorButtonDecline">Vermell</string>
+    <string name="RichEditorButtonMention">Menciona</string>
+    <string name="RichEditorChooseUser">Trieu un usuari</string>
+    <string name="RichEditorChangeList">Canvia la llista</string>
+    <string name="RichEditorMarked">Ressaltat</string>
+    <string name="RichEditorInsert">Insereix</string>
+    <string name="RichEditorInsertFormula">Inseriu una equació</string>
+    <string name="RichEditorEditFormula">Editeu l\'equació</string>
+    <string name="RichEditorFormulaSource">LaTeX</string>
+    <string name="RichEditorFormulaResult">Resultat</string>
+    <string name="RichEditorFormulaSeparateLine">Equació en línia separada</string>
+    <string name="StoriesCollage">Fes una composició</string>
+    <string name="CommunityUngroupChatsButton">Desagrupa</string>
+    <string name="ChatLink">Enllaç</string>
+    <string name="ArticleAICreate">Creeu amb IA</string>
+    <string name="ArticleAIPrompt">Escriviu una indicació…</string>
+    <string name="ArticleAIGenerate">Genera</string>
+    <string name="ArticleAIAddToPage">Afegeix a la pàgina</string>
+    <string name="PremiumPreviewRichEditor">Eines de format</string>
+    <string name="PremiumPreviewRichEditorDescription">Afegiu capçaleres, taules, fitxers integrats i contingut d\'IA als missatges.</string>
+    <string name="WelcomeMessage">Missatge de benvinguda</string>
+    <string name="WelcomeMessageEmptySubtitle">Saludeu de manera automàtica\nels membres nous en unir-s\'hi.</string>
+    <string name="WelcomeMessageEmptyTitle">Creeu un missatge\nde benvinguda</string>
+    <string name="WelcomeMessageEnter">Afegiu un missatge</string>
+    
+    <string name="WelcomeMessageHint2">Feu clic per a eliminar-lo</string>
+    <string name="WelcomeMessageOff">No</string>
+    <string name="WelcomeMessagesLimit_one">S\'ha assolit el límit d\'**{0}** missatge.</string>
+    <string name="WelcomeMessagesLimit_other">S\'ha assolit el límit de **{0}** missatges.</string>
+    <string name="WelcomeMessageRevert">Reverteix</string>
+    <string name="WelcomeMessageRevertInfo">restableix el missatge a\nla versió original</string>
+    <string name="EditAdminUserManageWelcomeMessages">Gestionar els missatges de benvinguda</string>
+    <string name="EventLogPromotedManageWelcomeMessages">Gestionar els missatges de benvinguda</string>
+    <string name="ActionJoinedFromCommunityUser">un2 s\'ha unit al grup via la comunitat un1</string>
+    <string name="ActionJoinedFromCommunityYou">Us heu unit al grup via la comunitat un1</string>
+    <string name="ActionJoinedFromCommunityYouChannel">Us heu unit al canal via la comunitat un1</string>
+    <string name="CommunityServiceMessageGroupAdded">**{0}** ha afegit el grup a la comunitat **{1}**.</string>
+    <string name="CommunityServiceMessageGroupYouAdded">**Heu** afegit el grup a la comunitat **{0}**.</string>
+    <string name="CommunityServiceMessageGroupAddedUnknown">S\'ha afegit el grup a la comunitat **{0}**.</string>
+    <string name="CommunityServiceMessageGroupRemoved">**{0}** ha eliminat el grup de la comunitat</string>
+    <string name="CommunityServiceMessageGroupYouRemoved">**Heu** eliminat el grup de la comunitat</string>
+    <string name="CommunityServiceMessageGroupRemovedUnknown">S\'ha eliminat el grup de la comunitat</string>
+
+    <string name="CommunityServiceMessageChannelAdded">**{1}** ha afegit el canal a la comunitat **{0}**.</string>
+    <string name="CommunityServiceMessageChannelYouAdded">**Heu** afegit el canal a la comunitat **{0}**.</string>
+    <string name="CommunityServiceMessageChannelAddedUnknown">El canal s\'ha afegit a la comunitat **{0}**.</string>
+    <string name="CommunityServiceMessageChannelRemoved">**{0}** ha eliminat el canal de la comunitat</string>
+    <string name="CommunityServiceMessageChannelYouRemoved">**Heu** eliminat el canal de la comunitat</string>
+    <string name="CommunityServiceMessageChannelRemovedUnknown">S\'ha eliminat el canal de la comunitat</string>
+
+    <string name="CommunityServiceMessageBotAdded">**{1}** ha afegit el bot a la comunitat **{0}**.</string>
+    <string name="CommunityServiceMessageBotYouAdded">**Heu** afegit el bot a la comunitat **{0}**.</string>
+    <string name="CommunityServiceMessageBotAddedUnknown">S\'ha afegit el bot a la comunitat **{0}**.</string>
+    <string name="CommunityServiceMessageBotRemoved">**{0}** ha eliminat el bot de la comunitat</string>
+    <string name="CommunityServiceMessageBotYouRemoved">**Heu** eliminat el bot de la comunitat</string>
+    <string name="CommunityServiceMessageBotRemovedUnknown">S\'ha eliminat el bot de la comunitat</string>
+
+    <string name="UnsupportedBlockMessage">Actualitzeu el Telegram per a veure aquesta part del missatge</string>
+    <string name="UnsupportedBlockTitle">Bloc no compatible</string>
+    <string name="UnsupportedMessageMessage">Actualitzeu el Telegram per a veure el missatge</string>
+    <string name="UnsupportedMessageTitle">Missatge no compatible</string>
+
+
+  <!-- new from translations.telegram.org -->
+
+
+    <string name="FilterChatAddedToExisting">**{0}** afegit a **{1}**.</string>
+    <string name="FilterChatRemovedFrom">**{0}** eliminat de **{1}**.</string>
+    <string name="FilterUserAddedToExisting">**{0}** afegit a **{1}**.</string>
+    <string name="FilterUserRemovedFrom">**{0}** eliminat de **{1}**.</string>
+    <string name="PasscodeWindowsHello">El Telegram vol desblocar-se amb el Windows Hello.</string>
+
+    <string name="AccDescrForwardOptions">Més opcions de reenviament</string>
+    <string name="AccDescrQuizCorrectAnswer">Resposta correcta</string>
+    <string name="AccDescrQuizIncorrectAnswer">Resposta incorrecta</string>
+
+    <string name="TerminateWebSessionsTitle">Desconnecta els llocs web</string>
+    <string name="TerminateWebSessionTitle">Desconnecta el lloc web</string>
+    <string name="TerminateWebSessionText">Segur que voleu desconnectar {0}?</string>
+    <string name="Disconnect">Desconnecta</string>
+    <string name="AreYouSureClearDraftsTitle">Elimina els esborranys del núvol</string>
+    <string name="AreYouSureSessionsTitle">Tanca les sessions</string>
+    <string name="PremiumPreviewAIEditor">Eines d\'IA</string>
+    <string name="PremiumPreviewAIEditorDescription">Transformeu els missatges i xats sencers amb la vostra llengua i estil preferits.</string>
+    <string name="PremiumPreviewSharingDisable">Desactiveu poder compartir</string>
+    <string name="PremiumPreviewSharingDisableDescription">Feu que no es pugui reenviar, desar ni copiar contingut en xats individuals.</string>
+
+    <string name="StarsTransactionAds">Anuncis</string>
+    <string name="StarsTransactionPostsSearch">Cerca de publicacions</string>
+    <string name="StarsTransactionSuggestedPost">Publicació suggerida</string>
+    <string name="StarsTransactionLiveStoryMessageFee">Tarifa per comentari a un directe</string>
+    <string name="StarsTransactionLiveStoryReactionFee">Tarifa per reacció a un directe</string>
+    <string name="StarsTransactionMessageFeeInfo">Rebreu un **{0}** del preu que cobreu per cada missatge rebut.</string>
+    <string name="StarsTransactionFullPrice">Preu total</string>
+    <string name="StarTransactionCommission">{0} de comissió</string>
+    <string name="StarSubscriptionTo">A</string>
+    <string name="AppStore">App Store</string>
+    <string name="PlayMarket">Google Play</string>
+
+    <string name="Gift2TransactionUpgraded">Millora de col·leccionable</string>
+    <string name="Gift2TransactionRefundedUpgrade">Millora de regal reemborsada</string>
+    <string name="Gift2TransactionPrepaidUpgrade">Millora de regal</string>
+    <string name="Gift2TransactionAuctionBid">Oferta de subhasta</string>
+    <string name="Gift2TransactionRefundedAuctionBid">Oferta reemborsada</string>
+    <string name="Gift2TransactionRemovedDescription">S\'ha eliminat la descripció</string>
+    <string name="StarGiftTransactionGiftOffer">Oferta de regal</string>
+    <string name="StarGiftTransactionGiftOfferRefund">Oferta de regal reemborsada</string>
+
+    <string name="Gift2Gift">Regal</string>
+
+    <string name="StarGiftReason">Motiu</string>
+    <string name="StarGiftReasonUpgrade">S\'ha millorat el regal</string>
+    <string name="StarGiftReasonSale">Venda de regal</string>
+    <string name="StarGiftReasonPurchase">Compra de regal</string>
+    <string name="StarGiftReasonOffer">Oferta de regal</string>
+    <string name="StarGiftReasonOfferRefund">Reemborsament d\'oferta de regal</string>
+    <string name="StarGiftReasonRemovedDescription">S\'ha eliminat la descripció</string>
+    <string name="StarGiftReasonTransfer">Regal transferit</string>
+    <string name="StarGiftUpgradeGiftFrom">Regal de</string>
+
+    <string name="StarAffiliateReason">Motiu</string>
+    <string name="StarAffiliateReasonProgram">Programa d\'afiliació</string>
+    <string name="StarAffiliate">Afiliat</string>
+    <string name="StarAffiliateCommission">Comissió</string>
+
+    <string name="StarGiveawayPrizeFrom">De</string>
+    <string name="StarGiveawayReason">Motiu</string>
+    <string name="StarGiveawayReasonLink">Sorteig</string>
+
+    <string name="MyTON">Els meus Grams</string>
+    <string name="TONBalanceTitle">Saldo de Grams</string>
+    <string name="TONBalanceText">Useu Grams per a comprar regals i suggerir publicacions als canals.</string>
+    <string name="YourTonBalance">el meu saldo</string>
+    <string name="TopUpViaFragment">Recarrega mitjançant Fragment</string>
+    <string name="TopUpViaFragmentLink">https://fragment.com/ads/topup</string>
+    <string name="TopUpViaFragmentInfo">Podeu recarregar Grams mitjançant Fragment.</string>
+    
+    
+    <string name="StarsTransactionTONFromFragment">Fragment</string>
+    <string name="StarsTransactionTONDate">Data de la transacció en Grams</string>
+    <string name="StarsTransactionViewInBlockchainExplorer">Mostra a l\'Explorer</string>
+    
+    <string name="LocalMiscellaneousCache">Miscel·lània</string>
+
+    <string name="StickerOrEmojiSearchResult">Resultats de la cerca</string>
+    <string name="StickerOrEmojiGlobalSearchResult">Resultat de la cerca global</string>
+    <string name="NoStickersFound">No s\'ha trobat cap adhesiu</string>
+    <string name="NoEmojiFound">No s\'ha trobat cap emoji</string>
+
+    <string name="ShortcutsTitle">Dreceres de teclat</string>
+    <string name="ShortcutsCategoryApp">Aplicació</string>
+    <string name="ShortcutsCategoryChats">Xats</string>
+    <string name="ShortcutsCategoryFolders">Carpetes</string>
+    <string name="ShortcutsCategoryCalls">Trucades</string>
+    <string name="ShortcutsEditHint">Enregistrament</string>
+    <string name="ShortcutsUnbound">Per definir</string>
+    <string name="ShortcutsSearchHint">Cerca dreceres</string>
+    <string name="ShortcutsSearchEmpty">No s\'ha trobat cap drecera</string>
+    <string name="ShortcutsResults_one">{0} drecera</string>
+    <string name="ShortcutsResults_other">{0} dreceres</string>
+    <string name="ShortcutsRemove">Elimina</string>
+    <string name="ShortcutsRestoreDefault">Restableix el predefinit</string>
+    <string name="ShortcutsRestoreAll">Restableix-ho tot</string>
+    <string name="ShortcutsExport">Exporta les dreceres…</string>
+    <string name="ShortcutsImport">Importa les dreceres…</string>
+    <string name="ShortcutsImportInvalid">Aquest fitxer no conté dreceres.</string>
+    <string name="ShortcutsImported_one">{0} drecera importada</string>
+    <string name="ShortcutsImported_other">{0} dreceres importades</string>
+    <string name="ShortcutsImportIgnored_one">{0} entrada ignorada</string>
+    <string name="ShortcutsImportIgnored_other">{0} entrades ignorades</string>
+    <string name="ShortcutsRestoreAllConfirm">Voleu restablir la drecera predefinida per a cada ordre?</string>
+    <string name="ShortcutsConflict">Ja ho fa servir {0}</string>
+    <string name="ShortcutsReservedMessageEditor">Reservat per a l\'editor de missatges</string>
+    <string name="ShortcutsReservedTextEditing">Reservat per a l\'edició de text</string>
+    <string name="ShortcutsReservedNavigation">Reservat per a la navegació</string>
+
+    <string name="ShortcutCommandSearch">Cerca als xats</string>
+    <string name="ShortcutCommandSearchChats">Cerca de xats</string>
+    <string name="ShortcutCommandDownloads">Baixades</string>
+    <string name="ShortcutCommandSetStatus">Defineix l\'estat d\'emoji</string>
+    <string name="ShortcutCommandMediaPlayPause">Reprodueix o atura</string>
+    <string name="ShortcutCommandMediaPrevious">Pista anterior</string>
+    <string name="ShortcutCommandMediaNext">Pista següent</string>
+    <string name="ShortcutCommandMediaStop">Tanca el reproductor multimèdia</string>
+    <string name="ShortcutCommandLock">Bloca el Telegram</string>
+    <string name="ShortcutCommandMinimize">Minimitza la finestra</string>
+    <string name="ShortcutCommandClose">Tanca la finestra</string>
+    <string name="ShortcutCommandQuit">Tanca el Telegram</string>
+
+    <string name="ShortcutCommandChatPrevious">Xat anterior</string>
+    <string name="ShortcutCommandChatNext">Xat següent</string>
+    <string name="ShortcutCommandChatRecentPrevious">Xat recent anterior</string>
+    <string name="ShortcutCommandChatRecentNext">Xat recent següent</string>
+    <string name="ShortcutCommandChatFirst">Primer xat</string>
+    <string name="ShortcutCommandChatLast">Últim xat</string>
+    <string name="ShortcutCommandChatSelf">Missatges desats</string>
+    <string name="ShortcutCommandChatPinned1">Xat fixat núm. 1</string>
+    <string name="ShortcutCommandChatPinned2">Xat fixat núm. 2</string>
+    <string name="ShortcutCommandChatPinned3">Xat fixat 3</string>
+    <string name="ShortcutCommandChatPinned4">Xat fixat 4</string>
+    <string name="ShortcutCommandChatPinned5">Xat fixat 5</string>
+    <string name="ShortcutCommandJustSendMessage">Envia un missatge</string>
+    <string name="ShortcutCommandSendSilentMessage">Enviament silenciós</string>
+    <string name="ShortcutCommandScheduleMessage">Enviament programat</string>
+
+    <string name="ShortcutCommandFolderPrevious">Carpeta anterior</string>
+    <string name="ShortcutCommandFolderNext">Carpeta següent</string>
+    <string name="ShortcutCommandShowAllChats">Tots els xats</string>
+    <string name="ShortcutCommandShowFolder1">Carpeta núm. 1</string>
+    <string name="ShortcutCommandShowFolder2">Carpeta núm. 2</string>
+    <string name="ShortcutCommandShowFolder3">Carpeta núm. 3</string>
+    <string name="ShortcutCommandShowFolder4">Carpeta núm. 4</string>
+    <string name="ShortcutCommandShowFolder5">Carpeta núm. 5</string>
+    <string name="ShortcutCommandShowFolder6">Carpeta núm. 6</string>
+    <string name="ShortcutCommandShowFolderLast">Última carpeta</string>
+    <string name="ShortcutCommandShowArchive">Xats arxivats</string>
+
+    <string name="ShortcutCommandCallAccept">Accepta la trucada</string>
+    <string name="ShortcutCommandCallReject">Rebutja la trucada</string>
+    <string name="ShortcutCommandCallToggleMicrophone">Commuta el micròfon</string>
+    <string name="ShortcutCommandCallToggleCamera">Activa la càmera</string>
+
+    <string name="SecretChatTimerSeconds">s</string>
+    <string name="SecretChatTimerMinutes">m</string>
+    <string name="SecretChatTimerHours">h</string>
+    <string name="SecretChatTimerDays">d</string>
+    <string name="SecretChatTimerWeeks">S</string>
+    <string name="SecretChatTimerMonths">M</string>
+    <string name="SecretChatTimerYears">a</string>
+
+    <string name="WalletAttachMoney">Diners</string>
+    <string name="WalletTitle">Diners</string>
+    <string name="WalletWaltFunds">També teniu fons en Walt</string>
+    <string name="WalletGramEarningsBalance">També teniu {0} en guanys de Gram</string>
+    <string name="WalletOldWalletsBalance">També teniu {0} en carteres antigues</string>
+    <string name="WalletAddFunds">Afegeix fons</string>
+    <string name="WalletSend">Envia</string>
+    <string name="WalletTransactions">Transaccions</string>
+    <string name="WalletCollectibles">Col·leccionables</string>
+    <string name="GramCurrency">GRAM</string>
+    <string name="WalletSendInstantly">Transferències instantànies</string>
+    <string name="WalletSendInstantlyInfo">Envieu Grams en qualsevol xat, com si compartíssiu una foto.</string>
+    <string name="WalletNoFees">Zero comissions</string>
+    <string name="WalletNoFeesInfo">Les primeres 5 transferències diàries són de franc. La resta costen quasi res.</string>
+    <string name="WalletBlockchainVerified">Verificat a la cadena de blocs</string>
+    <string name="WalletBlockchainVerifiedInfo">Totes les transaccions queden registrades i són verificables en un registre públic.</string>
+    <string name="WalletCurrency">Moneda</string>
+    <string name="WalletKeysAndBackup">Claus i còpia de seguretat</string>
+    <string name="WalletWhatIsWallet">Què és Diners?</string>
+    <string name="WalletOutgoingTransfer">Transferència enviada</string>
+    <string name="WalletOutgoingTransferNft">Col·leccionable enviat</string>
+    <string name="WalletIncomingTransfer">Transferència rebuda</string>
+    <string name="WalletIncomingTransferNft">Col·leccionable rebut</string>
+    <string name="WalletFailedTransfer">Ha fallat la transferència</string>
+    <string name="WalletSending">S\'està enviant…</string>
+    <string name="WalletKeyUpdate">Actualització de la clau</string>
+    <string name="WalletTransactionTopUp">Recàrrega de la targeta</string>
+    
+    <string name="WalletCollectibleGift">Regal col·leccionable</string>
+
+    <string name="WalletHowItWorks">Com funciona</string>
+    <string name="WalletHowItWorksInfo">Només vós controleu els vostres fons:\nningú més hi té accés.</string>
+    <string name="WalletGotIt">Entesos</string>
+    
+    
+    
+    
+    
+    
+    
+    <string name="WalletTermsOfService">En usar aquest servei, accepteu les seves **Condicions**.</string>
+
+    <string name="WalletCopyAddress">Copia l\'adreça</string>
+    <string name="WalletAddressCopied">S\'ha copiat l\'adreça al porta-retalls</string>
+    <string name="WalletAddressCopiedShort">S\'ha copiat l\'adreça</string>
+    <string name="WalletShowMyQR">Mostra el meu codi QR</string>
+    <string name="WalletReceiveInfo">Compartiu l\'adreça o el\ncodi QR per a rebre&#160;GRAM.</string>
+    <string name="WalletBuyWithCashOrCrypto">Compreu amb diners o criptomonedes</string>
+
+    <string name="WalletDeleteWallet">Elimina la cartera</string>
+    <string name="WalletDeleteWalletTitle">Voleu eliminar la cartera?</string>
+    <string name="WalletDeleteWalletInfo">Perdreu l\'accés als vostres fons llevat que hàgiu desat la frase secreta de 12 paraules.</string>
+    <string name="WalletDeleteAnyway">Elimina-la</string>
+    <string name="WalletReplaceWalletTitle">Com voleu reemplaçar la cartera antiga?</string>
+    <string name="WalletImportExisting">Importa una cartera</string>
+    <string name="WalletCreateNew">Crea una altra cartera</string>
+    <string name="WalletConfirmAction">Confirmeu l\'acció</string>
+    <string name="WalletConfirm">Confirma</string>
+    <string name="WalletCancel">Cancel·la</string>
+    <string name="WalletTransfer">Transferència</string>
+    
+    
+    
+    <string name="WalletPreview">Vista prèvia</string>
+    <string name="WalletContractCall">Crida del contracte</string>
+    <string name="WalletContractDeploy">Aplica el contracte</string>
+    <string name="WalletExcess">Excés</string>
+    <string name="WalletUnknownOperation">Operació desconeguda</string>
+    <string name="WalletPayload">Payload</string>
+    <string name="WalletDeploysContract">Aplica un contracte en aquesta adreça.</string>
+    <string name="WalletTransferTo">a {0}</string>
+    <string name="WalletFeeAmount">Tarifa: {0}</string>
+    <string name="WalletFeeAmountWithCurrency">Tarifa: {0} (~{1}).</string>
+    
+    <string name="WalletDisableBackup">Desactiva la còpia de seguretat</string>
+    <string name="WalletEncryptedBackup">Còpia de seguretat xifrada</string>
+    <string name="WalletEnableBackup">Activa la còpia de seguretat</string>
+    <string name="WalletBackupEnabled">S\'ha activat la còpia de seguretat</string>
+    <string name="WalletBackupEnabledInfo">Les claus s\'emmagatzemen xifrades als centres de dades de Telegram.</string>
+    <string name="WalletBackupEnabledDescription">La clau de la còpia de seguretat xifrada es divideix en tres parts, i s\'emmagatzemen arreu de tres continents.\n\nNomés es pot tornar a unir als vostres dispositius, per la qual cosa ningú (ni tan sols Telegram) hi pot accedir.</string>
+    <string name="WalletBackupDisabled">S\'ha desactivat la còpia de seguretat</string>
+    <string name="WalletBackupDisabledInfo">La frase secreta és ara l\'única manera de recuperar la cartera</string>
+    <string name="WalletBackupDisabledDescription">La clau de la còpia de seguretat xifrada es dividirà en tres parts i s\'emmagatzemaran arreu de tres continents.\n\nNomés es pot tornar a unir als vostres dispositius, per la qual cosa ningú (ni tan sols Telegram) hi pot accedir.</string>
+    <string name="WalletDisableBackupConfirmInfo">S\'eliminarà la còpia de seguretat xifrada distribuïda. La cartera canviarà a la nova frase secreta. Aquesta frase serà l\'única manera de recuperar la cartera.</string>
+    <string name="WalletDisableBackupTitle">Voleu desactivar la còpia de seguretat?</string>
+    <string name="WalletDisableBackupInfo">Només podreu recuperar els fons introduint de manera manual la frase secreta.</string>
+    <string name="WalletUpdateSecretPhrase">Actualitza la frase secreta</string>
+    <string name="WalletUpdateSecretPhraseInfo">Obtindreu una altra frase secreta que haureu d\'anotar. L\'adreça i el saldo romanen iguals.</string>
+    <string name="WalletUpdateSecretPhraseInfoWithFee">Obtindreu una frase nova que haureu d\'anotar. L\'adreça i el saldo romanen iguals.\n\nTarifa de xarxa:&#160;{0} (~{1}).</string>
+    <string name="WalletUpdateSecretPhraseInsufficientFunds">Afegiu fons fins a arribar a {0} (~{1}) per a poder actualitzar la frase secreta.</string>
+    <string name="WalletDisable">Desactiva</string>
+
+    <string name="WalletRecoveryPhraseLearnTitle">Frase secreta</string>
+    <string name="WalletRecoveryPhraseLearnInfo">La frase secreta és la clau de la còpia de seguretat de la vostra cartera. Manteniu-la sempre secreta i segura.</string>
+    <string name="WalletRecoveryPhraseNeverShare">**No compartiu mai** la frase secreta amb ningú.</string>
+    <string name="WalletRecoveryPhraseFundsWarning">Si algú l\'aconseguís, **podrien robar els vostres fons**.</string>
+    <string name="WalletRecoveryPhraseSupportWarning">L\'Assistència de Telegram **no us demanarà mai** la frase secreta.</string>
+    <string name="WalletRecoveryPhraseLearnButton">Mostra la frase secreta</string>
+    <string name="WalletRecoveryPhraseTransferInfo">Podeu transferir la cartera a un altre dispositiu copiant la frase secreta de 12 paraules.</string>
+
+    <string name="WalletViewInExplorer">Mostra a l\'explorador</string>
+    <string name="WalletWhatIsGram">Què són els Grams?</string>
+    <string name="WalletAddress">Adreça</string>
+    <string name="WalletFee">Tarifa</string>
+    <string name="WalletDate">Data</string>
+    <string name="WalletSender">Remitent</string>
+    <string name="WalletRecipient">Destinatari</string>
+    <string name="WalletFeePaidByTelegram">De franc (pagat per Telegram)</string>
+    <string name="WalletNetworkFee">Tarifes de la xarxa</string>
+    <string name="WalletNetworkFeeInfo">Cada transferència té una petita tarifa de xarxa (**~{0}**). Telegram cobreix cada dia les primeres **5** transferències.</string>
+    <string name="WalletOpenMyWallet">Obre els meus Diners</string>
+
+    <string name="WalletSendMoney">Envia diners</string>
+    <string name="WalletActionReceivedGrams">un1 us ha enviat **{0}**</string>
+    
+    <string name="WalletActionReceivedGramsSomeone">Algú us ha enviat **{0}**</string>
+    <string name="WalletUnknownUser">USUARI DESCONEGUT</string>
+    <string name="WalletActions">Accions</string>
+    <string name="WalletActionSentGrams">Heu enviat **{0}** a un1</string>
+    <string name="WalletTransferWorth">{0} ({1})</string>
+
+    <string name="WalletSendMoneyTo">Envia diners a</string>
+    <string name="WalletGramWalletAddress">Cartera de Grams</string>
+    <string name="WalletDepositFunds">Depositeu fons</string>
+    <string name="WalletAddComment">Afegeix un comentari</string>
+    <string name="WalletCommentOptionalMessage">Missatge opcional</string>
+    <string name="WalletMakeCommentPublic">Fes el comentari públic</string>
+    <string name="WalletMinimumAmount">Quantitat mínima: {0}</string>
+    <string name="WalletInsufficientFunds">Fons insuficients.</string>
+    <string name="WalletBalanceAmount">Saldo: {0}</string>
+    <string name="WalletPublicBalanceNote">El vostre saldo és públic a causa de\nla transparència de la cadena de blocs.</string>
+    <string name="WalletProfileOwnsGrams">{0} té {1} en la cadena de blocs TON.</string>
+    <string name="WalletProfileOwnsNoGrams">{0} encara no té cap Gram.</string>
+    <string name="WalletNetworkFeeAmount">Tarifa de xarxa: {0}</string>
+    <string name="WalletSendGrams">Envia Grams</string>
+    <string name="WalletSendAmount">Envia {0}</string>
+
+    <string name="WalletTonConnectRequestAppDeclined">S\'ha rebutjat la sol·licitud de transacció de:&#160;{0}</string>
+    <string name="WalletTonConnectRequestAppExpired">La sol·licitud de transacció de {0} ha caducat</string>
+    <string name="WalletTonConnectRequestAppPending">{0} ha sol·licitat una transacció. Toqueu per a mostrar.</string>
+    <string name="WalletTonConnectRequestAppProcessed">S\'ha processat la sol·licitud de transacció de: {0}</string>
+    <string name="WalletTonConnectRequestDeclined">S\'ha rebutjat la sol·licitud de transacció de l\'aplicació</string>
+    <string name="WalletTonConnectRequestExpired">Ha caducat la sol·licitud de transacció de l\'aplicació</string>
+    <string name="WalletTonConnectRequestPending">L\'aplicació connectada ha sol·licitat una transacció. Toqueu per a mostrar.</string>
+    <string name="WalletTonConnectRequestProcessed">S\'ha processat la sol·licitud de transacció de l\'aplicació</string>
+
+    <string name="WalletProtectTitle">Protegiu la cartera</string>
+    <string name="WalletProtectInfo">Trieu què us demana Telegram abans de fer servir la vostra cartera.</string>
+    <string name="WalletProtectWindowsHello">Desbloca amb el Windows Hello</string>
+    <string name="WalletProtectWindowsHelloInfo">Confirmeu les despeses amb el PIN de Windows.</string>
+    <string name="WalletProtectPasscodeLock">Demana el codi d\'accés</string>
+    <string name="WalletProtectPasscodeLockInfo">Confirmeu totes les despeses amb el codi d\'accés del Telegram.</string>
+    <string name="WalletProtectDontAsk">No el demanis</string>
+    <string name="WalletProtectDontAskInfo">Qualsevol amb accés al vostre Telegram pot gastar els fons.</string>
+    <string name="WalletProtectOffTitle">El codi d\'accés s\'està desactivant</string>
+    <string name="WalletProtectOffInfo">La cartera està protegida per aquest codi. Trieu què la protegirà ara.</string>
+    <string name="WalletProtectOffPasscodeLock">Continua demanant el codi d\'accés</string>
+    <string name="WalletProtectOffPasscodeLockInfo">Es manté el codi d\'accés, i encara confirmarà les despeses.</string>
+    <string name="WalletHelloConfirm">Windows Hello</string>
+    <string name="WalletHelloConfirmText">Confirmeu la vostra identitat en la finestra del Windows Hello.</string>
+    <string name="WalletHelloErrorGeneric">El Windows Hello no ha pogut confirmar la vostra identitat.</string>
+    <string name="WalletHelloNotAvailable">El Windows Hello no es troba disponible.</string>
+    <string name="WalletHelloTryAgain">Torna a provar</string>
+
+    <string name="WalletYourRecoveryPhrase">La vostra frase secreta</string>
+    <string name="WalletDone">Fet</string>
+    <string name="WalletContinue">Continua</string>
+    <string name="WalletTestPhrase">Feu la prova</string>
+    <string name="WalletTestPhraseInfo">Comproveu que heu escrit correctament la frase secreta. Introduïu les paraules **{0}**, **{1}** i **{2}**.</string>
+    <string name="WalletWrongSecretPhraseInfo">Les paraules que heu introduït no coincideixen amb la cartera.</string>
+    <string name="WalletOutdatedSecretPhraseInfo">Aquestes paraules són una frase secreta antiga d\'aquesta cartera.\n\nIntroduïu la frase nova que vau obtenir quan vau desactivar la còpia de seguretat.</string>
+    <string name="WalletCancelDisableBackupTitle">Voleu mantenir la còpia de seguretat?</string>
+    <string name="WalletCancelDisableBackupInfo">La clau secreta no s\'actualitzarà.</string>
+    <string name="WalletCancelDisabling">Cancel·la la desactivació</string>
+    <string name="WalletNewSecretPhrase">Frase secreta nova</string>
+    <string name="WalletNewSecretPhraseInfo">S\'ha generat una frase secreta nova per a la cartera. Apunteu-la i manteniu-la secreta.</string>
+    <string name="WalletCollectible">Col·leccionable</string>
+    <string name="WalletCollectibleModelBackdrop">{0} en {1}</string>
+
+    <string name="WalletTransferStatusFailed">ha fallat</string>
+    <string name="WalletTransferStatusReceived">rebut</string>
+    <string name="WalletTransferStatusSending">s\'està enviant</string>
+    <string name="WalletTransferStatusSent">enviat</string>
+
+    <string name="WalletImport">Importeu una cartera</string>
+    <string name="WalletImportPhraseInfo">Introduïu la frase secreta de {0} paraules d\'altra de les vostres carteres.</string>
+    <string name="WalletPhraseWords_one">{0} paraula</string>
+    <string name="WalletPhraseWords_other">{0} paraules</string>
+
+    <string name="WalletAddressOrName">Adreça o nom</string>
+    <string name="WalletSearchNoResults">No hi ha cap resultat per a «{0}».\nProveu amb un altre nom o adreça.</string>
+    <string name="WalletConnect">Connecta</string>
+    <string name="WalletConnectToApp">Connecta Diners amb {0}</string>
+    <string name="WalletConnectToDApp">Connecta la cartera a una dApp</string>
+    <string name="WalletConnectInfo">L\'aplicació podrà veure la vostra adreça, saldo i activitat&#160;TON.</string>
+    <string name="WalletConnectProofInfo">L\'aplicació podrà veure la vostra adreça, saldo i activitat TON, i demanar una signatura per a registrar-vos-hi. Això no és una transferència.</string>
+    <string name="WalletConnectPermissionInfo">L\'aplicació no podrà moure fons\nsense el vostre permís.</string>
+    <string name="WalletTonConnectRequestUnavailable">Aquesta sol·licitud de TON Connect no es troba disponible o ja s\'ha respost</string>
+    <string name="WalletConnectedApps">Aplicacions connectades</string>
+    <string name="WalletActiveConnections">Connexions actives</string>
+    <string name="WalletConnectedAppsInfo">Les aplicacions connectades poden veure l\'adreça, el saldo i l\'activitat de la cartera. No poden moure fons sense la vostra aprovació.</string>
+    <string name="WalletDisconnect">Desconnecta</string>
+    <string name="CheckPasswordWrong">La contrasenya no és correcta.</string>
+    <string name="WalletRecipientUnavailable">La cartera destinatària no es troba disponible</string>
+    <string name="WalletTonConnectManifestLoadFailed">No s\'ha pogut carregar el manifest dApp: {0}</string>
+    <string name="WalletGiftOnCard">en la targeta</string>
+    <string name="WalletGiftAddToCard">Afegeix a la targeta</string>
+    <string name="WalletGiftRemoveFromCard">Elimina de la targeta</string>
+    <string name="WalletGiftApplyColor">Aplica el color</string>
+    <string name="WalletGiftRemoveColor">Elimina el color</string>
+    
+    
+    <string name="WalletConnectNoWallet">Us cal una cartera per a connectar aplicacions.</string>
+    <string name="WalletConnectFailed">No s\'ha pogut connectar amb aquesta aplicació.</string>
+    <string name="WalletDisconnectConfirm">Segur que voleu desconnectar **{0}**?</string>
+    <string name="WalletDisconnectFailed">No s\'ha pogut desconnectar l\'aplicació.</string>
+    <string name="WalletReplaced">S\'ha substituït la cartera</string>
+    <string name="WalletReplacedInfo">El vostre compte fa servir ara la cartera importada.</string>
+    <string name="WalletReview">Revisa</string>
+    <string name="WalletPrivateCommentUnavailable">El destinatari no pot rebre comentaris privats. Feu-lo públic o elimineu-lo.</string>
+    <string name="WalletTransferFailed">No s\'ha pogut enviar la transferència.</string>
+    <string name="WalletInvalidAddress">Adreça no vàlida</string>
+    <string name="WalletTransferInProgress">Hi ha una altra transferència en curs. Espereu que es completi.</string>
+    <string name="WalletSetupFailed">No s\'ha pogut configurar la cartera en aquest dispositiu. Torneu a provar-ho més tard.</string>
+    <string name="WalletBackupEnableFailed">No s\'ha pogut activar la còpia de seguretat.</string>
+    <string name="WalletBackupDisableFailed">No s\'ha pogut desactivar la còpia de seguretat.</string>
+    <string name="WalletDeleteFailed">No s\'ha pogut eliminar la cartera.</string>
+    <string name="WalletSecretPhraseUpdating">La frase secreta ja s\'està actualitzant.</string>
+    <string name="WalletSecretPhraseUpdateFailed">No s\'ha pogut actualitzar la frase secreta.</string>
+    <string name="WalletSecretPhraseExpired">La frase secreta nova ha caducat. No s\'ha canviat res.</string>
+    <string name="WalletSecretPhraseUpdatePartial">La còpia de seguretat s\'ha desactivat, però no s\'ha pogut actualitzar la frase secreta. L\'anterior encara funciona.</string>
+    <string name="WalletAppRequestsTransfer">{0} sol·licita una transferència</string>
+    <string name="WalletAppRequestsSignature">{0} requereix la vostra signatura</string>
+    <string name="WalletBinaryData">Contingut binari</string>
+    <string name="WalletBinaryDataWarning">Ho esteu signant a cegues. Signeu només de fonts en què confieu.</string>
+    <string name="WalletReviewSigningData">Reviseu amb cura el missatge i, si hi esteu d\'acord, signeu les dades.</string>
+    <string name="WalletSign">Signa</string>
+    <string name="WalletSignData">Signa les dades</string>
+    <string name="WalletSigningData">Dades</string>
+    <string name="WalletImported">S\'ha importat la cartera</string>
+    <string name="WalletImportedInfo">La cartera s\'ha restaurat amb la frase secreta.</string>
+    <string name="WalletInvalidRecoveryPhrase">Frase secreta no vàlida</string>
+    <string name="WalletInvalidRecoveryPhraseInfo">Comproveu l\'ordre de les paraules.\n\nNomés hi podeu importar una frase secreta creada en Telegram.</string>
+    <string name="WalletWrongSecretPhrase">Frase secreta incorrecta</string>
+    <string name="WalletPreviousWallets">Carteres anteriors</string>
+    <string name="WalletPreviousWalletsInfo">Les carteres que heu fet servir abans en aquest dispositiu. Deseu les frases secretes: s\'eliminaran si tanqueu la sessió o reinstal·leu l\'aplicació.</string>
+    <string name="WalletPreviousWalletLastUsed">{0} — usada {1}</string>
+    <string name="WalletUnknown">Desconegut</string>
+    <string name="WalletTransactionTelegram">Telegram</string>
+    <string name="WalletMovedFromProfile">moguda del perfil</string>
+    <string name="WalletMovedToProfile">moguda al perfil</string>
+
+    <string name="Grams_one">{0} Gram</string>
+    <string name="Grams_other">{0} Grams</string>
+    <string name="GramCapital_one">{0} GRAM</string>
+    <string name="GramCapital_other">{0} GRAMS</string>
+
+    <string name="GramEarnings">Guanys de Gram</string>
+    <string name="GramEarningsHint">Podeu retirar els Grams mitjançant Fragment.</string>
+    <string name="GramEarningsText">Els vostres Grams de regals,\nanuncis i Fragment.</string>
+    <string name="GramEarningsTitle">Guanys de Gram</string>
+
+    <string name="ArticleDeleteDraft">Elimina l\'esborrany</string>
+    <string name="ArticleDeleteDraftMessage">Perdreu el que heu escrit.</string>
+    <string name="ArticleDeleteDraftTitle">Voleu eliminar l\'esborrany?</string>
+
+    <string name="SwitchThemeToDay">Mode diürn</string>
+    <string name="SwitchThemeToNight">Mode nocturn</string>
+
+    <string name="QrProfileColors">Colors del perfil</string>
+    <string name="QrPremiumEmojiToast">Subscriviu-vos al Premium per a poder usar tots els emojis.</string>
+    <string name="QrPremiumGiftsToast">Obteniu el Premium per a posar\nregals en el codi QR.</string>
+    <string name="QrEmojiPresets">Predefinits</string>
+    <string name="QrPremiumSubscribe">Subscriu-me</string>
+    <string name="QrNoGiftsTitle">Encara no hi ha regals</string>
+    <string name="QrNoGiftsInfo">Useu un dels vostres col·leccionables\nper a donar estil al codi QR.</string>
+    <string name="QrBrowseGifts">Explora els regals</string>
+    <string name="QrNoPaidExpiresIn">Caduca d\'aquí a {0}</string>
+    <string name="QrNoPaidFree">De franc</string>
+    <string name="QrNoPaidNoTimeLimit">Sense límit de temps</string>
+    <string name="QrNoPaidRemoveStarsFee">Elimina la tarifa ({0} &#11088;&#65039;)</string>
+    <string name="QrNoPaidMenuReset">Sol·licita un codi</string>
+    <string name="QrNoPaidMenuDisableTimer">Sense caducitat</string>
+    <string name="QrNoPaidMenuDisableTimerInfo">De franc per a sempre</string>
+    <string name="QrNoPaidMenuEnableTimer">Activa el temporitzador</string>
+    <string name="QrNoPaidMenuEnableTimerInfo">Caduca d\'aquí a 1 minut</string>
+    <string name="QrNoPaidMenuRestoreFee">Restableix la tarifa</string>
+    <string name="QrNoPaidToastExpires">El codi caducarà d\'aquí a 1 minut</string>
+    <string name="QrNoPaidToastNewCode">S\'ha creat el codi</string>
+    <string name="QrNoPaidToastNoTimeLimit">El codi roman de franc, sense límit de temps</string>
+    <string name="QrNoPaidToastFeeRestored">S\'ha restablert la tarifa</string>
+    <string name="QrNoPaidToastExpired">El codi ha caducat, la tarifa aplica de nou</string>
+    <string name="NoPaidMessagesTokenUsed">un1 ha usat el vostre enllaç i us pot enviar missatges de franc</string>
+    <string name="NoPaidMessagesTokenImported">Ja podeu escriure a **{0}** de franc.</string>
+    <string name="NoPaidMessagesTokenUsedOut">Heu usat l\'enllaç de un1 i podeu enviar-li missatges de franc</string>
+    <string name="Gift2TransferToMyWallet">Mou a la meva cartera</string>
+    <string name="Gift2MoveToMyWallet">Mou a la meva cartera</string>
+    <string name="Gift2MoveToMyWalletText">Voleu transferir el regal a la vostra cartera de la cadena de blocs?</string>
+    <string name="Gift2MoveAppearIn">Apareixerà en</string>
+    <string name="Gift2KeepOnProfile">Mantén-ho al meu perfil</string>
+    <string name="Gift2Move">Mou</string>
+    <string name="Gift2MovedToWallet">S\'ha mogut el regal a la vostra cartera.</string>
+    <string name="Gift2SendViaFragment">Envia via Fragment</string>
+    <string name="Gift2ExportTONUnlocksAlertTitle">Desblocatge en curs</string>
+    <string name="Gift2ExportTONUnlocksAlertText_one">D\'aquí a {0} dia podreu enviar aquest col·leccionable a qualsevol adreça de la cadena de blocs TON fora de Telegram per a vendre\'l o subhastar-lo.</string>
+    <string name="Gift2ExportTONUnlocksAlertText_other">D\'aquí a {0} dies podreu enviar aquest col·leccionable a qualsevol adreça de la cadena de blocs TON fora de Telegram per a vendre\'l o subhastar-lo.</string>
+    <string name="Gift2ExportTONFragmentTitle">Gestioneu-ho al Fragment</string>
+    <string name="Gift2ExportTONFragmentText">Podeu usar el Fragment, un servei de tercers, per a transferir **{0}** a la cadena de blocs TON. En fer-ho, podreu gestionar-lo com a un NFT amb qualsevol cartera de TON.\n\nTambé podeu tornar a moure l\'NFT al compte de Telegram via Fragment.</string>
+    <string name="Gift2TransferToTONAlertTitle">Comprovació de seguretat</string>
+    <string name="Gift2TransferToTONAlertText">Podeu transferir aquest regal a TON només si:</string>
+    <string name="Gift2TransferToTONAlertText1">Fa més de **7 dies** que vau activar la **Verificació en 2 passos**.</string>
+    <string name="Gift2TransferToTONAlertText2">Fa més de **24 hores** que vau iniciar la sessió en aquest dispositiu.</string>
+    <string name="Gift2TransferToTONAlertText3">Torneu més tard.</string>
+    <string name="PleaseEnterCurrentPasswordGiftTransfer">Introduïu la contrasenya per a enviar **{0}** al Fragment.</string>
+    <string name="PleaseEnterCurrentPasswordGiftWallet">Introduïu la contrasenya per a moure **{0}** a la cartera.</string>
+
+    <string name="BotTypeAgent">Agent</string>
+    <string name="BotTypeAI">IA</string>
+    <string name="BotTypeApp">Aplicació</string>
+    <string name="BotTypeGame">Joc</string>
+    <string name="BotTypeNonBinary">No binari</string>
+
+    <!--NOT FINAL: the toast for a wallet card that holds all the collectibles it can. Replace with
+        the final string once it ships, and remove this block.-->
+    <string name="WalletCardFull">Podeu posar fins a {0} col·leccionables en la targeta.</string>
+
+    <!--NOT FINAL: the toast offering the rich editor for a structured paste, and the one offering a
+        plain paste in place of markdown. Replace with the final strings once they ship, and remove
+        this block.-->
+    <string name="RichPasteToast">S\'ha enganxat com a text pla</string>
+    <string name="RichPasteToastEditor">Restableix el format en l\'editor</string>
+    <string name="RichPasteToastPremium">**Subscriviu-vos al Premium** per a preservar el format en enganxar.</string>
+    <string name="RichPasteToastMarkdown">S\'ha enganxat amb formatació Markdown</string>
+    <string name="RichPasteToastPlain">Enganxa com a text pla</string>
+
+  <!-- new from translations.telegram.org -->
+
+  
+  
+  
+  
+  <string name="VoipConferenceShareLink">Convida amb un enllaç</string>
+  <string name="WelcomeMessageHint_one">Els membres nous veuran aquest missatge\nen unir-s\'hi</string>
+  <string name="WelcomeMessageHint_other">Els membres nous veuran aquests missatges\nen unir-s\'hi</string>
+
+  <string name="UseNavigationBar">Usa la barra de navegació</string>
+  <!--store screenshots: the headings of the Microsoft Store screenshots in screen order, then each chat
+      they show, its messages numbered in the order they are sent. The names are meant to be replaced by
+      names common in the language, and the messages that mention one follow it.-->
+  <string name="StoreScreenshot1Title">Ràpid</string>
+  <string name="StoreScreenshot1Subtitle">Simple, fiable i sincronitzat\namb tots els dispositius.</string>
+  <string name="StoreScreenshot2Title">Potent</string>
+  <string name="StoreScreenshot2Subtitle">No hi ha límits en la mida\ndels grups i les difusions.</string>
+  <string name="StoreScreenshot3Title">Privat</string>
+  <string name="StoreScreenshot3Subtitle">Les vostres dades mai no es revelen.\nHi teniu control total.</string>
+  <string name="StoreScreenshot4Title">Segur</string>
+  <string name="StoreScreenshot4Subtitle">Tots els xats es protegeixen\namb un xifratge robust.</string>
+  <string name="StoreScreenshot5Title">Creatiu</string>
+  <string name="StoreScreenshot5Subtitle">Temes de colors, adhesius, GIF,\nmissatges de vídeo i més.</string>
+  <string name="StoreScreenshot6Title">Basat en el núvol</string>
+  <string name="StoreScreenshot6Subtitle">Emmagatzematge il·limitat de\nxats, fitxers i documents.</string>
+  <string name="StoreScreenshotAlexName">Aleix Vidal</string>
+  <string name="StoreScreenshotEmmaName">Gemma Torró</string>
+  <string name="StoreScreenshotEmmaMessage1">Envia l\'emoji d\'un dau i prova sort!</string>
+  <string name="StoreScreenshotEmmaMessage2">Ves cap a ronda de Sant Antoni. En passar el Mistral, compra xuixos</string>
+  <string name="StoreScreenshotEmmaMessage3">Fet &#127881;</string>
+  <string name="StoreScreenshotEmmaMessage4">D\'acord</string>
+  <string name="StoreScreenshotEmmaMessage5">Espera\'m allà.</string>
+  <string name="StoreScreenshotEmmaMessage6">El Pep diu hola.</string>
+  <string name="StoreScreenshotRobertoName">Josep</string>
+  <string name="StoreScreenshotRobertoMessage1">Digues-li hola a la Gemma.</string>
+  <string name="StoreScreenshotRoadTripTitle">Viatge &#128663;</string>
+  <string name="StoreScreenshotRoadTripMessage1">Qui s\'encarrega de la música? &#127926;</string>
+  <string name="StoreScreenshotRoadTripMessage2">El cotxe en què anirem &#128525;</string>
+  <string name="StoreScreenshotRoadTripMessage3">Digueu-me que té aire condicionat &#128517;</string>
+  <string name="StoreScreenshotRoadTripChecklistTitle">Abans del divendres &#128467;&#65039;</string>
+  <string name="StoreScreenshotRoadTripChecklistTask1">Omple el dipòsit &#9981;</string>
+  <string name="StoreScreenshotRoadTripChecklistTask2">Menjar per al viatge &#127850;</string>
+  <string name="StoreScreenshotRoadTripChecklistTask3">Protector solar &#129524;</string>
+  <string name="StoreScreenshotLittleSisterName">Germaneta</string>
+  <string name="StoreScreenshotLittleSisterMessage1">Què li regalem a la mare?</string>
+  <string name="StoreScreenshotLittleSisterMessage2">Un gos!</string>
+  <string name="StoreScreenshotLittleSisterMessage3">De debò. Comprem-li un gosset. &#128054;</string>
+  <string name="StoreScreenshotLittleSisterMessage4">Ho he vist!</string>
+  <string name="StoreScreenshotLittleSisterMessage5">És la prova que va ser idea teva! &#128552;&#129323;</string>
+  <string name="StoreScreenshotPenelopeName">Gal·la</string>
+  <string name="StoreScreenshotPenelopeMessage1">Dinem demà? Jo convido &#127837;</string>
+  <string name="StoreScreenshotPenelopeMessage2">Taula per a quatre, 14:00 h. No tardis.</string>
+  <string name="StoreScreenshotPenelopeMessage3">No hi ha límits en la mida dels gats.</string>
+  <string name="StoreScreenshotDigitalNomadsTitle">Nòmades digitals</string>
+  <string name="StoreScreenshotDigitalNomadsEmmaName">Gemma</string>
+  <string name="StoreScreenshotDigitalNomadsMessage1">Bon dia! &#128075;</string>
+  <string name="StoreScreenshotDigitalNomadsMessage2">Però quina hora et penses que és? &#129315;&#128564;</string>
+  <string name="StoreScreenshotDigitalNomadsPollQuestion">És encara de matí? &#129300;</string>
+  <string name="StoreScreenshotDigitalNomadsPollOption1">I tant!</string>
+  <string name="StoreScreenshotDigitalNomadsPollOption2">No ho tinc clar</string>
+  <string name="StoreScreenshotDigitalNomadsMessage3">Acabem d\'arribar als 2.500 membres! UAL·LA!</string>
+  <string name="StoreScreenshotJamesName">Jaume</string>
+  <string name="StoreScreenshotJamesMessage1">Guaita!</string>
+  <string name="StoreScreenshotBookClubTitle">Club de lectura</string>
+  <string name="StoreScreenshotBookClubMessage1">Pròxima reunió: dijous a les 7, dugueu pica-pica &#127850;</string>
+  <string name="StoreScreenshotDanielName">Pol Romeu</string>
+  <string name="StoreScreenshotDanielMessage1">T\'he enviat les entrades del dissabte &#127903;&#65039;</string>
+  <string name="StoreScreenshotWeekendRecipesTitle">Receptes de cap de setmana</string>
+  <string name="StoreScreenshotWeekendRecipesMessage1">Pasta de llimona en 15 minuts &#127819;</string>
+  <string name="StoreScreenshotRoxanneName">Rosanna</string>
+  <string name="StoreScreenshotRoxanneBio">23 anys, pianista de Menorca.</string>
+  <string name="StoreScreenshotRoxanneMessage1">Enregistrament de l\'assaig d\'anit &#127929;</string>
+  <string name="StoreScreenshotDwayneName">Ximo</string>
+  <string name="StoreScreenshotHalbertName">Ferran</string>
+  <string name="StoreScreenshotJennieName">Coral</string>
+  <string name="StoreScreenshotLucyName">Llúcia Gomis</string>
+  <string name="StoreScreenshotMayaName">Ainoa</string>
+  <string name="StoreScreenshotNinaName">Roser</string>
+  <!--NOT FINAL: widget messages. The badge over a widget that crashed (widget-sandbox's stoppedLabel default),
+      the media name for a widget without a caption, and the hint of the sign on a widget that may send data to
+      its bot. Replace with the final strings once they ship, and remove this block.-->
+  <string name="WidgetStopped">S\'ha aturat el giny</string>
+  <string name="AttachWidget">Giny</string>
+  <string name="WidgetNetworkHint">Un toc pot enviar dades al servidor del bot.</string>
+
+
+    
+    
+    
+    
+    
+    
+
+
+  <!-- new from translations.telegram.org -->
+
+  <string name="CaptionPremiumSubtitle_one"></string>
+  <string name="Gift2Info_one">Podeu desar el regal al perfil o convertir-lo en **{0}** estrella.</string>
+  <string name="Gift2Info_other">Podeu desar el regal al perfil o convertir-lo en **{0}** estrelles.</string>
+  <string name="Gift2Info2Expired_one">Podeu desar aquest regal per {0} estrella al vostre perfil.</string>
+  <string name="Gift2Info2Expired_other">Podeu desar aquest regal per {0} estrelles al vostre perfil.</string>
+  <string name="Gift2InfoPinned">Heu desat el regal al perfil.</string>
+  <string name="Gift2Unwear">Treu-lo</string>
+  <string name="Gift2UpgradeFeature1Text">Afegiu al regal un nombre, model, fons i símbol únics.</string>
+  <string name="Gift2UpgradeFeature2Text">Envieu el regal millorat a qualsevol de les vostres amistats del Telegram.</string>
+  <string name="Gift2UpgradeFeature3Text">Veneu o subhasteu el regal a mercats NFT de tercers.</string>
+  <string name="Gift2Wear">Posa\'l</string>
+  <string name="StoryLinkLimitMessage_one">No podeu afegir més d\'un enllaç a una història</string>
+  <string name="StoryReactionsWidgetLimit2_one">No podeu afegir més d\'{0} reacció a la història.</string>
+    <string name="EncryptionProcessing">Intercanviant les claus de xifratge...</string>
+    <string name="GoToSettings">CONFIGURACIÓ</string>
+    <string name="ChannelJoinRequestSent">SOL·LICITUD ENVIADA</string>
+    <string name="GroupJoin">AFEGEIX-M\'HI</string>
+    <string name="GroupJoinRequest">DEMANEU UNIR-VOS-HI</string>
+    <string name="GroupJoinRequestSent">S\'HA ENVIAT LA SOL·LICITUD</string>
+    <string name="GigagroupAlertText">El grup ha assolit el límit de **200.000** membres.\n\nPodeu augmentar el límit si convertiu el grup en un **grup de difusió**, on només els administradors poden publicar.\nUs interessa?</string>
+    <string name="GigagroupAlertTitle">Límit assolit</string>
+    <string name="GigagroupAlertLearnMore">MÉS INFORMACIÓ</string>
+    <string name="BroadcastGroupInfo">Només els administradors poden enviar missatges.</string>
+    <string name="BroadcastGroupConvertSuccess">El vostre grup ja pot tenir més de 200.000 membres.</string>
+    <string name="HintSent">Enviat</string>
+    <string name="HintRead">Llegit</string>
+    <string name="GigagroupConvertTitle">Grups de difusió</string>
+    <string name="GigagroupConvertInfo1">No hi ha límit de membres.</string>
+    <string name="GigagroupConvertInfo2">Només els administradors poden enviar missatges.</string>
+    <string name="GigagroupConvertInfo3">No es pot revertir a un grup normal.</string>
+    <string name="GigagroupConvertProcessButton">Converteix en grup de difusió</string>
+    <string name="GigagroupConvertCancelButton">Deixa\'l com a grup normal</string>
+    <string name="GigagroupConvertAlertTitle">N\'esteu segur?</string>
+    <string name="GigagroupConvertAlertText">Els qui no siguin administradors perdran **permanentment** el dret a enviar missatges en el grup.\n\nAquesta acció **no** es pot desfer.</string>
+    <string name="GigagroupConvertAlertConver">Converteix</string>
+    <string name="GigagroupConvertCancelHint">Si canvieu d\'opinió, aneu a la configuració del grup &gt; Permisos.</string>
+    <string name="CheckPhoneNumber">Encara és vostre el {0}?</string>
+    <string name="CheckPhoneNumberInfo">Manteniu el número actualitzat perquè sempre pugueu iniciar sessió. **Més informació**</string>
+    <string name="CheckPhoneNumberLearnMoreUrl">https://telegram.org/faq#q-i-have-a-new-phone-number-what-do-i-do</string>
+    <string name="CheckPhoneNumberYes2">&#128077; Sí</string>
+    <string name="UnlockToUse">Desbloqueu el Telegram</string>
+    <string name="EnterPIN">Introduïu el PIN</string>
+    <string name="AddACaption">Afegeix una llegenda</string>
+    <string name="YourPasswordHeader">Contrasenya</string>
+    <string name="YourPasswordRemember">El vostre compte és protegit amb verificació en 2 passos.\nEncara recordeu la contrasenya?</string>
+    <string name="YourPasswordRememberYes">Sí, per descomptat</string>
+    <string name="YourPasswordRememberNo">No n\'estic segur</string>
+    <string name="CheckPasswordPerfect">Perfecte</string>
+    <string name="CheckPasswordPerfectInfo">Encara la recordeu.</string>
+    <string name="CheckPasswordBackToSettings">Torna a la Configuració</string>
+    <string name="YourLoginEmailChangedSuccess">S\'ha canviat l\'adreça.</string>
+    <string name="BotStart2">Inicia el bot</string>
+    <string name="BotAddToGroupOrChannelInfo">Aquest bot pot gestionar grups o canals.</string>
+    <string name="ForceSetPasswordCancel">Sí, endavant</string>
+    
+    
+    <string name="PremiumOrStarsPrice">o {0} &#11088;&#65039;️</string>
+    <string name="UpgradePremiumTitle">Telegram Premium amb un **{0}%** de descompte</string>
+    <string name="SaveOnAnnualPremiumMessage">Contracteu el pla de pagament anual del Telegram Premium per a obtenir el descompte.</string>
+    <string name="RestorePremiumHintTitle">Recupereu el Premium amb un **{0}%** menys</string>
+    <string name="RestorePremiumHintMessage">El Telegram Premium us ha caducat fa poc. Toqueu aquí per a ampliar-lo.</string>
+    <string name="RecorderNewStory">Història nova</string>
+    <string name="StoryKeepChannel">Publica al perfil del canal</string>
+    <string name="StoryKeepGroup">Publica al perfil del grup</string>
+    <string name="StoryKeepChannelInfo_one">Manteniu la història al perfil del canal fins i tot quan caduqui d\'aquí a {0} hora.</string>
+    <string name="StoryKeepChannelInfo_other">Manteniu la història al perfil del canal fins i tot quan caduqui d\'aquí a {0} hores.</string>
+    <string name="StoryKeepGroupInfo_one">Manteniu la història al perfil del grup fins i tot quan caduqui d\'aquí a {0} hora.</string>
+    <string name="StoryKeepGroupInfo_other">Manteniu la història al perfil del grup fins i tot quan caduqui d\'aquí a {0} hores.</string>
+    <string name="StoryPrivacyPublishAs">Publica la història com a</string>
+    <string name="StoriesAlbum">Àlbum</string>
+    <string name="StoriesAlbumCount_one">{0} àlbum</string>
+    <string name="StoriesAlbumCount_other">{0} àlbums</string>
+    <string name="StoryBlockList_one">**{0} persona** mai no veurà les vostres històries.</string>
+    <string name="StoryBlockList_other">**{0} persones** mai no veuran les vostres històries.</string>
+    <string name="StoryBlockListEmpty">**Seleccioneu persones** que no veuran mai les vostres històries.</string>
+    <string name="StoryPrivacyAlertBlocklistTitle">Amaga les meves històries a</string>
+    <string name="StoryRestrictions">Restriccions de privadesa</string>
+    <string name="StoryRestrictionsInfo">La configuració de privadesa de la història farà que alguns usuaris etiquetats ({0}) no la vegin.</string>
+    <string name="StoriesPremiumHint2">Actualment, només els subscriptors del **Telegram Premium** poden publicar històries.</string>
+    <string name="MessageSent">S\'ha enviat el missatge.</string>
+    <string name="SaveToPosts">Publica al perfil</string>
+    <string name="RemoveFromPosts">Elimina de les publicacions</string>
+    <string name="NoViews">Cap vista</string>
+    <string name="NoViewsStub">Ningú ha vist aquesta història encara.</string>
+    <string name="NoReactionsStub">Ningú ha reaccionat a la història encara.</string>
+    <string name="NoContactsViewed">Cap contacte ha vist aquesta història.</string>
+    <string name="ServerErrorViewersTitle">Compte</string>
+    <string name="ServerErrorViewers">No es va registrar informació sobre els espectadors.</string>
+    <string name="ServerErrorViewersFull">No es va registrar informació sobre altres espectadors.</string>
+    <string name="StoriesRemoveFromRecent">Elimina dels recents</string>
+    <string name="BoostingPremiumChristmasSubTitle">Feu regals d\'edició limitada a amistats</string>
+    <string name="BoostingPremiumChristmasToast">Podeu enviar regals més endavant des de la Configuració</string>
+    <string name="ChannelNeedBoostsDescriptionNextLevel">El canal necessita {0} per a publicar {1} al dia.\n\nDemaneu als vostres subscriptors prèmium que impulsin el canal amb aquest enllaç:</string>
+    <string name="GroupNeedBoostsDescriptionNextLevel">El grup necessita {0} per a poder publicar **{1}** al dia.\n\nDemaneu als membres **prèmium** que impulsin el grup amb aquest enllaç:</string>
+    <string name="BoostingEnableStories">Activació de les històries</string>
+    
+    <string name="BirthdayTodaySingleTitle">{0} **fa anys** avui &#127874;</string>
+    <string name="BirthdayTodaySingleMessage2">Envieu-li un regal.</string>
+    <string name="BirthdayTodayMultipleTitle_one"></string>
+    <string name="BirthdayTodayMultipleTitle_other">{0} contactes **fan anys** avui &#127874;</string>
+    <string name="BirthdayTodayMultipleMessage2">Envieu-los un regal.</string>
+    <string name="GraceTitle">&#9888;&#65039; La subscripció al Premium s\'està acabant</string>
+    <string name="GraceMessage">No perdeu l\'accés a funcions exclusives.</string>
+    <string name="GraceSuggestionTitle">L\'accés al Telegram Premium s\'està acabant</string>
+    <string name="GraceSuggestionMessage">&#9888;&#65039; Malauradament, l\'últim pagament no s\'ha efectuat. Per a mantenir l\'accés a funcions exclusives, renoveu la subscripció.</string>
+    <string name="GraceSuggestionButton">Restableix la subscripció</string>
+    <string name="StarsNeededTextKeepSubscription">Compreu **estrelles** per a mantenir la subscripció a **{0}**.</string>
+    
+    
+    <string name="StarsSubscriptionExpiredHintText">Saldo insuficient per a cobrir la subscripció.</string>
+    <string name="Gift2SendYourBalance_one">El vostre saldo és: {0} estrella</string>
+    <string name="Gift2SendYourBalance_other">El vostre saldo és: {0} estrelles</string>
+    
+    
+    
+    
+    
+    
+    
+    
+    <string name="SharedContactAdd">AFEGEIX</string>
+    <string name="SharedContactMessage">MISSATGE</string>
+    
+    <string name="StoryPinnedToPosts">S\'ha publicat al perfil del canal</string>
+    <string name="StoryPinnedToPostsDescription">Les històries publicades són visibles al canal fins que un administrador les elimini.</string>
+    <string name="StoryUnpinnedFromPosts">S\'ha eliminat la història del perfil del canal</string>
+    <string name="Gift2MessageStars">Paga amb {0} &#11088;&#65039;</string>
+    <string name="Gift2SendPremiumStars">Envia un regal que val {0} &#11088;&#65039;</string>
+    <string name="GiftPremiumEventAdsTitle">" &#127873; Regals de Snoop Dogg &#128081;"</string>
+    <string name="HintAddYourPhoto">Afegiu la vostra foto &#128248;</string>
+    <string name="HintAddYourPhotoText">Ajudeu a fer que us trobin més fàcilment.</string>
+    <string name="Gift2TitleSelf2">Autoregal</string>
+    <string name="Gift2SendSelf_one">Compra un regal per {0} &#11088;</string>
+    <string name="Gift2SendSelf_other">Compra un regal per {0} &#11088;&#65039;</string>
+    <string name="Gift2HideChannelInfo">Podeu amagar el vostre nom i missatge a qui visiti el canal, excepte a l\'administració.</string>
+    <string name="Gift2UpgradeForcedInfo">{0} només accepta regals únics.</string>
+    <string name="Gift2NoUpgradeForcedInfo">{0} només accepta regals limitats.</string>
+    <string name="Gift2UpgradeChannelInfo">Activeu-ho perquè l\'administració del {0} pugui convertir el regal en un col·leccionable únic. **Més informació &gt;**</string>
+    
+    
+    
+    
+    
+    
+    <string name="ActionUniqueGiftResaleServiceTON">**un1** ha enviat un regal a **un2** que val {0} Grams</string>
+    <string name="ActionUniqueGiftResaleOutboundTON">Heu comprat el regal per {0} Grams</string>
+    <string name="ActionUniqueGiftResaleInboundTON">**un1** us ha fet un regal que val {0} Grams</string>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <string name="ActionUniqueGiftResaleSoldOutboundTON">Vau vendre el regal per {0} Grams</string>
+    
+    
+    
+    
+    
+    
+    <string name="Gift2ViewInProfile">Mostra al perfil</string>
+    <string name="GiftRemovedDescription">S\'ha eliminat la descripció del {0}</string>
+    <string name="Gift2TransferShort">Transferència del regal</string>
+    <string name="Gift2MoveToMyGifts">Mou als meus regals</string>
+    <string name="Gift2MoveToMyGiftsText">Voleu transferir-lo fora de la cadena de blocs, al vostre compte de Telegram?</string>
+    <string name="Gift2AlsoShowInMyGifts">mostra-ho també als meus regals</string>
+    <string name="Gift2TransferredTitle">S\'ha transferit</string>
+    <string name="Gift2ChannelDoesntSupportGiftsTitle">No disponible</string>
+    <string name="Gift2ChannelDoesntSupportGiftsText">El canal no pot rebre regals de Telegram.</string>
+    <string name="UserDisallowedGifts">**{0}** ha desactivat la recepció de regals.</string>
+    <string name="Gift2LearnMoreTitle">Feu-lo únic</string>
+    <string name="Gift2LearnMoreText">Permeteu a {0} convertir el regal en un col·leccionable únic.</string>
+    <string name="UniqueGiftNotFoundBurned">Aquest regal ja s\'ha cremat.</string>
+    <string name="UniqueGiftFrom">De: **{0}**</string>
+    <string name="Gift2UnpinAlertTitle">Massa regals fixats</string>
+    <string name="Gift2UnpinAlertSubtitle">Deixeu de fixar un dels regals de sota</string>
+    <string name="Gift2UnpinAlertButton">Deixa de fixar</string>
+    <string name="Gift2ReplacedPinTitle">S\'ha fixat {0}</string>
+    <string name="Gift2ReplacedPinSubtitle">en lloc del {0}</string>
+    <string name="GiftResaleFilterForTon">Per Grams</string>
+    <string name="GiftResaleFilterForStars">Per estrelles</string>
+    <string name="GiftResaleFilterFromFragment">Des del Fragment</string>
+    <string name="GiftResaleStarsOnly">Mostra només vendes per estrelles</string>
+    <string name="Gift2BuyPriceTextTON">Voleu comprar **{1}** per **{0} Grams** i regalar-ho a **{2}**?</string>
+    <string name="Gift2BuyPriceSelfTextTON">Voleu comprar **{1}** per **{0} Grams**?</string>
+    <string name="Gift2BuyPriceOnlyTON">El venedor només accepta pagaments amb Grams.</string>
+    <string name="Gift2BuyPricePayHintTON">Pagueu amb Grams per a no haver d\'esperar 21 dies abans de tornar a transferir el regal.</string>
+    
+    
+    
+    
+    
+    
+    <string name="Gift2BuyDoPrice2TON">Compra per {0} &#11088;&#65039;</string>
+    <string name="Gift2BuyInStars">Paga amb estrelles</string>
+    <string name="Gift2BuyInTON">Paga amb Grams</string>
+    <string name="ResellGiftBuyTON">Compra per {0}&#11088;&#65039; Grams</string>
+    
+    
+    
+    
+    
+    <string name="GiftOnchainOfferOut">Heu ofert **{0}** per **{1}**.</string>
+    <string name="GiftOnchainOfferIn">Us han ofert **{0}** ({1}) per **{2}**.</string>
+    <string name="GiftOnchainOfferInNoUsd">Us han ofert **{0}** per **{1}**.</string>
+    <string name="GiftOnchainOfferExpiresIn">L\'oferta caduca d\'aquí a\n**{0}**</string>
+    <string name="GiftOnchainOfferStatusWithdrawn">L\'oferta s\'ha retirat.</string>
+    <string name="GiftOnchainOfferStatusExpired">L\'oferta ha caducat.</string>
+    <string name="GiftOnchainOfferStatusSettled">S\'està completant la venda…</string>
+    <string name="GiftOnchainOfferStatusCancelling">S\'està cancel·lant la venda…</string>
+    
+    
+    
+    <string name="GiftOnchainOfferReview">Revisa</string>
+    
+    <string name="GiftOnchainOfferNoteYouDeclined">Heu rebutjat l\'oferta</string>
+    <string name="GiftOnchainOfferNoteYouAccepted">Heu acceptat l\'oferta</string>
+    <string name="GiftOnchainOfferNoteYouSold">Heu venut **{0}** per **{1}**</string>
+    <string name="GiftOnchainOfferNoteDeclined">La vostra oferta de **{0}** per **{1}** s\'ha rebutjat</string>
+    <string name="GiftOnchainOfferNoteAccepted">La vostra oferta de **{0}** per **{1}** s\'ha acceptat</string>
+    <string name="GiftOnchainOfferNoteWithdrawn">Heu retirat l\'oferta de **{0}** per **{1}**</string>
+    
+    <string name="GiftOnchainOfferSummaryWithdrawn">L\'oferta de **{0}** per **{1}** s\'ha retirat</string>
+    <string name="GiftOnchainOfferSummaryExpired">L\'oferta de **{0}** per **{1}** ha caducat</string>
+    <string name="GiftOnchainOfferSummaryYourExpired">La vostra oferta de **{0}** per **{1}** ha caducat</string>
+    
+    <string name="GiftOnchainOfferNoteFine">La tarifa de retirada anticipada era **{0}**</string>
+    
+    
+    <string name="GiftOnchainOfferDeclined">L\'oferta s\'ha rebutjat.</string>
+    <string name="WalletOnchainGiftTitle">Mercat de regals</string>
+    <string name="WalletOnchainGiftRowStatus">Estat</string>
+    <string name="WalletOnchainGiftBoughtFor">Comprat per {0}</string>
+    <string name="WalletOnchainGiftSoldFor">Venut per {0}</string>
+    <string name="WalletOnchainGiftOfferAcceptedFor">Oferta acceptada per {0}</string>
+    <string name="WalletOnchainGiftPutOnSale">Posat a la venda</string>
+    <string name="WalletOnchainGiftPutOnSaleFor">Posa a la venda per {0}</string>
+    <string name="WalletOnchainGiftRepriced">S\'ha canviat el preu a {0}</string>
+    <string name="WalletOnchainGiftRemovedFromSale">Retirat de la venda</string>
+    <string name="WalletOnchainGiftOfferSent">Oferta enviada</string>
+    <string name="WalletOnchainGiftOfferCancelled">L\'oferta s\'ha cancel·lat</string>
+    <string name="WalletOnchainGiftOfferDeclined">Oferta rebutjada</string>
+    <string name="WalletOnchainGiftOfferExpired">L\'oferta ha caducat</string>
+    <string name="WalletOnchainGiftStatusPurchased">Comprat</string>
+    <string name="WalletOnchainGiftStatusSold">Venut</string>
+    <string name="WalletOnchainGiftStatusOfferAccepted">Oferta acceptada</string>
+    <string name="WalletOnchainGiftStatusPutOnSale">Posat a la venda</string>
+    <string name="WalletOnchainGiftStatusPriceChanged">Canvi de preu</string>
+    <string name="WalletOnchainGiftStatusRemovedFromSale">Retirat de la venda</string>
+    
+    
+    <string name="GiftOnchainRowPrice">Preu</string>
+    <string name="GiftOnchainRowNewPrice">Preu nou</string>
+    <string name="GiftOnchainRowOldPrice">Preu antic</string>
+    <string name="GiftOnchainRowExpiration">Caducitat</string>
+    <string name="GiftOnchainRowCancellationFee">Tarifa de cancel·lació</string>
+    <string name="GiftOnchainRowSeller">Venedor</string>
+    <string name="GiftOnchainRowBuyer">Comprador</string>
+    
+    
+    
+    
+    
+    
+    
+    <string name="GiftOnchainOfferConfirmTitle">Confirmeu l\'oferta</string>
+    
+    
+    <string name="GiftOnchainOfferRowYourOffer">La vostra oferta</string>
+    <string name="GiftOnchainOfferRowYouPay">Pagueu</string>
+    <string name="GiftOnchainOfferRowExpires">L\'oferta caduca</string>
+    <string name="GiftOnchainOfferRefundNote">Si el venedor rebutja l\'oferta o aquesta caduca, se us reemborsaran automàticament els vostres Grams.</string>
+    <string name="GiftOnchainOfferSentTitle">S\'ha enviat l\'oferta</string>
+    <string name="GiftOnchainOfferSentText">**{0}** reservats fins al dia {1}.</string>
+    
+    
+    <string name="GiftOnchainBuyConfirmText">Voleu comprar **{0}** per **{1}**?</string>
+    
+    
+    
+    
+    
+    <string name="GiftOnchainBoughtTo">S\'ha comprat {0} per a {1}</string>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <string name="GiftOnchainSellPriceButton">Ven per {0} Grams</string>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <string name="GiftOnchainRowYouReceive">Rebeu</string>
+    
+    <string name="GiftOnchainOfferRowPlatformFee">Tarifa de la plataforma</string>
+    
+    <string name="GiftOnchainOfferWithdrawTitle">Voleu retirar l\'oferta?</string>
+    <string name="GiftOnchainOfferWithdrawFee">La retirada anticipada costa **{0}**.\n\nSe us reemborsaran **{1}**.</string>
+    
+    <string name="GiftOnchainOfferWithdrawFor">Retira per {0}</string>
+    <string name="GiftOnchainOfferWithdrawSent">S\'està retirant l\'oferta…</string>
+    
+    
+    <string name="GiftOnchainOfferSellText">Voleu vendre **{0}**\nper **{1}**?</string>
+    
+    
+    
+    
+    
+    <string name="GiftOnchainOfferUnlistFirst">Aquest regal està a la venda. Retireu-lo de la venda per a poder acceptar l\'oferta.</string>
+    
+    
+    
+    
+    
+    
+    
+    <string name="GiftOnchainErrorNotForSaleFixed">El regal ja no està a la venda.</string>
+    <string name="GiftOnchainErrorPriceInvalid">El preu està fora del rang permés.</string>
+    
+    
+    
+    
+    
+    
+    <string name="GiftOnchainErrorSaleInactiveFixed">El regal no és a la venda.</string>
+    <string name="GiftOnchainErrorNotOwner">El regal no és en la cartera.</string>
+    
+    
+    <string name="GiftOnchainErrorSelfPurchaseFixed">No podeu comprar el vostre propi ítem.</string>
+    
+    
+    
+    
+    
+    
+    <string name="GiftOnchainWalletTitle">Diners</string>
+    <string name="GiftOnchainOpenWallet">Obre els meus Diners</string>
+    <string name="WalletNotEnoughGram">No hi ha prou Grams</string>
+    <string name="WalletNotEnoughGramToTransferGift">Us calen almenys {0} per a transferir el regal.</string>
+    <string name="WalletNotNow">Ara no</string>
+    <string name="WalletTopUp">Recarrega</string>
+    <string name="GiftMessageAddTitle">Afegiu un missatge</string>
+    <string name="GiftMessageAddDescription">Podeu afegir un missatge per a **{0}** o enviar **{1}** directament.</string>
+    <string name="GiftMessageAddHint">Afegiu un missatge...</string>
+    <string name="GiftMessagePreviewInChat">Previsualització</string>
+    <string name="GiftMessageMakeMessagePublic">Fes el missatge públic</string>
+    <string name="GiftMessageSendNow">Envia-ho</string>
+    <string name="ResellGiftTitleTON">Preu en Grams</string>
+    <string name="ResellGiftPriceTitleTON">Introduïu un preu en Grams</string>
+    <string name="ResellGiftInfoTON">Rebreu **{0}** Grams.</string>
+    <string name="ResellGiftPriceTooMuch">Podeu demanar com a màxim {0}</string>
+    <string name="ResellGiftPriceTooSmall">Cal que demaneu com a mínim {0}</string>
+    <string name="ResellGiftPriceOnlyTON">Accepta només Grams</string>
+    <string name="ResellGiftPriceHintOnlyTON">A diferència de les estrelles, si el comprador us paga amb Grams no hi ha risc de reemborsaments.</string>
+    <string name="Gift2ResaleEnable">{0} és a la venda</string>
+    <string name="Gift2ResaleDisable">{0} ja no es troba a la venda</string>
+    <string name="Gift2NewCollection">Afegeix una col·lecció</string>
+    <string name="Gift2LimitedAuction">subhasta</string>
+    <string name="Gift2LimitedAuctionSoon">aviat</string>
+    <string name="Gift2AuctionPriceJoin">Entra</string>
+    <string name="Gift2AuctionPriceView">Mostra</string>
+    <string name="GiftOnSale">A la venda per {0}</string>
+    <string name="PrivacyBirthdayTooOftenTitle">Vaja</string>
+    <string name="PrivacyBirthdayTooOftenMessage">No podeu canviar la data de naixement amb tanta freqüència.</string>
+    <string name="AIEditorAlwaysUse">Usa-la sempre en aquest xat</string>
+    <string name="AIEditorAlwaysUseInfo">Cada missatge que envieu en aquest xat es reescriurà amb aquests paràmetres.</string>
+    <string name="AIEditorSendFailed">No s\'ha pogut reescriure el missatge, i per això no s\'ha enviat.</string>
+    <string name="PollAddAnOption">Afegeix una opció</string>
+    <string name="PollAddAnOptionHint">Opció...</string>
+    <string name="PollButtonSave">Desa</string>
+    <string name="ChatSticker">Adhesiu</string>
+    <string name="PollV2AddLinkTitle">Afegiu un enllaç</string>
+    <string name="PollV2AddLinkMessage">Afegiu un enllaç a l\'opció.</string>
+    <string name="PollV2AddLinkUrlHint">URL</string>
+    <string name="PollAddTextOrRemoveMedia">Afegiu text o elimineu el fitxer abans</string>
+    <string name="DiscardPollOptionWithMediaAlertTitle">Voleu eliminar l\'opció?</string>
+    <string name="DiscardPollOptionWithMediaMessage">L\'opció té un fitxer adjunt. El voleu eliminar?</string>
+    <string name="DiscardQuizOptionWithMediaAlertTitle">Voleu eliminar la resposta?</string>
+    <string name="DiscardQuizOptionWithMediaMessage">La resposta té un fitxer adjunt. El voleu eliminar?</string>
+    <string name="QuizExplanationTitle">Explicació</string>
+    <string name="BotInviteToBot">Convideu al bot</string>
+    <string name="BotInviteDone">S\'ha convidat **{0}** a **{1}**.</string>
+    
+    
+    <string name="BotInviteErrorAlreadyStarted">**{0}** ja té un xat amb **{1}**.</string>
+    <string name="BotInviteErrorAlreadyStartedMany">Aquests usuaris ja tenen un xat amb **{0}**.</string>
+    <string name="BotInviteErrorFailed">No podeu convidar aquests usuaris a **{0}**.</string>
+    <string name="BotInviteErrorNotOwner">Només el propietari del **{0}** pot convidar usuaris.</string>
+    <string name="ActionBotInvite">un1 us ha convidat al bot</string>
+    <string name="ActionBotInviteUnknown">Us han convidat al bot</string>
+    <string name="ProfileBotInvitedBy">Convidat per: **{0}**</string>
+    <string name="ProfileBotCurrentOwner">Propietari actual del bot: **{0}**</string>
+    
+    <string name="TonNeededTitle">Calen {0} Grams</string>
+    <string name="FragmentAddFunds">Podeu afegir Grams al saldo a través de la plataforma de tercers Fragment.</string>
+    <string name="WalletTransactionTopUpCrypto">Recàrrega de criptomoneda</string>
+    <string name="WalletFirstGrams">Els vostres primers Grams</string>
+    <string name="WalletFirstGramsActions">Podeu:</string>
+    <string name="WalletFirstGramsSendInfo">Transferiu els Grams a qualsevol.\nToqueu &#128206; → Diners als xats.</string>
+    <string name="WalletTrade">Intercanviar</string>
+    <string name="WalletFirstGramsTradeInfo">Convertiu Grams a diners o criptomonedes.</string>
+    <string name="WalletStore">Emmagatzemar</string>
+    <string name="WalletFirstGramsStoreInfo">Manteniu els Grams al Telegram \n(&#128172; → ⋮ → Diners) o a altres carteres.</string>
+    <string name="WalletSell">Vendre</string>
+    <string name="WalletTransferCollectible">Transfereix el col·leccionable</string>
+    <string name="WalletCollectibleTransferPrepareFailed">No s\'ha pogut preparar la transferència del col·leccionable</string>
+    <string name="WalletFirstGramsRate">{0} equival actualment a {1}.\nEls podeu:</string>
+    <string name="WalletActionReceivedGramsOnramp">Heu recarregat **{0}** via {1}</string>
+    <string name="WalletGiftColorOnly">Només podeu usar {0} i {1} per a canviar el color de la targeta.</string>
+    <string name="WalletGiftColorOnlyOne">Només es pot usar el {0} per a canviar el color de la targeta.</string>
+    <string name="AIEditorRewriteWithAI">Reescriu amb IA</string>
+    <string name="AIEditorAutoRewriteTurnOff">Desactiva la reescriptura automàtica</string>
+    <string name="AIEditorAutoRewriteOn">La reescriptura automàtica està activada</string>
+    <string name="AIEditorAutoRewriteOnText">Feu clic dret per a desactivar-ho.</string>
+    <string name="AIEditorAutoRewriteOff">La reescriptura automàtica està desactivada</string>
+    <string name="AIEditorAutoRewriteOffText">Feu clic dret per a activar-ho.</string>
+    
+    
+    
+    
+    <string name="DeleteAllMessagesFromUsers">Elimina tots els seus missatges</string>
+    <string name="DeleteAllReactionsFromUsers">Elimina totes les seves reaccions</string>
+    <string name="RestrictUserDeleteAllMessages">Elimina tots els missatges</string>
+    <string name="RestrictUserDeleteAllReactions">Elimina totes les reaccions</string>
+    <string name="DeleteAllMessagesFrom">Elimina tots els missatges de {0}</string>
+    <string name="DeleteAllReactionsFrom">Elimina totes les reaccions de {0}</string>
+
+  <!-- new from translations.telegram.org -->
+
+    <string name="ForceSetPasswordAlertMessageShort_one">Si no establiu una contrasenya, només podreu iniciar sessió via SMS una vegada al dia. Voleu continuar sense contrasenya?</string>
+    <string name="ForceSetPasswordAlertMessageShort_other">Si no establiu una contrasenya, només podreu iniciar sessió via SMS una vegada cada {0} dies. Voleu continuar sense contrasenya?</string>
+    <string name="StarsSubscriptionExpiredHintTitle2_one">Cal {0}&#11088;&#65039; estrella per a {1}</string>
+    <string name="StarsSubscriptionExpiredHintTitle2_other">Calen {0}&#11088;&#65039; estrelles per a {1}</string>
+    <string name="ActionUniqueGiftResaleService_one">**un1** ha enviat un regal a **un2** que val {0} estrella</string>
+    <string name="ActionUniqueGiftResaleService_other">**un1** ha enviat un regal a **un2** que val {0} estrelles</string>
+    <string name="ActionUniqueGiftResaleOutbound_one">Heu comprat el regal per {0} estrella</string>
+    <string name="ActionUniqueGiftResaleOutbound_other">Heu comprat el regal per {0} estrelles</string>
+    <string name="ActionUniqueGiftResaleInbound_one">**un1** us ha comprat un regal que val {0} estrella</string>
+    <string name="ActionUniqueGiftResaleInbound_other">**un1** us ha comprat un regal que val {0} estrelles</string>
+    <string name="ActionUniqueGiftResaleSoldOutbound_one">Heu venut aquest regal per {0} estrella</string>
+    <string name="ActionUniqueGiftResaleSoldOutbound_other">Heu venut aquest regal per {0} estrelles</string>
+    <string name="Gift2BuyDoPrice2_one">Compra per {0} &#11088;&#65039;</string>
+    <string name="Gift2BuyDoPrice2_other">Compra per {0} &#11088;&#65039;</string>
+    <string name="ProfileGiftsNotFoundTitle">No s\'ha trobat cap regal</string>
+    <string name="ProfileGiftsNotFoundButton">Mostra\'ls tots</string>
+    <string name="BotInviteDoneMany_one">S\'ha convidat {0} usuari a **{1}**.</string>
+    <string name="BotInviteDoneMany_other">S\'han convidat {0} usuaris a **{1}**.</string>
+    
+
+  <!-- new from translations.telegram.org -->
 
 </resources>
